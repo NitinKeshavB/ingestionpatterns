@@ -697,8 +697,36 @@ SELECT
   config:data_domain::STRING AS data_domain,
   config:team::STRING AS team,
   config:technical_owner::STRING AS technical_owner,
-  config:classification::STRING AS classification,
-  config:pii::STRING AS pii,
+  config:data_classification::STRING AS data_classification,
+  config:pii_present::STRING AS pii_present,
+  config:retention_class::STRING AS retention_class,
+  config:aal_backup_policy::STRING AS aal_backup_policy,
+  config:aal_business_domain::STRING AS aal_business_domain,
+  config:aal_source_system::STRING AS aal_source_system,
+  config:aal_quality_tier::STRING AS aal_quality_tier,
+  config:aal_environment::STRING AS aal_environment,
+  map_filter(
+    map(
+      'data_classification', config:data_classification::STRING,
+      'pii_present', config:pii_present::STRING,
+      'retention_class', config:retention_class::STRING,
+      'aal_backup_policy', config:aal_backup_policy::STRING,
+      'aal_business_domain', config:aal_business_domain::STRING,
+      'aal_source_system', config:aal_source_system::STRING,
+      'aal_quality_tier', config:aal_quality_tier::STRING,
+      'aal_environment', config:aal_environment::STRING,
+      'data_availability', config:data_availability::STRING,
+      'data_integrity', config:data_integrity::STRING,
+      'cif_flag', config:cif_flag::STRING,
+      'aal_cif_category', config:aal_cif_category::STRING,
+      'regulatory_scope', config:regulatory_scope::STRING,
+      'data_residency', config:data_residency::STRING,
+      'data_owner', config:data_owner::STRING,
+      'cost_center', config:cost_center::STRING,
+      'aal_owning_oe', config:aal_owning_oe::STRING
+    ),
+    (k, v) -> v IS NOT NULL AND v <> ''
+  ) AS governance_tags,
   object_kind,
   delivery,
   config:layer::STRING AS layer,
@@ -1004,8 +1032,7 @@ SELECT
   config:ordinal::INT AS ordinal,
   config:data_type::STRING AS data_type,
   config:description::STRING AS description,
-  config:classification::STRING AS classification,
-  config:pii::STRING AS pii,
+  config:aal_pii_category::STRING AS aal_pii_category,
   recorded_at
 FROM ${catalog}.framework_meta.v_asset_registry_current
 WHERE object_kind = 'column';
@@ -1020,8 +1047,7 @@ SELECT
   config:ordinal::INT AS ordinal,
   config:data_type::STRING AS data_type,
   config:description::STRING AS description,
-  config:classification::STRING AS classification,
-  config:pii::STRING AS pii,
+  config:aal_pii_category::STRING AS aal_pii_category,
   content_hash,
   valid_from,
   valid_to,
@@ -1140,9 +1166,15 @@ declared_tables AS (
   SELECT lower(full_name) AS table_name, owner_kind, owner, item, nullif(declared, '') AS declared
   FROM ${catalog}.framework_meta.asset_registry_current
   LATERAL VIEW explode(map(
-    'classification', config:classification::STRING,
+    'data_classification', config:data_classification::STRING,
+    'pii_present', config:pii_present::STRING,
+    'retention_class', config:retention_class::STRING,
+    'aal_backup_policy', config:aal_backup_policy::STRING,
+    'aal_business_domain', config:aal_business_domain::STRING,
+    'aal_source_system', config:aal_source_system::STRING,
+    'aal_quality_tier', config:aal_quality_tier::STRING,
+    'aal_environment', config:aal_environment::STRING,
     'domain', config:domain::STRING,
-    'pii', config:pii::STRING,
     'data_domain', config:data_domain::STRING,
     'team', config:team::STRING,
     'technical_owner', config:technical_owner::STRING,
@@ -1163,7 +1195,9 @@ applied_tables AS (
     tag_value AS applied
   FROM ${catalog}.information_schema.table_tags
   WHERE tag_name IN (
-    'classification', 'domain', 'pii', 'data_domain', 'team', 'technical_owner', 'layer',
+    'data_classification', 'pii_present', 'retention_class', 'aal_backup_policy',
+    'aal_business_domain', 'aal_source_system', 'aal_quality_tier', 'aal_environment',
+    'domain', 'data_domain', 'team', 'technical_owner', 'layer',
     'pipeline_id', 'job_name', 'load_method', 'owner', 'requested_by', 'delivery'
   )
 ),
@@ -1177,8 +1211,7 @@ declared_columns AS (
     nullif(declared, '') AS declared
   FROM ${catalog}.framework_meta.asset_registry_current
   LATERAL VIEW explode(map(
-    'classification', config:classification::STRING,
-    'pii', config:pii::STRING,
+    'aal_pii_category', config:aal_pii_category::STRING,
     'comment', config:description::STRING
   )) items AS item, declared
   WHERE object_kind = 'column'
@@ -1190,7 +1223,7 @@ applied_columns AS (
     tag_name AS item,
     tag_value AS applied
   FROM ${catalog}.information_schema.column_tags
-  WHERE tag_name IN ('classification', 'pii')
+  WHERE tag_name IN ('aal_pii_category')
   UNION ALL
   SELECT
     lower(concat_ws('.', table_catalog, table_schema, table_name)) AS table_name,

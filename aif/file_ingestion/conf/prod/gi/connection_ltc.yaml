@@ -1,9 +1,0 @@
-PROD:
-  queue: 'default'
-  umask:  '000'
-  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
-  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
-  lob: 'gi'
-  db:
-    p_gi_lak_ref: '/data/prod/gi/storage/retention/lake/p_gi_lak_ref'
-    p_gi_hub_reference: '/data/prod/gi/storage/retention/hub/p_gi_hub_reference'

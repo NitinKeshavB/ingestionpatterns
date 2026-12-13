@@ -1,5 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/cnsmr/mart/u_gi_mrt_cnsmr/csv'
-  meta_path: '/data/uat/gi/analytics/cnsmr/aud/u_gi_aud_cnsmr/aif_meta'
-  not_loaded_path: '/data/uat/gi/analytics/cnsmr/aud/u_gi_aud_cnsmr/aif_notloaded'
-  lob: 'consumer'

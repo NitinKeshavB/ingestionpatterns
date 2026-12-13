@@ -1,9 +1,0 @@
-# uc-abac settings for the idp catalog (aal2_test_idp) in the test-default GitHub environment.
-# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
-catalog_name: aal2_test_idp
-tag_assignment_scopes: "aal2_test_idp.*"
-tag_management_scopes: "aal2_test_idp.*"
-privilege_management_scopes: "aal2_test_idp.*"
-securable_modification_scopes: "aal2_test_idp.*"
-policy_deletion_scopes: "aal2_test_idp.*"
-securable_creation_scopes: ""

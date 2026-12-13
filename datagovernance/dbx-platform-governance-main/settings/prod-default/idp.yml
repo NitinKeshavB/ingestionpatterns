@@ -1,9 +1,0 @@
-# uc-abac settings for the idp catalog (aal_prod_idp) in the prod-default GitHub environment.
-# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
-catalog_name: aal_prod_idp
-tag_assignment_scopes: "aal_prod_idp.*"
-tag_management_scopes: "aal_prod_idp.*"
-privilege_management_scopes: "aal_prod_idp.*"
-securable_modification_scopes: "aal_prod_idp.*"
-policy_deletion_scopes: "aal_prod_idp.*"
-securable_creation_scopes: ""

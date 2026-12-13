@@ -47,6 +47,9 @@ the columns, and the globs. Keep the example's comments: they list each option a
 
 ## 3. Mandatory checks before saying it is done
 
+- `governance:` is present with `data_classification` and `pii_present` (never the old `data:` /
+  `classification` / `pii` keys). Column sensitivity is `aal_pii_category`. Details:
+  `phase3_upgrades/GOVERNANCE_TAGS.md`.
 - `format` is set. `csv`/`delimited` have `delimiter`. `fixed_width` has `fixed_columns`. `excel`
   has `header_rows` (0 or 1) and `data_address`. `quote`, `escape`, and `escape_any` are optional;
   leave them out and the reader keeps its default. `parquet`, `avro`, and `excel` refuse them.

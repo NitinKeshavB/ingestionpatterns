@@ -44,20 +44,56 @@
         "on_success": { "type": "array", "items": { "type": "string", "format": "email" } }
       }
     },
-    "data": {
+    "governance": {
       "type": "object",
+      "description": "Governed Unity Catalog tags. Keys match the platform governance repo (see phase3_upgrades/GOVERNANCE_TAGS.md). aal_source_system, aal_quality_tier, and aal_environment are derived and must not be set here.",
+      "required": ["data_classification", "pii_present"],
+      "additionalProperties": false,
       "properties": {
-        "classification": {
+        "data_classification": {
           "type": "string",
-          "enum": ["internal", "confidential", "highly_confidential"]
+          "enum": ["not_defined", "internal", "public", "confidential", "strictly_confidential"]
         },
-        "pii": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "enum": ["pii_health", "pii_basic", "pii_finance", "pii_biometric", "pii_personal"]
-          }
-        }
+        "pii_present": {
+          "type": "string",
+          "enum": ["not_defined", "false", "true"]
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": ["short", "standard", "long", "regulatory_7y", "regulatory_10y", "regulatory_30y", "indefinite", "not_defined"]
+        },
+        "aal_backup_policy": {
+          "type": "string",
+          "enum": ["hourly", "daily", "weekly", "monthly", "not_defined"]
+        },
+        "aal_business_domain": {
+          "type": "string",
+          "enum": ["finance", "claim", "customer", "employee", "distribution", "corporate_governance", "shared_reference_geography", "product", "contract_underwriting", "billing_payments", "reinsurance", "investment", "marketing_campaign", "other_party", "sustainability", "technology_security", "finops"]
+        },
+        "data_availability": {
+          "type": "string",
+          "enum": ["very_low", "low", "medium", "high", "very_high", "not_defined"]
+        },
+        "data_integrity": {
+          "type": "string",
+          "enum": ["standard", "advanced", "maximum", "not_defined"]
+        },
+        "cif_flag": {
+          "type": "string",
+          "enum": ["true", "false", "not_defined"]
+        },
+        "aal_cif_category": {
+          "type": "string",
+          "enum": ["core", "data_products", "group", "high_internal_value", "management", "operational", "regulatory", "statutory", "transaction", "not_defined"]
+        },
+        "regulatory_scope": {
+          "type": "string",
+          "enum": ["basel", "dora", "finra", "gdpr", "hipaa", "ifrs17", "none", "pci_dss", "solvency_ii", "sox", "not_defined"]
+        },
+        "data_residency": { "type": "string", "enum": ["au"] },
+        "data_owner": { "type": "string" },
+        "cost_center": { "type": "string" },
+        "aal_owning_oe": { "type": "string" }
       }
     },
     "source": {
@@ -181,8 +217,11 @@
               "name": { "type": "string" },
               "type": { "type": "string" },
               "description": { "type": "string" },
-              "classification": { "type": "string" },
-              "pii": { "type": "array", "items": { "type": "string" } }
+              "aal_pii_category": {
+                "type": "string",
+                "enum": ["none", "basic", "contact", "financial", "health", "biometric", "special_category", "not_defined"],
+                "description": "Strongest PII category on the column. Defaults from governance.pii_present when omitted."
+              }
             }
           }
         },

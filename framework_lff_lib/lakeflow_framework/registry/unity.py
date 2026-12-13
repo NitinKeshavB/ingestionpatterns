@@ -20,16 +20,24 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Any
 
+from lakeflow_framework.governance_tags import (
+    COLUMN_TAG,
+    GOVERNANCE_OWNED_SCHEMA_TAGS,
+    UC_COLUMN_TAGS,
+    UC_TABLE_TAGS,
+)
 from lakeflow_framework.support.logs import statement_summary
 
 log = logging.getLogger(__name__)
 
 # Phase 1: do not ALTER tags. Tag policies on these keys fail the deploy identity.
+# The deploy service principal also needs ASSIGN on every governed tag it stamps.
 APPLY_TAGS = False
 # Column comments need no tag policy, only the right to alter the table, so they are applied.
 APPLY_COMMENTS = True
 
-# The tags this framework owns. Other tags on the same schemas, tables, and columns stay.
+# The tags this framework owns on schemas. Governance-owned schema tags
+# (aal_source_system, aal_quality_tier) are never SET or UNSET here.
 SCHEMA_TAGS = (
     "domain",
     "owner",
@@ -39,12 +47,9 @@ SCHEMA_TAGS = (
     "foreign_catalog",
     "engine",
 )
-# Table record fields that become tags, besides owner, requested_by, and delivery, which are
-# registry columns.
-TABLE_RECORD_TAGS = (
-    "classification",
+# Non-governed table record fields that become tags, besides owner, requested_by, and delivery.
+FRAMEWORK_TABLE_TAGS = (
     "domain",
-    "pii",
     "data_domain",
     "team",
     "technical_owner",
@@ -53,8 +58,10 @@ TABLE_RECORD_TAGS = (
     "job_name",
     "load_method",
 )
+# Governed keys plus framework keys. Other tags on the same tables stay.
+TABLE_RECORD_TAGS = (*UC_TABLE_TAGS, *FRAMEWORK_TABLE_TAGS)
 TABLE_TAGS = (*TABLE_RECORD_TAGS, "owner", "requested_by", "delivery")
-COLUMN_TAGS = ("classification", "pii")
+COLUMN_TAGS = UC_COLUMN_TAGS
 ALTER_KEYWORD = {
     "table": "TABLE",
     "streaming_table": "STREAMING TABLE",
@@ -104,9 +111,7 @@ def declared_metadata(rows: Iterable[dict[str, Any]]) -> Declared:
         elif row["object_kind"] == "column":
             key = (str(row["parent_full_name"]).lower(), str(record["name"]).lower())
             declared.spelled[key] = str(record["name"])
-            declared.column_tags[key] = _present(
-                {"classification": record.get("classification"), "pii": record.get("pii")}
-            )
+            declared.column_tags[key] = _present({COLUMN_TAG: record.get(COLUMN_TAG)})
             if record.get("description"):
                 declared.comments[key] = str(record["description"])
     return declared
@@ -211,10 +216,21 @@ def plan_statements(
     for schema in sorted(declared.schema_tags if tags else []):
         if ("schema", schema) not in existing:
             continue
+        # Never SET or UNSET tags the governance repo owns on schemas.
+        wanted = {
+            key: value
+            for key, value in declared.schema_tags[schema].items()
+            if key not in GOVERNANCE_OWNED_SCHEMA_TAGS
+        }
+        held = {
+            key: value
+            for key, value in applied.schema_tags.get(schema, {}).items()
+            if key not in GOVERNANCE_OWNED_SCHEMA_TAGS
+        }
         statements += _tag_changes(
             f"ALTER SCHEMA {_quoted_schema(schema)}",
-            declared.schema_tags[schema],
-            applied.schema_tags.get(schema, {}),
+            wanted,
+            held,
             SCHEMA_TAGS,
         )
     for table in sorted(declared.kinds):

@@ -1,6 +1,0 @@
-PROD:
-  hdfs_source_path: '/data/prod/gi/analytics/com/mart/p_gi_mrt_complaints/error_report'
-  local_target_path: '/mqfte_share/prod/com/feeds/output/report'
-  meta_path: '/data/prod/gi/analytics/com/aud/p_gi_aud_com/aif_meta'
-  not_loaded_path: '/data/prod/gi/analytics/com/aud/p_gi_aud_com/aif_notloaded'
-  lob: 'complaints'

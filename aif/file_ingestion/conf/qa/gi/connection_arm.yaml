@@ -1,8 +1,0 @@
-QA:
-  queue: 'default'
-  umask:  '000'
-  meta_path: '/data/qa/pooled/analytics/arm/mart/q_pld_mrt_arm/archive/aif_meta'
-  not_loaded_path: '/data/qa/pooled/analytics/arm/mart/q_pld_mrt_arm/archive/aif_notloaded'
-  lob: 'arm'
-  db:
-    q_pld_mrt_arm: '/data/qa/pooled/analytics/arm/mart/q_pld_mrt_arm'

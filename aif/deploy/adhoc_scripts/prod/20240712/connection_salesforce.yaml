@@ -1,8 +1,0 @@
-PROD:
-  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
-  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
-  lob: 'gi'
-  base_url: 'http://dpwsprd:81/MPG_IIB_INT/services/salesforce/dbquery/'
-  db:
-    p_gi_stg_salesforce: '/data/prod/gi/staging/retention/stage/p_gi_stg_salesforce'
-    p_gi_lak_salesforce: '/data/prod/gi/storage/retention/lake/p_gi_lak_salesforce'

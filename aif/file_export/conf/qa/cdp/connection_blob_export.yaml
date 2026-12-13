@@ -1,6 +1,0 @@
-QA:
-  hdfs_source_path: '/data/qa/gi/analytics/cdp/mart/q_gi_mrt_onemarketing/onemcsv'
-  local_target_path: 'N'
-  meta_path: '/data/qa/gi/analytics/cdp/aud/q_gi_aud_cdp/aif_meta_cdp'
-  not_loaded_path: '/data/qa/gi/analytics/cdp/aud/q_gi_aud_cdp/aif_notloaded'
-  lob: 'cdp'

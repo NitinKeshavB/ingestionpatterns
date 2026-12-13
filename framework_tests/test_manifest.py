@@ -10,17 +10,20 @@ DOCUMENT = {
     "data_domain": "gl_accounting",
     "delivery": "daily",
     "domain": "finance",
+    "governance": {
+        "data_classification": "internal",
+        "pii_present": "false",
+    },
     "job_name": "abs_daily",
     "layer": "bronze",
     "notify": {"on_failure": ["owner@example.com"], "on_success": []},
     "pipeline_id": "abs_accounting",
     "quarantine": {
-        "classification": "internal",
         "schema": "abs_bronze",
         "table": "finance_abs_qrntn",
     },
     "raw_to_bronze": {
-        "bronze": {"classification": "internal", "schema": "abs_bronze", "table": "finance_abs"},
+        "bronze": {"schema": "abs_bronze", "table": "finance_abs"},
         "columns": [],
         "dedup": False,
         "primary_keys": [],

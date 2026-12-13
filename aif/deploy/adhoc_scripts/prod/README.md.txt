@@ -1,1 +1,0 @@
-create folders with yyyymmdd and keep the corresponding adhoc scripts in the date folder.

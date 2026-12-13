@@ -1,5 +1,0 @@
-{
-"com_age_group":["working_age string","elapsed_age string","complaint_working_age string","dispute_working_age string","complaint_elapsed_age string","dispute_elapsed_age string"],
-"com_bu_ref":["business_unit_respond string","business_unit_reporting string","business_unit_grouped string","regulator string","idr_regulator_duedate string"],
-"com_wc_ref":["assigned_to_team string","wc_uw_branch string"]
-}

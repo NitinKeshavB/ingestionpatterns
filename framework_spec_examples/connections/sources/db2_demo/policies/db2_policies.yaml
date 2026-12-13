@@ -4,8 +4,9 @@ data_domain: policies
 requested_by: policies
 delivery: nightly
 
-data:
-  classification: confidential
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   table: POL.POLICY                  # REQUIRED. schema.table on DB2.

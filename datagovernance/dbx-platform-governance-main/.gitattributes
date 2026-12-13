@@ -1,6 +1,0 @@
-# Normalise line endings in the repository; YAML is always checked out with LF
-# (CI runners, uc-abac and GitHub Actions expect LF regardless of core.autocrlf).
-* text=auto
-
-*.yml  text eol=lf
-*.yaml text eol=lf

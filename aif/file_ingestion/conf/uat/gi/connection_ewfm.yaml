@@ -1,9 +1,0 @@
-UAT:
-  queue: 'default'
-  umask:  '000'
-  meta_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta'
-  not_loaded_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_notloaded'
-  lob: 'gi'
-  db:
-    u_gi_lak_hr: '/data/uat/gi/storage/retention/lake/u_gi_lak_hr'
-    u_gi_stg_hr: '/data/uat/gi/staging/retention/stage/u_gi_stg_hr'

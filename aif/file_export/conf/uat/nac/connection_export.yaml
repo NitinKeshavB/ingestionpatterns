@@ -1,6 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/cmrcl/mart/u_gi_mrt_cmrcl/naccsv'
-  local_target_path: '/mqfte_share/uat/cmrcl/feeds/output/extracts'
-  meta_path: '/data/uat/gi/analytics/cmrcl/aud/u_gi_aud_cmrcl/aif_meta'
-  not_loaded_path: '/data/uat/gi/analytics/cmrcl/aud/u_gi_aud_cmrcl/aif_notloaded'
-  lob: 'gi'

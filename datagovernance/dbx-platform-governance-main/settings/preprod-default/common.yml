@@ -1,6 +1,0 @@
-# Shared abac runtime settings for every catalog in preprod-default.
-target_schema: aal_prp_core.platform_governance
-exclude_tables: governed_tag_assigners,group_assumers
-warehouse_id: ""
-per_catalog_information_schema: true
-warn_on_nonexistent_securables: true

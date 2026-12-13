@@ -18,10 +18,10 @@ notify:
   # on_success: []
 
 # Sensitivity of this table's data.
-data:
-  classification: internal           # internal | confidential | highly_confidential
-  pii:                               # pii_health | pii_basic | pii_finance | pii_biometric | pii_personal
-    - pii_finance
+governance:
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was financial
 
 # The files: /Volumes/<catalog>/abs_raw/<volume>/<raw_path>. The catalog comes from the bundle.
 source:
@@ -132,8 +132,8 @@ quarantine:
 #   on_failure: [someone@company]    # default is the technical owner
 #   on_success: []
 # data:
-#   classification: internal         # internal | confidential | highly_confidential
-#   pii: [pii_finance]               # pii_health | pii_basic | pii_finance | pii_biometric | pii_personal
+#   data_classification: internal    # public | internal | confidential | strictly_confidential | not_defined
+#   pii_present: "true"              # "true" | "false" | not_defined
 #
 # source:                            # files from a volume of the source's raw schema
 #   volume: gl_source_extract
@@ -170,8 +170,8 @@ quarantine:
 #     - name: ride_id
 #       type: string                 # string, int, decimal(18,2), date, timestamp, ...
 #       description: Unique id of the ride
-#       classification: internal     # overrides the table's, for this column
-#       pii: [pii_personal]
+#       aal_pii_category: none       # none|basic|contact|financial|health|biometric|special_category|not_defined
+#       aal_pii_category: contact
 #   rules:
 #     - name: ride_id_present        # letters, digits, underscore; unique in the table
 #       expression: "ride_id IS NOT NULL"

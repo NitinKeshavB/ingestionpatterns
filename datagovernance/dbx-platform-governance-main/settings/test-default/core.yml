@@ -1,9 +1,0 @@
-# uc-abac settings for the core catalog (aal2_test_core) in the test-default GitHub environment.
-# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
-catalog_name: aal2_test_core
-tag_assignment_scopes: "aal2_test_core.*"
-tag_management_scopes: "aal2_test_core.*"
-privilege_management_scopes: "aal2_test_core.*"
-securable_modification_scopes: "aal2_test_core.*"
-policy_deletion_scopes: "aal2_test_core.*"
-securable_creation_scopes: ""

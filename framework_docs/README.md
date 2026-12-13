@@ -80,9 +80,9 @@ notify:
   on_failure: [billing.owner@jll.com]
   on_success: [billing.owner@jll.com]
 
-data:
-  classification: confidential    # internal, confidential, or highly_confidential
-  pii: [pii_finance, pii_personal]
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"                # "true" | "false" | not_defined
 
 source:
   # volume: landing               # a volume in the raw schema; default raw_volume.volume
@@ -105,7 +105,7 @@ raw_to_bronze:
       description: Invoice identifier from the billing system
     - name: amount
       type: decimal(18,2)
-      pii: [pii_finance]
+      aal_pii_category: financial
     - name: updated_at            # dedup orders on it, so it must be a declared column
       type: timestamp
   rules:
@@ -146,7 +146,7 @@ layer: bronze
 delivery: nightly
 requested_by: erp
 
-data: { classification: confidential, pii: [pii_basic] }
+governance: { data_classification: confidential, pii_present: "true" }
 
 source:
   table: dbo.customers            # <schema>.<table> in the source database
@@ -165,13 +165,13 @@ quarantine: { schema: erp_quarantine}
 
 ## Common spec rules
 
-- `raw_to_bronze` holds the bronze table, keys, `columns`, and `rules`. Rows that fail the rules go to `<bronze table>_qrntn` in the bronze schema by default. The `quarantine` block is optional and can override `table`, `schema`, `classification`, `pii`, or `description`. A quarantine table exists only when the spec has `rules` or a `quarantine` block. With neither, no row is lost: a row failing the framework's own checks loads with a warning, and its unfit values go to `_rescued_data`. The one exception is a null key or sequence value in a table that applies changes by key (`scd1`, `scd2`, a database `merge`, or a database `snapshot` with `primary_keys`); that row is dropped and counted in `rows_dropped`.
+- `raw_to_bronze` holds the bronze table, keys, `columns`, and `rules`. Rows that fail the rules go to `<bronze table>_qrntn` in the bronze schema by default. The `quarantine` block is optional and can override `table`, `schema`, governance tags, or `description`. A quarantine table exists only when the spec has `rules` or a `quarantine` block. With neither, no row is lost: a row failing the framework's own checks loads with a warning, and its unfit values go to `_rescued_data`. The one exception is a null key or sequence value in a table that applies changes by key (`scd1`, `scd2`, a database `merge`, or a database `snapshot` with `primary_keys`); that row is dropped and counted in `rows_dropped`.
 - `raw_to_bronze.load_type` is how bronze takes rows: `append` (the default for files), `scd1` (upsert on `primary_keys`, ordered by `watermark_column`), `scd2` (keep every version), or `full_refresh` (database tables only). `dedup: true` is the older way to say `scd1`, and conflicts with `append`. `scd1` and `scd2` need `primary_keys` and a `watermark_column` that is a declared column.
 - `raw_to_bronze.delete_when` is for `scd1` only: a SQL condition over the table's columns. A row it holds for is kept and flagged `_is_deleted = true`, never removed.
-- A column is `name`, `type`, and an optional `description`, which becomes the column comment in Unity Catalog. The table's and each column's `classification` and `pii`, and the table's `domain`, `owner`, `data_domain`, `team`, `technical_owner`, layer, pipeline, job, load method, requester, and delivery, are the table's tags. The source's schemas get `source.yaml`'s domain, owner, owner email, kind, foreign catalog, and engine. `registry_sync` sets the column comments at deploy. Tags are not applied to Unity Catalog yet (`APPLY_TAGS = False` in `unity.py`). `classification` and `pii` on a column are only needed when they differ from the bronze table.
+- A column is `name`, `type`, an optional `description` (Unity Catalog column comment), and optional `aal_pii_category`. Table tags come from `governance:` (governed keys such as `data_classification` and `pii_present`) plus framework fields (`domain`, `owner`, `data_domain`, `team`, `technical_owner`, layer, pipeline, job, load method, requester, delivery). Derived governed tags: `aal_source_system` from the source system, `aal_quality_tier` from the layer (quarantine → `bronze`), `aal_environment` from the bundle target. The source's schemas get `source.yaml`'s domain, owner, owner email, kind, foreign catalog, and engine. `registry_sync` sets the column comments at deploy. Tags are not applied to Unity Catalog yet (`APPLY_TAGS = False` in `unity.py`); the deploy identity also needs `ASSIGN` on each governed tag. See [phase3_upgrades/GOVERNANCE_TAGS.md](../phase3_upgrades/GOVERNANCE_TAGS.md).
 - A spec under `sources/` need not repeat what `source.yaml` and its folder say: `domain`, `layer`, `technical_owner` (the source owner), `delivery` (when the source has one), `job_name`, `requested_by` (the project folder), and `team` (the requester). A value in the spec wins.
 - `description` becomes the table comment (at most 1024 characters). `spec_version` is `1`, the default. `extends: profiles/<name>` takes shared settings from a profile in [framework_ingestion/profiles](../framework_ingestion/profiles/README.md); the spec's own keys win. A `tables:` list puts several tables in one file: the shared settings on top, one short entry per table.
-- `pii` values are `pii_health`, `pii_basic`, `pii_finance`, `pii_biometric`, `pii_personal`. Omit `pii` when there is none. A `raw`, `bronze`, or `quarantine` block can override `classification` or `pii`.
+- `aal_pii_category` values are `none`, `basic`, `contact`, `financial`, `health`, `biometric`, `special_category`, `not_defined`. When omitted, columns default to `none` if `pii_present` is `"false"`, otherwise `not_defined` (fail-closed under ABAC masks). A layer block can override table-level governance keys.
 - `notify.on_failure` is who is mailed when the job fails. It defaults to the technical owner. The generated job's `email_notifications` carries the addresses of all its tables.
 - Specs do not name a catalog. Every job passes the environment's catalog (`--catalog ${var.catalog}`), so one spec deploys to dev and prod. To validate by hand: `lakeflow-framework validate <folder> --catalog <catalog>`.
 - Schemas default to `<source_system>_<layer>`. Do not put keys or passwords in a spec. Use a secret scope or a Unity Catalog connection.

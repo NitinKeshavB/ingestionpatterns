@@ -1,6 +1,0 @@
-QA:
- hdfs_source_path: '/data/qa/gi/analytics/fi/mart/q_gi_mrt_fiq/fiqcsv'
- local_target_path: '/mqfte_share/qa/fi/feeds/output/nab'
- meta_path: '/data/qa/gi/analytics/fi/aud/q_gi_aud_fi/aif_meta'
- not_loaded_path: '/data/qa/gi/analytics/fi/aud/q_gi_aud_fi/aif_meta_notloaded'
- lob: 'fi'

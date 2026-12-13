@@ -1,6 +1,0 @@
-QA:
-  hdfs_source_path: '/data/qa/gi/analytics/gvoc/mart/q_gi_mrt_svy/csv'
-  local_target_path: '/mqfte_share/qa/gvoc/feeds/output/mcx'
-  meta_path: '/data/qa/gi/analytics/gvoc/aud/q_gi_aud_gvoc/aif_meta'
-  not_loaded_path: '/data/qa/gi/analytics/gvoc/aud/q_gi_aud_gvoc/aif_notloaded'
-  lob: 'gvoc'

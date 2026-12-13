@@ -5,8 +5,9 @@ data_domain: policies                # REQUIRED. Identifier.
 requested_by: policies               # REQUIRED when the spec is in a folder. Must equal that folder name.
 delivery: nightly                    # REQUIRED when source.yaml has a delivery.
 
-data:
-  classification: confidential       # REQUIRED. internal | confidential | highly_confidential.
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   table: pol.policy                  # REQUIRED. schema.table on the server. Not a three-part name.

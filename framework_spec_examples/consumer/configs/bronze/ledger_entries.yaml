@@ -12,10 +12,10 @@ notify:  # optional. Emails for this table. on_failure and on_success are addres
   on_failure:  # optional. Emails when the load fails
     - ledger.owner@jll.com
 
-data:  # REQUIRED. classification is required; pii is optional
-  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
-  pii:  # optional. Sensitivity tags. A list
-    - pii_finance
+governance:  # REQUIRED. data_classification and pii_present are required
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was financial
 
 source_to_raw:  # cloud_files only. How files land in the raw table. Those methods are frozen
   method: ctas  # cloud_files load method. autoloader | copy_into | ctas. Frozen: not in the MVP
@@ -41,7 +41,7 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
   dedup: false  # optional. true keeps the latest row per primary key inside the batch
   primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
     - account_id
-  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+  columns:  # optional list. Each: name required, type (default string), description, aal_pii_category
     - name: account_id  # REQUIRED. Column name
       type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
     - name: amount  # REQUIRED. Column name

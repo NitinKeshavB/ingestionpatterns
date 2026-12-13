@@ -8,8 +8,9 @@ job_name: policies_daily  # optional. Defaults to <source_system>_<delivery>
 delivery: daily  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
 requested_by: underwriting  # optional. Who asked for the table. Equals the project folder when the spec is in one
 
-data:  # REQUIRED. classification is required; pii is optional
-  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+governance:  # REQUIRED. data_classification and pii_present are required
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:  # REQUIRED. Where the rows come from and how they are read
   raw_path: quotes/  # folder inside the volume. Required with acknowledge or zip. Omitted: the volume itself
@@ -23,7 +24,7 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
   bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
     schema: policies_bronze  # optional. Bronze schema. Default <source>_bronze
     table: quotes  # optional. Bronze table. Default is the pipeline_id
-  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+  columns:  # optional list. Each: name required, type (default string), description, aal_pii_category
     - name: quote_id  # REQUIRED. Column name
       type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Quote identifier  # optional. Column comment

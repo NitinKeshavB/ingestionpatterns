@@ -1,6 +1,0 @@
-PROD:
-  hdfs_source_path: '/data/prod/wc/analytics/wc/mart/p_wc_mrt/bsmartcsv'
-  local_target_path: '/mqfte_share/prod/wc/feeds/output/bsmart'
-  meta_path: '/data/prod/wc/analytics/wc/aud/p_wc_aud/aif_meta'
-  not_loaded_path: '/data/prod/wc/analytics/wc/aud/p_wc_aud/aif_notloaded'
-  lob: 'bsmart'

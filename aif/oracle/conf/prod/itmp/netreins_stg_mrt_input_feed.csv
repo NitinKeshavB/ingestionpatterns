@@ -1,9 +1,0 @@
-flow_type,lob,subject_area,ingestion_type,load_type,destination_type,source_db,source_table,target_table,target_db,lake_db,work_db,select_columns,lake_max_column,where_condition,lake_partitions,partition_deriving_columns,lake_partition_logic,bucket_columns,no_of_buckets,work_partition,work_rank_columns,work_where_condition,storage_type,lake_storage_type,last_value,dq_options,delimiter,split_column,no_of_mappers,exec_mode
-ora_hv,gi,netreins,table-based,full,hive-table,,,company_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,company_rating_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,territory_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,treaty_ri_placement_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,polint_mapping_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,polcomp_mapping_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,fac_ri_placement_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark
-ora_hv,gi,netreins,table-based,full,hive-table,,,credit_rating_netreins,p_gi_stg_netreins,p_gi_mrt_financedata,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark

@@ -53,9 +53,17 @@ What is built, what phase 1 covers, and what has not been verified.
 - **Large database tables.** An `incremental_column` would let a `database` load read only rows newer than the last load instead of the whole table. Not decided.
 - **Archiving loaded files.** Auto Loader's `cleanSource` could move or delete files after they load. Not decided; the raw volume currently keeps every file.
 
+## Phase 3: AIF parity and governance alignment (documented gaps)
+
+Docs live under [phase3_upgrades/](../phase3_upgrades/) (AIF is not vendored in this repo). Full matrix: [AIF_COVERAGE.md](../phase3_upgrades/AIF_COVERAGE.md). Tags: [GOVERNANCE_TAGS.md](../phase3_upgrades/GOVERNANCE_TAGS.md).
+
+- **Ingestion gaps:** REST (Verint, Cognigy, LiveAgent; Salesforce → Lakeflow Connect), Kafka NRT claims, Azure Blob+PGP pull, XML and on-prem share landing, NTLM / RDS IAM / DB2 truststore auth, Oracle delivery-ID SCD / ITMP control.
+- **Egress gaps:** MQ-FTE file export + `.trg`, DB2 MERGE export, Blob+PGP push, sanctions/PIMS zip+MD5, email attachments.
+- **Governance:** specs use governed tags (`governance:`). Seed column `aal_pii_category` from AIF `mask_columns` when migrating feeds (external AIF archives).
+
 ## Next after phase 1
 
-- Turn Unity Catalog tag and comment assignment back on. Set `APPLY_TAGS = True` in `unity.py` once the deploy identity can assign tags under any tag policies on the framework keys (or those policies are removed). Until then the tags are only in the registry and in `v_metadata_drift`.
+- Turn Unity Catalog tag and comment assignment back on. Set `APPLY_TAGS = True` in `unity.py` once the deploy identity can assign **governed** tags (`data_classification`, `pii_present`, `aal_pii_category`, …) — the deploy SP needs `ASSIGN` on each key. Until then the tags are only in the registry and in `v_metadata_drift`. See [phase3_upgrades/GOVERNANCE_TAGS.md](../phase3_upgrades/GOVERNANCE_TAGS.md).
 - At go-live, stop dropping `framework_meta` for table changes. From then on, each change is an `ALTER` in `framework_meta.sql` that is safe to repeat, as [MAINTAINERS.md](MAINTAINERS.md) describes.
 - **Before go-live:** all jobs (hand-written and generated) are temporarily `performance_target: PERFORMANCE_OPTIMIZED`. At go-live, revert to `STANDARD`: `PERFORMANCE_TARGET` in `sources.py`, the six hand-written jobs (five in `framework_ops.job.yml`, one in `registry_sync.job.yml`), and the test assertions in `test_hygiene.py`, `test_ingestion.py` and `test_metrics.py`. Then regenerate. Override per source in `source.yaml` as needed.
 - **At go-live:** start bumping the wheel version (held at `0.1.19` until then) on every deploy that changes code, as [MAINTAINERS.md](MAINTAINERS.md#deploy) describes.

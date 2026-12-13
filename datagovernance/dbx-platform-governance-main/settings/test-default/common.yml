@@ -1,6 +1,0 @@
-# Shared abac runtime settings for every catalog in test-default.
-target_schema: aal_test_core.platform_governance
-exclude_tables: governed_tag_assigners,group_assumers
-warehouse_id: ""
-per_catalog_information_schema: true
-warn_on_nonexistent_securables: true

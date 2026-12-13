@@ -2,8 +2,9 @@
 # Usage in a table or table-group file:
 #   extends: profiles/db_merge_confidential
 
-data:
-  classification: confidential
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   mode: merge

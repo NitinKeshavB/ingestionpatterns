@@ -1,9 +1,0 @@
-# uc-abac settings for the idp catalog (aal_prp_idp) in the preprod-default GitHub environment.
-# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
-catalog_name: aal_prp_idp
-tag_assignment_scopes: "aal_prp_idp.*"
-tag_management_scopes: "aal_prp_idp.*"
-privilege_management_scopes: "aal_prp_idp.*"
-securable_modification_scopes: "aal_prp_idp.*"
-policy_deletion_scopes: "aal_prp_idp.*"
-securable_creation_scopes: ""

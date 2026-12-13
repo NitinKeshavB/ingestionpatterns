@@ -14,11 +14,10 @@ notify:  # optional. Emails for this table. on_failure and on_success are addres
   on_success:  # optional. Emails when the load succeeds
     - billing.owner@jll.com
 
-data:  # REQUIRED. classification is required; pii is optional
-  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
-  pii:  # optional. Sensitivity tags. A list
-    - pii_finance
-    - pii_personal
+governance:  # REQUIRED. data_classification and pii_present are required
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was financial
 
 source_to_raw:  # cloud_files only. How files land in the raw table. Those methods are frozen
   method: autoloader  # cloud_files load method. autoloader | copy_into | ctas. Frozen: not in the MVP
@@ -41,15 +40,14 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
   primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
     - invoice_id
   watermark_column: updated_at  # REQUIRED for scd1 and scd2. Moves forward on every change
-  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+  columns:  # optional list. Each: name required, type (default string), description, aal_pii_category
     - name: invoice_id  # REQUIRED. Column name
       type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Invoice identifier from the billing system  # optional. Column comment
     - name: amount  # REQUIRED. Column name
       type: decimal(18,2)  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Invoice amount in the source currency  # optional. Column comment
-      pii:  # optional. Sensitivity tags for this column
-        - pii_finance
+      aal_pii_category: financial
     - name: updated_at  # REQUIRED. Column name
       type: timestamp  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: When the source system last updated the invoice  # optional. Column comment
@@ -59,4 +57,4 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
 
 quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
   schema: billing_quarantine  # quarantine schema. Default <source>_quarantine
-  classification: highly_confidential  # optional. Classification of the quarantine table
+  data_classification: strictly_confidential  # optional. Classification of the quarantine table

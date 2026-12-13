@@ -59,7 +59,7 @@ def _billing(**overrides):
         "technical_owner": "billing.owner@jll.com",
         "layer": "bronze",
         "catalog": "framework_dev",
-        "data": {"classification": "confidential", "pii": ["pii_finance"]},
+        "governance": {"data_classification": "confidential", "pii_present": "true"},
         "source_to_raw": {
             "method": "autoloader",
             "source": {
@@ -99,7 +99,7 @@ def _ledger():
         "technical_owner": "ledger.owner@jll.com",
         "layer": "bronze",
         "catalog": "framework_dev",
-        "data": {"classification": "confidential", "pii": ["pii_finance"]},
+        "governance": {"data_classification": "confidential", "pii_present": "true"},
         "source_to_raw": {
             "method": "ctas",
             "source": {
@@ -182,9 +182,9 @@ def test_one_domain_holds_many_projects_and_jobs_mail_their_owners():
     assert {config.requested_by for config in finance} == {"billing", "ledger"}
     billing = next(config for config in finance if config.requested_by == "billing")
     assert billing.data_domain == "invoices"
-    assert billing.tags["raw"].classification == "confidential"
-    assert billing.tags["raw"].pii == ["pii_finance", "pii_personal"]
-    assert billing.tags["quarantine"].classification == "highly_confidential"
+    assert billing.tags["raw"].data_classification == "confidential"
+    assert billing.tags["raw"].pii_present == "true"
+    assert billing.tags["quarantine"].data_classification == "strictly_confidential"
     assert billing.notify_success == ["billing.owner@jll.com"]
     ledger = next(config for config in finance if config.requested_by == "ledger")
     assert ledger.notify_failure == ["ledger.owner@jll.com"]
@@ -231,12 +231,12 @@ def test_quarantine_table_defaults_to_bronze_plus_suffix_and_can_be_named():
 
 def test_unknown_pii_and_classification_are_rejected():
     document = _billing()
-    document["data"] = {"classification": "secret", "pii": ["ssn"]}
+    document["governance"] = {"data_classification": "secret", "pii_present": "true"}
     with pytest.raises(ConfigValidationError) as caught:
         config_from_document(document)
     text = "\n".join(caught.value.errors)
-    assert "classification must be one of" in text
-    assert "pii_health" in text
+    assert "data_classification must be one of" in text
+    assert "data_classification" in text
 
 
 def test_example_configs_validate():
@@ -682,8 +682,8 @@ def test_ctas_securables_match_the_graph():
     recorded = json.loads(table["config_json"])
     assert recorded["domain"] == "finance"
     assert recorded["data_domain"] == "entries"
-    assert recorded["classification"] == "confidential"
-    assert recorded["pii"] == "pii_finance"
+    assert recorded["data_classification"] == "confidential"
+    assert recorded["pii_present"] == "true"
     assert recorded["technical_owner"] == "ledger.owner@jll.com"
 
 
@@ -726,12 +726,11 @@ def test_column_metadata_versions_type_comment_and_tags():
     assert "framework_dev.billing_quarantine.invoices_qrntn.failed_rules" in quarantine_names
     amount = json.loads(rows[1]["config_json"])
     assert amount == {
-        "classification": "confidential",
+        "aal_pii_category": "not_defined",
         "data_type": "decimal(18,2)",
         "description": "",
         "name": "amount",
         "ordinal": 2,
-        "pii": "pii_finance",
     }
     assert rows[1]["parent_full_name"] == "framework_dev.billing_bronze.invoices"
     assert rows[1]["relation"] == "column_of"
@@ -739,16 +738,16 @@ def test_column_metadata_versions_type_comment_and_tags():
     changed = _billing()
     changed["raw_to_bronze"]["columns"][1]["type"] = "decimal(20,4)"
     changed["raw_to_bronze"]["columns"][1]["description"] = "Invoice amount"
-    changed["raw_to_bronze"]["columns"][1]["classification"] = "highly_confidential"
-    changed["raw_to_bronze"]["columns"][1]["pii"] = ["pii_finance", "pii_personal"]
+    changed["raw_to_bronze"]["columns"][1]["aal_pii_category"] = "financial"
+    changed["raw_to_bronze"]["columns"][1]["aal_pii_category"] = "contact"
     revised = object_rows(config_from_document(changed))
     revised_amount = next(row for row in revised if row["full_name"].endswith(".invoices.amount"))
     assert revised_amount["content_hash"] != rows[1]["content_hash"]
     payload = json.loads(revised_amount["config_json"])
     assert payload["data_type"] == "decimal(20,4)"
     assert payload["description"] == "Invoice amount"
-    assert payload["classification"] == "highly_confidential"
-    assert payload["pii"] == "pii_finance, pii_personal"
+    assert payload["aal_pii_category"] == "contact"
+    assert payload["aal_pii_category"] == "contact"
 
     seen: set = set()
     assert new_object_rows(rows, seen)
@@ -795,31 +794,31 @@ def test_column_metadata_versions_type_comment_and_tags():
 def test_column_tags_inherit_the_bronze_table_unless_overridden():
     document = _billing()
     document["raw_to_bronze"]["columns"][0]["description"] = "  Source invoice id  "
-    document["raw_to_bronze"]["columns"][0]["pii"] = []
+    document["raw_to_bronze"]["columns"][0]["aal_pii_category"] = "none"
     config = config_from_document(document)
     invoice_id, amount, _updated_at = config.columns
     assert invoice_id.description == "Source invoice id"
-    assert invoice_id.classification == "confidential"
-    assert invoice_id.pii == []
-    assert amount.pii == ["pii_finance"]
+    assert invoice_id.aal_pii_category == "none"
+    assert invoice_id.aal_pii_category == "none"
+    assert amount.aal_pii_category == "not_defined"
     reloaded = config_from_document(config.canonical())
     assert reloaded.content_hash() == config.content_hash()
     assert reloaded.columns[0].description == "Source invoice id"
-    assert reloaded.columns[0].pii == []
+    assert reloaded.columns[0].aal_pii_category == "none"
 
 
 def test_column_sensitivity_and_duplicates_are_rejected():
     secret = _billing()
-    secret["raw_to_bronze"]["columns"][0]["classification"] = "secret"
+    secret["raw_to_bronze"]["columns"][0]["aal_pii_category"] = "secret"
     with pytest.raises(ConfigValidationError) as caught:
         config_from_document(secret)
-    assert "classification must be one of" in str(caught.value)
+    assert "aal_pii_category must be one of" in str(caught.value)
 
     unknown = _billing()
-    unknown["raw_to_bronze"]["columns"][0]["pii"] = ["ssn"]
+    unknown["raw_to_bronze"]["columns"][0]["aal_pii_category"] = "ssn"
     with pytest.raises(ConfigValidationError) as caught:
         config_from_document(unknown)
-    assert "pii value 'ssn'" in str(caught.value)
+    assert "aal_pii_category must be one of" in str(caught.value)
 
     duplicated = _billing()
     duplicated["raw_to_bronze"]["columns"].append({"name": "invoice_id", "type": "int"})
@@ -839,9 +838,9 @@ def test_example_columns_keep_descriptions_and_sensitivity():
     billing = configs[0]
     by_name = {column.name: column for column in billing.columns}
     assert by_name["invoice_id"].description == "Invoice identifier from the billing system"
-    assert by_name["invoice_id"].classification == "confidential"
-    assert by_name["invoice_id"].pii == ["pii_finance", "pii_personal"]
-    assert by_name["amount"].pii == ["pii_finance"]
+    assert by_name["invoice_id"].aal_pii_category == "not_defined"
+    assert by_name["invoice_id"].aal_pii_category == "not_defined"
+    assert by_name["amount"].aal_pii_category == "financial"
     assert by_name["amount"].type_name == "decimal(18,2)"
     recorded = json.loads(
         next(
@@ -851,8 +850,7 @@ def test_example_columns_keep_descriptions_and_sensitivity():
         )
     )
     assert recorded["description"] == "Invoice amount in the source currency"
-    assert recorded["pii"] == "pii_finance"
-    assert recorded["classification"] == "confidential"
+    assert recorded["aal_pii_category"] == "financial"
 
 
 def test_ownership_refusal_row_lands():

@@ -1,7 +1,0 @@
-file_prefix : 'ChatUtilizationReport,ConversionSummaryReport,OrderReport,TransactionReport,TranscriptReport'
-timestamp_format : '%Y%m%d'
-source_dir : '/mqfte_share/{env}/ccm/feeds/input/webchat'
-target_dir : '/data/{env}/gi/staging/retention/land/{env_first}_gi_land_mqfte/ccm/webchat'
-temp_dir : '/tmp/ccm_temp'
-file_format : 'csv'
-default_date :  '1900-01-01'

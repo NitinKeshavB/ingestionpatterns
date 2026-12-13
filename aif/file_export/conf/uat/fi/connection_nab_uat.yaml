@@ -1,6 +1,0 @@
-UAT:
- hdfs_source_path: '/data/uat/gi/analytics/fi/mart/u_gi_mrt_fiq/fiqcsv'
- local_target_path: '/mqfte_share/uat/fi/feeds/output/nab'
- meta_path: '/data/uat/gi/analytics/fi/aud/u_gi_aud_fi/aif_meta'
- not_loaded_path: '/data/uat/gi/analytics/fi/aud/u_gi_aud_fi/aif_meta_notloaded'
- lob: 'fi'

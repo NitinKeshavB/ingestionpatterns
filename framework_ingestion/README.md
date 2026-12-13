@@ -85,7 +85,7 @@ source:                                 source:
   # escape_any: false # true: that character escapes the next character
 ```
 
-**Precedence (highest wins):** table entry → `extends` profile → `source.yaml` / folder → framework default. Use `extends: profiles/...` and a `tables:` list to share format, classification, and notify across many tables in one file — see `profiles/README.md`.
+**Precedence (highest wins):** table entry → `extends` profile → `source.yaml` / folder → framework default. Use `extends: profiles/...` and a `tables:` list to share format, `governance`, and notify across many tables in one file — see `profiles/README.md`.
 
 The spec's `raw_to_bronze` section holds the bronze table, keys, columns, and quality rules. Its `quarantine` section holds the reject table. Specs do not name a catalog. Each job passes the environment's catalog.
 

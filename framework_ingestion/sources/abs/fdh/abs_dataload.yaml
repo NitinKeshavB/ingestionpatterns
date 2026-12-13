@@ -36,8 +36,9 @@ layer: bronze                               # optional. bronze (the only layer)
 # job_name and requested_by are left out: the job is abs_zip_tax_evening (<source>_<delivery>) and
 # requested_by is the folder this spec is in (fdh). Setting either to anything else is refused.
 delivery: abs_zip_workload                       # REQUIRED when source.yaml has more than one delivery. A name under deliveries
-data:                                       # REQUIRED. classification is required; pii is optional
-  classification: internal                  # REQUIRED. internal | confidential | highly_confidential
+governance:                                       # REQUIRED. data_classification and pii_present are required
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:                                     # REQUIRED. The files: format and its settings
   # Three names, all chosen by the team. Create the volume, and the zip folder inside it, before the
@@ -106,7 +107,7 @@ raw_to_bronze:                              # REQUIRED section: bronze, columns,
     - {name: HEADQUARTERS, type: string, description: "Headquarters level of the sales hierarchy. One value in the sample (BPC)."}
     - {name: PRODUCT_CODE, type: string, description: "Product code of the policy line. Three values in the sample: ADMOT, RMOMP, RHHMP."}
     - {name: RISK_STATE, type: string, description: "State or territory of the risk, such as NSW, ACT, WA, QLD, VIC, TAS. Eight values in the sample."}
-    - {name: BANK_CODE, type: string, description: "Bank account as BSB-account number. Populated on some rows only. Financial data: consider a pii_finance tag."}
+    - {name: BANK_CODE, type: string, description: "Bank account as BSB-account number. Populated on some rows only. Financial data: consider a financial tag."}
     - {name: PROJECTION, type: string, description: "Projection indicator, F or B in the sample. What each code means is not documented here."}
     - {name: DATE_OF_LOSS, type: string, description: "Date of loss as YYYYMMDD text. Populated on some rows only."}
     - {name: LOCAL_SPARE_1, type: string, description: "Spare field 1 for local use. Never populated in the sample file."}

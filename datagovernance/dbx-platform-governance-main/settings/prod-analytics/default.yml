@@ -1,9 +1,0 @@
-# uc-abac settings for the default catalog (aal2_prod_anlx_default) in the prod-analytics GitHub environment.
-# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
-catalog_name: aal2_prod_anlx_default
-tag_assignment_scopes: "aal2_prod_anlx_default.*"
-tag_management_scopes: ""
-privilege_management_scopes: ""
-securable_modification_scopes: ""
-policy_deletion_scopes: ""
-securable_creation_scopes: ""

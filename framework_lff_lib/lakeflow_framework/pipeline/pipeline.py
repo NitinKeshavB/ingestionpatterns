@@ -912,14 +912,14 @@ def _table_options(config: PipelineConfig, layer: str) -> dict[str, Any]:
 def _table_base(config: PipelineConfig, layer: str) -> dict[str, Any]:
 
     tags = config.tags.get(layer) or config.tags.get("bronze")
-    classification = tags.classification if tags else ""
+    classification = tags.data_classification if tags else ""
     described = {"bronze": config.description, "quarantine": config.quarantine_description}
     options: dict[str, Any] = {
         "comment": described.get(layer)
         or (
             f"{layer.capitalize()} for {config.pipeline_id} from source system "
             f"{config.source_system} ({config.data_domain}). Technical owner "
-            f"{config.technical_owner}. Classification {classification}."
+            f"{config.technical_owner}. data_classification {classification}."
             + (" failed_rules lists the rules each row failed." if layer == "quarantine" else "")
         ),
         "table_properties": {

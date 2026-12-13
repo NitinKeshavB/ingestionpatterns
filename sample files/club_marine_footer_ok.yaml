@@ -16,9 +16,10 @@ team: insurance_squad                        # REQUIRED. Inherited from the fold
 technical_owner: your.name@allianz.com       # REQUIRED. Email
 layer: bronze
 delivery: daily                              # REQUIRED when source.yaml has more than one delivery
-data:
-  classification: confidential               # REQUIRED. internal | confidential | highly_confidential
-  pii: [pii_personal]                        # optional. The insured's name is in TIINAM
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was contact
 
 source:
   raw_path: club_marine/                     # REQUIRED. Folder inside the volume; files go to <raw_path>/<grain>/
@@ -50,7 +51,7 @@ raw_to_bronze:
     - {name: TISTATE, type: string, description: "State name, padded to 25."}
     - {name: TITTYPE, type: string, description: "Business type, such as *** NEW BUSINESS ***."}
     - {name: TIPOLN, type: string, description: "Policy number."}
-    - {name: TIINAM, type: string, description: "Insured name.", pii: [pii_personal]}
+    - {name: TIINAM, type: string, description: "Insured name.", aal_pii_category: contact}
     - {name: TITFR5, type: string, description: "Term from, as a dd/mm/yy date wrapped in an Excel-style text formula."}
     - {name: TITTO5, type: string, description: "Term to, in the same form as TITFR5."}
     - {name: TIPRO5, type: string, description: "Processing date, in the same form as TITFR5."}

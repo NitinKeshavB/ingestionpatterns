@@ -1,9 +1,0 @@
-Define Databricks Asset Bundle resources in this directory using the specification:
-https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources#job
-
-See ../../examples/jobs for starter configurations.
-
-resources:
-    jobs:
-        <job-name>:
-            <job-field-name>: <job-field-value>

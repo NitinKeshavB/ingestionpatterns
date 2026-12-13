@@ -1,6 +1,0 @@
-DEV:
-  hdfs_source_path: '/data/dev/gi/analytics/pds/mart/d_gi_mrt_pds'
-  local_target_path: '/mqfte_share/dev/pds/feeds/output/mnth'
-  meta_path: '/data/dev/gi/analytics/pds/aud/d_gi_aud_pds/aif_meta'
-  not_loaded_path: '/data/dev/gi/analytics/pds/aud/d_gi_aud_pds/aif_notloaded'
-  lob: 'gi'

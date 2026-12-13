@@ -1,9 +1,0 @@
-DEV:
-  hdfs_source_path: '/data/dev/gi/analytics/cdp/mart/d_gi_mrt_onemarketing/onemcsv'
-  local_target_path: '/campaign_cifs_share/sys/campaign/dev/onem_feed'
-  local_control_path: '/campaign_cifs_share/sys/campaign/dev/control/onem'
-  local_control_prefix: 'idpfeed_to_onem_'
-  control_timestamp: '%Y%m%d'
-  meta_path: '/data/dev/gi/analytics/cdp/aud/d_gi_aud_cdp/aif_meta_cdp'
-  not_loaded_path: '/data/dev/gi/analytics/cdp/aud/d_gi_aud_cdp/aif_notloaded'
-  lob: 'cdp'

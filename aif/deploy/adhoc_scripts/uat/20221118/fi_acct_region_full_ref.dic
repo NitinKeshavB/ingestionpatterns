@@ -1,4 +1,0 @@
-{
-"fi_acct_hierarchy_":["BUSINESS_UNIT string","MANAGER string","SALES_MANAGER string","MASTERNAME string","CHANNEL string","FI_SEGMENT string","INTERMEDIARY_ID string"],
-"fi_region_hierarchy_":["FI_PARTNER string","STATE string","REGION string","DPI_DESCRIPTION string","DPI string","INTERMEDIARY_ID string","ACCOUNT_MANAGER string"]
-}

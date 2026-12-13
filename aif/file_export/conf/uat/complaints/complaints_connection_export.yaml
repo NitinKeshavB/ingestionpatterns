@@ -1,6 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/com/mart/u_gi_mrt_complaints/error_report'
-  local_target_path: '/mqfte_share/uat/com/feeds/output/report'
-  meta_path: '/data/uat/gi/analytics/com/aud/u_gi_aud_com/aif_meta'
-  not_loaded_path: '/data/uat/gi/analytics/com/aud/u_gi_aud_com/aif_notloaded'
-  lob: 'complaints'

@@ -1,4 +1,0 @@
-Define SQL alert bundle resources here. Configure the query, evaluation, schedule,
-warehouse, and recipients for your use case before deploying.
-See ../../examples/alerts and the Databricks resource reference:
-https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources#alert

@@ -1,1 +1,0 @@
-CREATE EXTERNAL TABLE p_gi_lak_ref.com_topic_prefill_ref (   topic_for_prefill STRING,   iscurrent STRING,   topic STRING,   l1 STRING,   l2 STRING,   l3 STRING,   load_dt STRING,   file_name STRING ) STORED AS PARQUET LOCATION '/data/prod/gi/storage/retention/lake/p_gi_lak_ref/com_topic_prefill_ref';

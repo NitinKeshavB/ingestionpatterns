@@ -13,6 +13,14 @@ from typing import Any
 
 import yaml
 
+from lakeflow_framework.governance_tags import (
+    COLUMN_TAG,
+    SPEC_TABLE_TAGS,
+    default_column_pii,
+    governance_from_mapping,
+    refuse_legacy_keys,
+    validate_allowed,
+)
 from lakeflow_framework.support.sqlnames import IDENTIFIER, TYPE_NAME
 
 # autoloader, copy_into, and ctas land files in a raw table first. volume_files reads files that
@@ -143,8 +151,25 @@ UNRESOLVED = re.compile(r"\$\{[^}]+\}")
 CLOUD_PATH = re.compile(r"^(abfss|s3)://", re.IGNORECASE)
 EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 QUARANTINE_SUFFIX = "_qrntn"
-CLASSIFICATIONS = ("internal", "confidential", "highly_confidential")
-PII_LABELS = ("pii_health", "pii_basic", "pii_finance", "pii_biometric", "pii_personal")
+# Legacy names kept as aliases so older imports and error-message tests can be updated in one pass.
+# Prefer governance_tags.ALLOWED["data_classification"] / ["aal_pii_category"].
+CLASSIFICATIONS = (
+    "not_defined",
+    "internal",
+    "public",
+    "confidential",
+    "strictly_confidential",
+)
+PII_LABELS = (
+    "none",
+    "basic",
+    "contact",
+    "financial",
+    "health",
+    "biometric",
+    "special_category",
+    "not_defined",
+)
 
 
 class ConfigValidationError(Exception):
@@ -261,13 +286,12 @@ class ZipSource:
 
 @dataclass
 class Column:
-    """One bronze column. Sensitivity tags fall back to the bronze table when the column omits them."""
+    """One bronze column. ``aal_pii_category`` falls back from the table's ``pii_present``."""
 
     name: str
     type_name: str
     description: str = ""
-    classification: str = ""
-    pii: list[str] = field(default_factory=list)
+    aal_pii_category: str = "none"
 
 
 # What happens to a row that fails a rule. ``on_fail`` is set in one place only: on
@@ -291,10 +315,29 @@ class QualityRule:
 
 @dataclass
 class TableTags:
-    """Labels a written table carries. The same labels apply to raw, bronze, and quarantine unless a table overrides them."""
+    """Governed tags a written table carries.
 
-    classification: str
-    pii: list[str]
+    The same tags apply to raw, bronze, and quarantine unless a layer overrides them.
+    ``values`` holds the governed keys (``data_classification``, ``pii_present``, …).
+    Derived keys (``aal_source_system``, ``aal_quality_tier``, ``aal_environment``) are
+    filled when the registry builds the Unity Catalog tag set.
+    """
+
+    values: dict[str, str] = field(default_factory=dict)
+
+    @property
+    def data_classification(self) -> str:
+        return self.values.get("data_classification", "")
+
+    @property
+    def pii_present(self) -> str:
+        return self.values.get("pii_present", "")
+
+    def get(self, key: str, default: str = "") -> str:
+        return self.values.get(key, default)
+
+    def as_dict(self) -> dict[str, str]:
+        return dict(self.values)
 
 
 @dataclass
@@ -575,6 +618,7 @@ class PipelineConfig:
             "technical_owner": self.technical_owner,
             "layer": self.layer,
             "catalog": self.catalog,
+            "governance": self.tags["bronze"].as_dict(),
             "notify": {
                 "on_failure": list(self.notify_failure),
                 "on_success": list(self.notify_success),
@@ -741,7 +785,16 @@ def apply_extends(document: dict[str, Any], spec_path: Path) -> tuple[dict[str, 
 
 
 _TABLE_SHORTCUTS = frozenset(
-    {"name", "pipeline_id", "primary_keys", "columns", "mode", "pii", "classification"}
+    {
+        "name",
+        "pipeline_id",
+        "primary_keys",
+        "columns",
+        "mode",
+        "data_classification",
+        "pii_present",
+        "aal_pii_category",
+    }
 )
 
 
@@ -750,8 +803,8 @@ def expand_spec_documents(
 ) -> tuple[list[dict[str, Any]], list[str]]:
     """Expand a ``tables:`` group file into one document per table entry.
 
-    Shortcuts on each entry (``primary_keys``, ``mode``, ``pii``, …) map into the usual
-    nested sections; any other key deep-merges onto the shared document. Table entry wins.
+    Shortcuts on each entry (``primary_keys``, ``mode``, ``data_classification``, …) map into
+    the usual nested sections; any other key deep-merges onto the shared document. Table entry wins.
     """
 
     tables = document.get("tables")
@@ -804,13 +857,13 @@ def expand_spec_documents(
             source = dict(item.get("source") or {})
             source["mode"] = entry["mode"]
             item["source"] = source
-        if "pii" in entry or "classification" in entry:
-            data = dict(item.get("data") or {})
-            if "pii" in entry:
-                data["pii"] = entry["pii"]
-            if "classification" in entry:
-                data["classification"] = entry["classification"]
-            item["data"] = data
+        if "data_classification" in entry or "pii_present" in entry:
+            governance = dict(item.get("governance") or {})
+            if "data_classification" in entry:
+                governance["data_classification"] = entry["data_classification"]
+            if "pii_present" in entry:
+                governance["pii_present"] = entry["pii_present"]
+            item["governance"] = governance
         expanded.append(item)
     return expanded, errors
 
@@ -1146,8 +1199,12 @@ def _validate_one(document: dict[str, Any], label: str) -> tuple[list[str], Pipe
 
     domain, data_domain, team, technical_owner = _ownership(document, label, errors)
     notify_failure, notify_success = _notify(document, technical_owner, label, errors)
-    tags = _tags(document, raw_target, bronze_target, quarantine, has_raw, label, errors)
+    refuse_legacy_keys(document, label, errors)
+    tags = _tags(
+        document, raw_target, bronze_target, quarantine, has_raw, label, errors, domain=domain
+    )
     columns = _columns(raw_to_bronze.get("columns"), tags.get("bronze"), label, errors)
+    _check_pii_consistency(tags.get("bronze"), columns, label, errors)
     if dedup and watermark and str(watermark) not in {column.name for column in columns}:
         errors.append(
             f"{label}: dedup sequences on watermark_column '{watermark}', "
@@ -1994,8 +2051,7 @@ def _table_document(schema: str, table: str, tags: TableTags) -> dict[str, Any]:
     return {
         "schema": schema,
         "table": table,
-        "classification": tags.classification,
-        "pii": list(tags.pii),
+        **tags.as_dict(),
     }
 
 
@@ -2004,8 +2060,7 @@ def _column_document(column: Column) -> dict[str, Any]:
         "name": column.name,
         "type": column.type_name,
         "description": column.description,
-        "classification": column.classification,
-        "pii": list(column.pii),
+        COLUMN_TAG: column.aal_pii_category,
     }
 
 
@@ -2051,23 +2106,58 @@ def _tags(
     has_raw: bool,
     label: str,
     errors: list[str],
+    *,
+    domain: str | None = None,
 ) -> dict[str, TableTags]:
-    shared = document.get("data", {})
-    if not isinstance(shared, dict):
-        errors.append(f"{label}: data must be a mapping")
+    shared = document.get("governance", {})
+    if shared is None:
         shared = {}
+    if not isinstance(shared, dict):
+        errors.append(f"{label}: governance must be a mapping")
+        shared = {}
+    # Manifests and older canonical documents may carry tags only on the bronze target.
+    if not shared:
+        shared = {
+            key: value for key, value in bronze_target.items() if key in SPEC_TABLE_TAGS
+        }
+    if not shared and "data" not in document:
+        errors.append(
+            f"{label}: governance is required "
+            f"(data_classification and pii_present at minimum)"
+        )
     found: dict[str, TableTags] = {}
     layers = [("bronze", bronze_target), ("quarantine", quarantine)]
     if has_raw:
         layers.insert(0, ("raw", raw_target))
     for layer, section in layers:
-        if layer == "quarantine" and not section and "classification" not in shared:
-            # No quarantine block and no shared labels (a manifest copy of a table without
-            # quarantine): it has bronze's labels, as an omitted block always meant.
+        # Layer sections only override governed keys that sit on the target block itself.
+        overrides = {
+            key: value
+            for key, value in section.items()
+            if key
+            in {
+                "data_classification",
+                "pii_present",
+                "retention_class",
+                "aal_backup_policy",
+                "aal_business_domain",
+                "data_availability",
+                "data_integrity",
+                "cif_flag",
+                "aal_cif_category",
+                "regulatory_scope",
+                "data_residency",
+                "data_owner",
+                "cost_center",
+                "aal_owning_oe",
+            }
+        }
+        if layer == "quarantine" and not section and not overrides:
+            # No quarantine block: it inherits bronze's tags, as an omitted block always meant.
             if "bronze" in found:
                 found[layer] = found["bronze"]
             continue
-        tags = _layer_tags(shared, section, f"{label}: {layer}", errors)
+        tags = _layer_tags(shared, overrides, f"{label}: {layer}", errors, domain=domain)
         if tags is not None:
             found[layer] = tags
     return found
@@ -2078,43 +2168,13 @@ def _layer_tags(
     section: Mapping[str, Any],
     label: str,
     errors: list[str],
+    *,
+    domain: str | None = None,
 ) -> TableTags | None:
-    classification = section.get("classification", shared.get("classification"))
-    pii_value = section["pii"] if "pii" in section else shared.get("pii")
-    kind = _classification(classification, label, errors)
-    pii = _pii(pii_value, label, errors)
-    if kind is None:
+    values = governance_from_mapping(shared, section, label, errors, domain=domain)
+    if values is None:
         return None
-    return TableTags(kind, pii)
-
-
-def _classification(value: Any, label: str, errors: list[str]) -> str | None:
-    if value is None or str(value).strip() == "":
-        errors.append(
-            f"{label}: classification is required and must be one of {', '.join(CLASSIFICATIONS)}"
-        )
-        return None
-    text = str(value)
-    if text not in CLASSIFICATIONS:
-        errors.append(f"{label}: classification must be one of {', '.join(CLASSIFICATIONS)}")
-        return None
-    return text
-
-
-def _pii(value: Any, label: str, errors: list[str]) -> list[str]:
-    if value is None:
-        return []
-    if not isinstance(value, list):
-        errors.append(f"{label}: pii must be a list")
-        return []
-    names: list[str] = []
-    for item in value:
-        text = str(item)
-        if text not in PII_LABELS:
-            errors.append(f"{label}: pii value '{text}' must be one of {', '.join(PII_LABELS)}")
-        else:
-            names.append(text)
-    return names
+    return TableTags(values)
 
 
 def _email(value: Any, key: str, label: str, errors: list[str]) -> str | None:
@@ -2371,8 +2431,8 @@ def _columns(value: Any, defaults: TableTags | None, label: str, errors: list[st
             errors.append(f"{label}: column type '{type_name}' is not allowed")
             continue
         description = _column_description(item, name, label, errors)
-        classification, pii = _column_tags(item, name, defaults, label, errors)
-        columns.append(Column(name, type_name, description, classification, pii))
+        category = _column_pii(item, name, defaults, label, errors)
+        columns.append(Column(name, type_name, description, category))
     return columns
 
 
@@ -2463,27 +2523,48 @@ def _column_description(item: Mapping[str, Any], name: str, label: str, errors: 
     return raw.strip()
 
 
-def _column_tags(
+def _column_pii(
     item: Mapping[str, Any],
     name: str,
     defaults: TableTags | None,
     label: str,
     errors: list[str],
-) -> tuple[str, list[str]]:
+) -> str:
     column_label = f"{label}: column '{name}'"
     if "classification" in item:
-        classification = _classification(item.get("classification"), column_label, errors) or ""
-    elif defaults is not None:
-        classification = defaults.classification
-    else:
-        classification = ""
+        errors.append(
+            f"{column_label}: column 'classification' is removed; governance has no "
+            f"column-level classification tag. Use table governance.data_classification"
+        )
     if "pii" in item:
-        pii = _pii(item.get("pii"), column_label, errors)
-    elif defaults is not None:
-        pii = list(defaults.pii)
-    else:
-        pii = []
-    return classification, pii
+        errors.append(
+            f"{column_label}: column 'pii' is replaced by '{COLUMN_TAG}' "
+            f"(none|basic|contact|financial|health|biometric|special_category|not_defined)"
+        )
+    if COLUMN_TAG in item:
+        raw = item.get(COLUMN_TAG)
+        if raw is None or str(raw).strip() == "":
+            errors.append(f"{column_label}: {COLUMN_TAG} must not be empty when set")
+            return "none"
+        text = str(raw).strip()
+        return validate_allowed(COLUMN_TAG, text, column_label, errors) or "none"
+    pii_present = defaults.pii_present if defaults is not None else "false"
+    return default_column_pii(pii_present)
+
+
+def _check_pii_consistency(
+    bronze: TableTags | None, columns: list[Column], label: str, errors: list[str]
+) -> None:
+    if bronze is None:
+        return
+    if bronze.pii_present != "false":
+        return
+    for column in columns:
+        if column.aal_pii_category not in ("", "none"):
+            errors.append(
+                f"{label}: governance.pii_present is 'false' but column '{column.name}' "
+                f"has {COLUMN_TAG} '{column.aal_pii_category}'"
+            )
 
 
 def _table_on_fail(raw_to_bronze: Mapping[str, Any], label: str, errors: list[str]) -> str:

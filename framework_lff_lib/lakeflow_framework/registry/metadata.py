@@ -260,34 +260,35 @@ def _column_rows(
 ) -> list[dict[str, Any]]:
     """One version per column of each table the pipeline writes."""
 
+    from lakeflow_framework.governance_tags import COLUMN_TAG, default_column_pii
+
     scope = _scope(config)
     rows: list[dict[str, Any]] = []
     for layer in config.layers:
         table_name = config.table_name(layer)
         tags = config.tags[layer]
+        default_pii = default_column_pii(tags.pii_present)
         fields = [
-            (column.name, column.type_name, column.description, column.classification, column.pii)
+            (column.name, column.type_name, column.description, column.aal_pii_category)
             for column in config.columns
         ]
         if not fields and layer == "raw":
             fields = [
-                (column.name, "string", "", tags.classification, [])
-                for column in config.fixed_columns
+                (column.name, "string", "", default_pii) for column in config.fixed_columns
             ]
         seen_names = {name for name, *_rest in fields}
-        extras = audit_columns(config, layer, tags.classification)
+        extras = audit_columns(config, layer, default_pii)
         if layer == "quarantine":
             extras.append(
                 (
                     "failed_rules",
                     "array<string>",
                     "Rules that failed for this row",
-                    tags.classification,
-                    [],
+                    default_pii,
                 )
             )
         fields += [extra for extra in extras if extra[0] not in seen_names]
-        for ordinal, (name, type_name, description, classification, pii) in enumerate(
+        for ordinal, (name, type_name, description, aal_pii_category) in enumerate(
             fields, start=1
         ):
             record = {
@@ -295,8 +296,7 @@ def _column_rows(
                 "ordinal": ordinal,
                 "data_type": type_name,
                 "description": description,
-                "classification": classification,
-                "pii": ", ".join(pii),
+                COLUMN_TAG: aal_pii_category,
             }
             rows.append(
                 _object(
@@ -339,16 +339,18 @@ def observed_column_rows(
     description; one that came from the files has none, because nobody described it.
     """
 
+    from lakeflow_framework.governance_tags import COLUMN_TAG, default_column_pii
+
     recorded = recorded_at or _now()
     scope = _scope(config)
     root = pipeline_stable_key(config)
     rows: list[dict[str, Any]] = []
     for layer, found in observed.items():
         table_name = config.table_name(layer)
-        classification = config.tags[layer].classification
+        default_pii = default_column_pii(config.tags[layer].pii_present)
         described = {
             name: description
-            for name, _type, description, _cls, _pii in audit_columns(config, layer, classification)
+            for name, _type, description, _pii in audit_columns(config, layer, default_pii)
         }
         if layer == "quarantine":
             described.update(QUARANTINE_ONLY_COLUMNS)
@@ -358,8 +360,7 @@ def observed_column_rows(
                 "ordinal": ordinal,
                 "data_type": type_name.lower(),
                 "description": described.get(name, ""),
-                "classification": classification,
-                "pii": "",
+                COLUMN_TAG: default_pii if name in described else "none",
             }
             rows.append(
                 _object(
@@ -379,19 +380,19 @@ def observed_column_rows(
 
 
 def audit_columns(
-    config: PipelineConfig, layer: str, classification: str
-) -> list[tuple[str, str, str, str, list[str]]]:
-    """The audit columns a table carries, as (name, type, description, classification, pii).
+    config: PipelineConfig, layer: str, aal_pii_category: str = "none"
+) -> list[tuple[str, str, str, str]]:
+    """The audit columns a table carries, as (name, type, description, aal_pii_category).
 
     The same set on every bronze and quarantine table of a load type, so a reader can rely on it.
     The raw table of a frozen method carries only what the file read gives it.
     """
 
-    def column(name: str, type_name: str) -> tuple[str, str, str, str, list[str]]:
-        return (name, type_name, AUDIT_COLUMN_DESCRIPTIONS[name], classification, [])
+    def column(name: str, type_name: str) -> tuple[str, str, str, str]:
+        return (name, type_name, AUDIT_COLUMN_DESCRIPTIONS[name], aal_pii_category)
 
     from_files = config.load_method != "database_table"
-    found: list[tuple[str, str, str, str, list[str]]] = []
+    found: list[tuple[str, str, str, str]] = []
     if from_files:
         found += [column(SRC_FILE_PATH, "string"), column(SRC_FILE_NAME, "string")]
     if layer == "raw":
@@ -419,17 +420,20 @@ def _column_hash(record: Mapping[str, Any]) -> str:
     Other pipeline edits do not. Returning to an older value opens a version too.
     """
 
+    from lakeflow_framework.governance_tags import COLUMN_TAG
+
     versioned = {
         "ordinal": record["ordinal"],
         "data_type": record["data_type"],
         "description": record["description"],
-        "classification": record["classification"],
-        "pii": record["pii"],
+        COLUMN_TAG: record.get(COLUMN_TAG, ""),
     }
     return _digest(json.dumps(versioned, sort_keys=True, separators=(",", ":")))
 
 
 def _table_record(config: PipelineConfig, layer: str) -> dict[str, Any]:
+    from lakeflow_framework.governance_tags import quality_tier_for_layer
+
     tags = config.tags[layer]
     record = {
         "layer": layer,
@@ -437,8 +441,9 @@ def _table_record(config: PipelineConfig, layer: str) -> dict[str, Any]:
         "data_domain": config.data_domain,
         "team": config.team,
         "technical_owner": config.technical_owner,
-        "classification": tags.classification,
-        "pii": ", ".join(tags.pii),
+        **tags.as_dict(),
+        "aal_source_system": config.source_system,
+        "aal_quality_tier": quality_tier_for_layer(layer),
         "pipeline_id": config.pipeline_id,
         "job_name": config.job_name,
         "load_method": config.load_method,

@@ -1,6 +1,0 @@
-QA:
-  hdfs_source_path: '/data/qa/gi/analytics/wpc/mart/q_gi_mrt_wpc_feed/csv'
-  local_target_path: '/mqfte_share/qa/processing/wpc'
-  meta_path: '/data/qa/gi/analytics/wpc/aud/q_gi_aud_wpc/aif_meta'
-  not_loaded_path: '/data/qa/gi/analytics/wpc/aud/q_gi_aud_wpc/aif_notloaded'
-  lob: 'wpc'

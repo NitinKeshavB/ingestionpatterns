@@ -68,9 +68,10 @@ requested_by: finance            # optional; who asked for the table
 layer: bronze                    # optional; only bronze exists
 technical_owner: a.b@jll.com     # optional; falls back to the source owner
 notify: {on_failure: [a@jll.com], on_success: []}   # optional; failure goes to the owner
-data:
-  classification: internal       # internal | confidential | highly_confidential
-  pii: [pii_finance]             # pii_health pii_basic pii_finance pii_biometric pii_personal
+governance:
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"            # "true" | "false" | not_defined
+  # optional: retention_class, aal_backup_policy, aal_business_domain, …
 # tables: [...]                  # instead of one table, a group: a profile plus short entries
 
 source:                          # section 2
@@ -224,7 +225,7 @@ Not every format takes every value:
 
 | Aspect | What the spec controls | What the framework fixes |
 | --- | --- | --- |
-| Columns | `name` (identifier), `type` (default `string`; a plain type with optional `(p,s)`, such as `decimal(18,2)`), `description`, `classification`, `pii` | No `array<...>`, `struct<...>`, `map<...>`: the type pattern refuses `<` `>` |
+| Columns | `name` (identifier), `type` (default `string`; a plain type with optional `(p,s)`, such as `decimal(18,2)`), `description`, `aal_pii_category` (`none` \| `basic` \| `contact` \| `financial` \| `health` \| `biometric` \| `special_category` \| `not_defined`) | No `array<...>`, `struct<...>`, `map<...>`: the type pattern refuses `<` `>` |
 | Nullability | Nothing on the column. There is **no `nullable` or `NOT NULL`**. Write a rule: `{name: id_present, expression: "id IS NOT NULL"}` and choose its `on_fail` | Keys of `scd1`/`scd2` and the watermark get `not_null_<col>`. Every declared column gets `cast_<col>` |
 | Clustering | `bronze.cluster_by`, up to 4 | `_ingest_timestamp` is always put first, then your keys, cut to 4 in total: **your fourth key is dropped**. Without `cluster_by`, an `scd` table clusters on its first 3 `primary_keys` |
 | Partitioning | **Not available.** There is no `partition_by`; every table uses liquid clustering | |

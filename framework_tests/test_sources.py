@@ -20,8 +20,9 @@ team: reporting_squad
 technical_owner: reporting.owner@jll.com
 layer: bronze
 requested_by: reporting
-data:
-  classification: internal
+governance:
+  data_classification: internal
+  pii_present: "false"
 raw_to_bronze:
   bronze: {{schema: {system}_bronze, table: things}}
   columns:

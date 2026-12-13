@@ -1,6 +1,0 @@
-DEV:
- hdfs_source_path: '/data/dev/gi/analytics/rein/mart/d_gi_mrt_rein/reincsv'
- local_target_path: '/mqfte_share/dev/processing/rein'
- meta_path: '/data/dev/gi/analytics/rein/aud/d_gi_aud_rein/aif_meta'
- not_loaded_path: '/data/dev/gi/analytics/rein/aud/d_gi_aud_rein/aif_meta_notloaded'
- lob: 'rein'

@@ -1,9 +1,0 @@
-# Workspace target: uat-default. Instantiates the IDP profiling and DQ mapping.
-resources:
-  catalogs:
-    aal2_test_uat_idp:
-      $ref: $defs/catalogs/idp
-      $vars:
-        env: uat
-        schema_prefix: u_
-      name: aal2_test_uat_idp

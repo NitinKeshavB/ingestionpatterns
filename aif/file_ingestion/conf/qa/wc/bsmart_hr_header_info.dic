@@ -1,3 +1,0 @@
-{
-"PIDWHRExtract": ["pid_code string","Employee_id string","Lan_id string","last_name string","first_name string","Charge_centre string","Position_Description string","Job_Code string","Join_date string","code_1 string","code_2 string","code_3 string","Job_Description string","contact string","work_location string","Cost_centre string","CC_Agency string","Cost_Centre_description string","Email string","Mobile_no string","Phone_no string","Row_num string"]
-}

@@ -4,8 +4,9 @@ data_domain: customers
 requested_by: erp
 delivery: nightly
 
-data:
-  classification: confidential
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   table: sales.customers             # REQUIRED. database.table. sales is the MySQL database. There is no fetch.database.

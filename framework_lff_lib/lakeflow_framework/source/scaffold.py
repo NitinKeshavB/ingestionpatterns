@@ -139,8 +139,9 @@ layer: bronze
 job_name: {source}_{delivery}
 delivery: {delivery}
 {requested_by_line}
-data:
-  classification: internal
+governance:
+  data_classification: internal
+  pii_present: "false"
 
 source_to_raw:
   method: autoloader
@@ -165,7 +166,7 @@ raw_to_bronze:
 
 # A quarantine table exists only with rules or a quarantine: block. Rows that fail a rule go to
 # <bronze table>_qrntn in the bronze schema, with bronze's columns plus failed_rules. Add a
-# quarantine: block to override its table, schema, classification, or pii, or to quarantine the
+# quarantine: block to override its table, schema, or governance tags, or to quarantine the
 # framework's own checks without writing rules. With neither, a row failing those checks is dropped.
 """
 
@@ -176,8 +177,9 @@ pipeline_id: {source}_{table}
 data_domain: {table}
 description: TODO describe the table
 {delivery_line}
-data:
-  classification: internal
+governance:
+  data_classification: internal
+  pii_present: "false"
 
 # The files for this table: a volume in the source system's raw schema, and a folder in it.
 source:
@@ -198,7 +200,7 @@ raw_to_bronze:
 
 # A quarantine table exists only with rules or a quarantine: block. Rows that fail a rule go to
 # <bronze table>_qrntn in the bronze schema, with bronze's columns plus failed_rules. Add a
-# quarantine: block to override its table, schema, classification, or pii, or to quarantine the
+# quarantine: block to override its table, schema, or governance tags, or to quarantine the
 # framework's own checks without writing rules. With neither, a row failing those checks is dropped.
 """
 
@@ -207,8 +209,9 @@ pipeline_id: {source}_{table}
 data_domain: {table}
 description: TODO describe the table
 {delivery_line}
-data:
-  classification: internal
+governance:
+  data_classification: internal
+  pii_present: "false"
 
 # The table in the source database. snapshot mirrors the source each run. With primary_keys under
 # raw_to_bronze, a row the source no longer has is kept and closed, not deleted (soft delete).
@@ -228,7 +231,7 @@ raw_to_bronze:
 
 # A quarantine table exists only with rules or a quarantine: block. Rows that fail a rule go to
 # <bronze table>_qrntn in the bronze schema, with bronze's columns plus failed_rules. Add a
-# quarantine: block to override its table, schema, classification, or pii, or to quarantine the
+# quarantine: block to override its table, schema, or governance tags, or to quarantine the
 # framework's own checks without writing rules. With neither, a row failing those checks is dropped.
 """
 

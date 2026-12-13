@@ -77,10 +77,10 @@ def test_a_new_table_gets_its_tags_and_column_tags():
     assert statements == spark.ran
     (table_tags,) = [s for s in statements if s.startswith(f"ALTER STREAMING TABLE {QUOTED} SET")]
     for pair in (
-        "'classification' = 'confidential'",
+        "'data_classification' = 'confidential'",
         "'domain' = 'finance'",
         "'owner' = 'billing'",
-        "'pii' = 'pii_finance'",
+        "'pii_present' = 'true'",
         "'layer' = 'bronze'",
         "'pipeline_id' = 'billing_invoices'",
         "'load_method' = 'autoloader'",
@@ -89,7 +89,7 @@ def test_a_new_table_gets_its_tags_and_column_tags():
         assert pair in table_tags
     assert (
         f"ALTER STREAMING TABLE {QUOTED} ALTER COLUMN `amount` SET TAGS "
-        "('classification' = 'confidential', 'pii' = 'pii_finance')"
+        "('aal_pii_category' = 'not_defined')"
     ) in statements
     # Raw and quarantine are not in information_schema yet, so they wait for the next run.
     assert not any("billing_raw" in statement or "qrntn" in statement for statement in statements)
@@ -110,7 +110,7 @@ def test_an_unchanged_spec_changes_nothing():
         column_tags=[
             {"table_name": BRONZE, "column_name": column, "tag_name": name, "tag_value": value}
             for column in ("invoice_id", "amount")
-            for name, value in (("classification", "confidential"), ("pii", "pii_finance"))
+            for name, value in (("aal_pii_category", "not_defined"),)
         ],
     )
     assert apply_metadata(spark, rows, "framework_dev", apply=True) == []
@@ -119,9 +119,9 @@ def test_an_unchanged_spec_changes_nothing():
 def test_a_removed_tag_is_unset_and_a_changed_comment_is_set():
     declared = declared_metadata(_rows())
     declared.comments[(BRONZE, "amount")] = "Invoice amount, it's in AUD"
-    declared.table_tags[BRONZE].pop("pii")
+    declared.table_tags[BRONZE].pop("pii_present")
     applied_tags = [
-        {"table_name": BRONZE, "tag_name": "pii", "tag_value": "pii_finance"},
+        {"table_name": BRONZE, "tag_name": "pii_present", "tag_value": "true"},
         {"table_name": BRONZE, "tag_name": "cost_centre", "tag_value": "x"},
     ]
     spark = _Spark(table_tags=applied_tags)
@@ -129,7 +129,7 @@ def test_a_removed_tag_is_unset_and_a_changed_comment_is_set():
 
     applied, existing = applied_metadata(spark.answers)
     statements = plan_statements(declared, applied, existing)
-    assert f"ALTER STREAMING TABLE {QUOTED} UNSET TAGS ('pii')" in statements
+    assert f"ALTER STREAMING TABLE {QUOTED} UNSET TAGS ('pii_present')" in statements
     # A tag the framework does not own is left alone.
     assert not any("cost_centre" in statement for statement in statements)
     assert (

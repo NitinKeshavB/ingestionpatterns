@@ -1,6 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/cdsw/mart/u_gi_mrt_cdsw/csv'
-  local_target_path: '/mqfte_share/uat/processing/cdsw'
-  meta_path: '/data/uat/gi/analytics/cdsw/aud/u_gi_aud_cdsw/aif_meta'
-  not_loaded_path: '/data/uat/gi/analytics/cdsw/aud/u_gi_aud_cdsw/aif_notloaded'
-  lob: 'cdsw'

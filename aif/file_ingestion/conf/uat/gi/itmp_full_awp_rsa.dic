@@ -1,3 +1,0 @@
-{
-"allianz_offer_rsa":["POLICY_NUMBER string","RENEWAL_START_DATE string","RSA_ACTIVE_CHECK_DAYS string","VIN string","REGO string","MOBILE string","EMAIL_ADDRESS string","CUSTOMER_FIRST_NAME string","CUSTOMER_SURNAME string","COMPANY_NAME string","APARTMENT_NUMBER string","HOUSE_NUMBER string","STREET_NAME string","STREET_TYPE string","STREET_ADDRESS string","SUBURB string","POSTCODE string","STATE string"]
-}

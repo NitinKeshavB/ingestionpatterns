@@ -1,9 +1,0 @@
-# Workspace target: dev-default. Instantiates the reusable core-domain model.
-resources:
-  catalogs:
-    aal_dev_idp:
-      $ref: $defs/catalogs/idp
-      $vars:
-        env: dev
-        schema_prefix: d_
-      name: aal_dev_idp

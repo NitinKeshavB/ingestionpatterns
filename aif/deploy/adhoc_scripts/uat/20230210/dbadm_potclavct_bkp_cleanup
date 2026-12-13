@@ -1,3 +1,0 @@
-hadoop fs -rmr /data/uat/gi/staging/retention/stage/u_gi_stg_dwh/dbadm_potclavct_new
-hadoop fs -rmr /data/uat/gi/storage/retention/lake/u_gi_lak_dwh/dbadm_potclavct_new
-hadoop fs -rmr /data/uat/gi/storage/retention/lake/u_gi_lak_dwh/dbadm_potclavct_20230210

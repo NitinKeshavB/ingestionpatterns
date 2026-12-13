@@ -7,8 +7,9 @@ layer: bronze  # optional. bronze is the only layer
 job_name: claims_db_nightly  # optional. Defaults to <source_system>_<delivery>
 delivery: nightly  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
 
-data:  # REQUIRED. classification is required; pii is optional
-  classification: internal  # REQUIRED. internal | confidential | highly_confidential
+governance:  # REQUIRED. data_classification and pii_present are required
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 # snapshot replaces bronze with the source table on every run.
 source:  # REQUIRED. Where the rows come from and how they are read
@@ -19,7 +20,7 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
   bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
     schema: claims_db_bronze  # optional. Bronze schema. Default <source>_bronze
     table: codes  # optional. Bronze table. Default is the pipeline_id
-  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+  columns:  # optional list. Each: name required, type (default string), description, aal_pii_category
     - name: code  # REQUIRED. Column name
       type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Claim code  # optional. Column comment

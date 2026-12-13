@@ -1,4 +1,0 @@
-{
-    "FI_Training_Reference" : ["intermediary string","afsl_ar string","person_job_type string","bdm string","bdm_email string","products string","safire_roles string","course string","required_flag string","course_type string"],
-    "Auto_Training_Reference" : ["intermediary string","safire_intermediary_code string","learning_code string","bdm string","bdm_email string","products string","safire_roles string","course string","required_flag string","course_type string"]
-}

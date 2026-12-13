@@ -1,8 +1,0 @@
-{
-    "ABS_Claims_List_": [
-        "clm_key string",
-        "clm_year string",
-        "clm_no string",
-        "clm_class_cd string"
-    ]
-}

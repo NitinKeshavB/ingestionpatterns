@@ -48,8 +48,9 @@ layer: bronze
 job_name: legacy_daily
 delivery: daily
 requested_by: legacy
-data:
-  classification: internal
+governance:
+  data_classification: internal
+  pii_present: "false"
 source_to_raw:
   method: copy_into
   source:
@@ -663,7 +664,7 @@ def test_extends_profile_and_table_group_expand(tmp_path: Path) -> None:
         path.unlink()
     (tmp_path / "profiles").mkdir()
     (tmp_path / "profiles" / "db_merge_confidential.yaml").write_text(
-        "data:\n  classification: confidential\nsource:\n  mode: merge\n",
+        'governance:\n  data_classification: confidential\n  pii_present: "false"\nsource:\n  mode: merge\n',
         encoding="utf-8",
     )
     group = tmp_path / "sources" / "claims_db" / "actuarial" / "claims_tables.yaml"
@@ -680,7 +681,7 @@ tables:
     source:
       table: dbo.claims
     primary_keys: [claim_id]
-    pii: [pii_basic]
+    pii_present: "true"
     raw_to_bronze:
       columns:
         - name: claim_id
@@ -706,8 +707,8 @@ tables:
     ]
     claims = next(t.config for t in system.tables if t.config.pipeline_id == "claims_db_claims")
     parties = next(t.config for t in system.tables if t.config.pipeline_id == "claims_db_parties")
-    assert claims.tags["bronze"].classification == "confidential"
-    assert claims.tags["bronze"].pii == ["pii_basic"]
+    assert claims.tags["bronze"].data_classification == "confidential"
+    assert claims.tags["bronze"].pii_present == "true"
     assert isinstance(claims.source_options, DatabaseSourceOptions)
     assert claims.source_mode == "merge"  # from profile
     assert parties.source_mode == "snapshot"  # table entry beats profile
@@ -1028,7 +1029,7 @@ def test_a_spec_with_no_project_sits_next_to_source_yaml(bundle: Path) -> None:
         table for table in system.tables if table.config.pipeline_id == "billing_reference"
     )
     assert plain.requested_by == ""
-    text = text.replace("data:", "requested_by: billing\ndata:")
+    text = text.replace("governance:", "requested_by: billing\ngovernance:")
     (source / "billing_reference.yaml").write_text(text, "utf-8")
     with pytest.raises(ConfigValidationError) as caught:
         load_sources(bundle)

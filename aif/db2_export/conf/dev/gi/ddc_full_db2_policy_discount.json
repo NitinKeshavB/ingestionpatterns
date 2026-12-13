@@ -1,9 +1,0 @@
-{
-	"policy_discount": {
-			"primary_key" : "POLICYNUMBER",
-			"access_groups": ["DB2LAALP","DWHUSER","APPAAL","DB2LTCS","PPI202"],
-			"index_cols" : [],
-			"not_null_cols" : ["DISCOUNT_CODE","POLICYNUMBER"],
-			"columns_list" : ["DISCOUNT_CODE VARCHAR(255)", "POLICYNUMBER VARCHAR(255)"]
-		}
-}

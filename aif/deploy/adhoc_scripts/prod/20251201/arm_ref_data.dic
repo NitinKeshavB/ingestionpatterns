@@ -1,3 +1,0 @@
-{
-"policy_valuation_subclass_mapping": ["CMPNY STRING","BRCH STRING","PREM_CLS STRING","PROD_CLS STRING","OWNERSHIP STRING","GNAT_LOSS STRING","CLM_TYP1 STRING","RISK_CLS STRING","Pol_key_1 STRING","Date_criteria STRING","Valuation_subclass STRING","GI_Flag STRING","Premium_subclass STRING"]
-}

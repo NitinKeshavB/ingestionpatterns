@@ -1,3 +1,0 @@
-{
-"direct_effective_plan":["APRA string","CHANNEL string","BEG_MONTH string","NB_RISKS_PLAN string","NB_PREM_PLAN string","RENEWAL_RATE_PLAN string","RENEWAL_RISKS_AVAILABLE_PLAN string","RENEWAL_RISKS_WRITTEN_PLAN string","RENEWAL_PREM_PLAN string","ENDORSEMENT_PREM_PLAN string","NET_RISKS_CANC_PLAN string","CANC_PREM_PLAN string","PROCESSED_PREM_PLAN string","TOTAL_RISKS_PLAN string","RISK_STATE string"]
-}

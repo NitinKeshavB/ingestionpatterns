@@ -1,5 +1,0 @@
-{
-"ALLIANZ_CTP_RTS":["company_name string","rts_folder_id string","rts_policy_no string","issue_dt string","occup_type string","no_of_pages string","document_name string","customer_name string","mailpack_id string","postal_address string","postal_barcode string"],
-"ALLIANZ_RTS":["company_name string","rts_folder_id string","rts_policy_no string","issue_dt string","occup_type string","no_of_pages string","document_name string","customer_name string","mailpack_id string","postal_address string","postal_barcode string"],
-"ALLIANZ_UPC_RTS":["company_name string","rts_folder_id string","rts_policy_no string","issue_dt string","occup_type string","no_of_pages string","document_name string","customer_name string","mailpack_id string","postal_address string","postal_barcode string"]
-}

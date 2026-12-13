@@ -1,5 +1,0 @@
-valuation_subclass,risk_class,dt_occ,large_method,large_threshold,inflation_index,historical_periods,Inflated_triangles_required
-MACA,CTP,< 1 Dec 2017,Cap/Excess,800000,AWE NSW,60,Y
-MAIA,CTP,>= 1 Dec 2017,None,None,AWE NSW,60,Y
-CTP QLD,QTP,N/A,Cap/Excess,550000,AWE QLD,60,Y
-CTP SA,STP,N/A,Cap/Excess,900000,AWE SA,60,Y

@@ -16,9 +16,10 @@ team: finance_squad                                              # REQUIRED. Inh
 technical_owner: nitinkeshav.bolla@allianz.com                   # REQUIRED. Inherited from the source owner when omitted. Email
 layer: bronze                                                    # optional. bronze (the only layer)
 delivery: cm_daily                                               # REQUIRED when source.yaml has more than one delivery. A name under deliveries
-data:                                                            # REQUIRED. classification is required; pii is optional
-  classification: confidential                                   # REQUIRED. internal | confidential | highly_confidential
-  pii: [pii_personal]                                            # optional. A list of pii_health | pii_basic | pii_finance | pii_biometric | pii_personal
+governance:                                                            # REQUIRED. data_classification and pii_present are required
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was contact
 
 source:                                                          # REQUIRED. The files: where they are, their format, and how they arrive
   volume: cm_extract                                             # REQUIRED here (source.yaml names only the schema). A volume of the raw schema; create it first
@@ -48,7 +49,7 @@ raw_to_bronze:                                                   # REQUIRED. bro
     - {name: TISTATE, type: string, description: "State name, padded to 25."}                                          # name REQUIRED; type string | int | bigint | double | decimal(p,s) | date | timestamp ...; description, classification, pii optional
     - {name: TITTYPE, type: string, description: "Business type, such as *** NEW BUSINESS ***."}
     - {name: TIPOLN, type: string, description: "Policy number."}
-    - {name: TIINAM, type: string, description: "Insured name.", pii: [pii_personal]}
+    - {name: TIINAM, type: string, description: "Insured name.", aal_pii_category: contact}
     - {name: TITFR5, type: string, description: "Term from, a dd/mm/yy date written as an Excel-style text formula."}
     - {name: TITTO5, type: string, description: "Term to, in the same form as TITFR5."}
     - {name: TIPRO5, type: string, description: "Processing date, in the same form as TITFR5."}

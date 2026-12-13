@@ -8,10 +8,10 @@ job_name: abs_daily  # optional. Defaults to <source_system>_<delivery>
 delivery: daily  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
 requested_by: fdh  # optional. Who asked for the table. Equals the project folder when the spec is in one
 
-data:  # REQUIRED. classification is required; pii is optional
-  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
-  pii:  # optional. Sensitivity tags. A list
-    - pii_finance
+governance:  # REQUIRED. data_classification and pii_present are required
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "true"  # "true" | "false" | not_defined
+  # migrated from data.pii; strongest was financial
 
 source:  # REQUIRED. Where the rows come from and how they are read
   raw_path: invoices/  # folder inside the volume. Required with acknowledge or zip. Omitted: the volume itself
@@ -31,15 +31,14 @@ raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
   primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
     - invoice_id
   watermark_column: updated_at  # REQUIRED for scd1 and scd2. Moves forward on every change
-  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+  columns:  # optional list. Each: name required, type (default string), description, aal_pii_category
     - name: invoice_id  # REQUIRED. Column name
       type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Invoice identifier  # optional. Column comment
     - name: amount  # REQUIRED. Column name
       type: decimal(18,2)  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: Invoice amount  # optional. Column comment
-      pii:  # optional. Sensitivity tags for this column
-        - pii_finance
+      aal_pii_category: financial
     - name: updated_at  # REQUIRED. Column name
       type: timestamp  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
       description: When the source last updated the invoice  # optional. Column comment

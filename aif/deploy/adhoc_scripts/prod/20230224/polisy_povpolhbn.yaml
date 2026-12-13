@@ -1,8 +1,0 @@
-UAT:
-  DDL_SCRIPT: polisy_povpolhbn.ddl
-  DB_NAME: u_gi_lak_dwh
-  DB_LOC: /data/uat/gi/storage/retention/lake/u_gi_lak_dwh/polisy_povpolhbn
-PROD:
-  DDL_SCRIPT: polisy_povpolhbn.ddl
-  DB_NAME: p_gi_lak_dwh
-  DB_LOC: /data/prod/gi/storage/retention/lake/p_gi_lak_dwh/polisy_povpolhbn

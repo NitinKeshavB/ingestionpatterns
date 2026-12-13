@@ -1,6 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/cdp/mart/u_gi_mrt_onemarketing/onemcsv'
-  local_target_path: '/campaign_cifs_share/uat/campaign/onem_feed'
-  meta_path: '/data/uat/gi/analytics/cdp/aud/u_gi_aud_cdp/aif_meta_cdp'
-  not_loaded_path: '/data/uat/gi/analytics/cdp/aud/u_gi_aud_cdp/aif_notloaded'
-  lob: 'cdp'

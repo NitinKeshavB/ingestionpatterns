@@ -1,5 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/pooled/analytics/gsss/mart/u_pld_mrt_gsss/export'
-  meta_path: '/data/uat/pooled/analytics/gsss/aud/u_pld_aud_gsss/aif_meta'
-  not_loaded_path: '/data/uat/pooled/analytics/gsss/aud/u_pld_aud_gsss/aif_notloaded'
-  lob: 'sanctions'

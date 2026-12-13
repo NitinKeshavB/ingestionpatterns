@@ -1,9 +1,0 @@
-Define Databricks Asset Bundle resources in the matching subdirectories:
-https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources
-
-See ../examples for starter configurations. Copy and adapt only the examples you need.
-
-resources:
-    <resource-type>:
-        <resource_name>:
-            <resource-field-name>: <resource-field-value>

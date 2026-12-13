@@ -1,6 +1,0 @@
-QA:
-  hdfs_source_path: '/data/qa/gi/analytics/ctp/mart/q_gi_mrt_ctp'
-  local_target_path: '/mqfte_share/qa/ctp/feeds/output'
-  meta_path: '/data/qa/gi/analytics/ctp/mart/q_gi_mrt_ctp/aif_meta'
-  not_loaded_path: '/data/qa/gi/analytics/ctp/mart/q_gi_mrt_ctp/aif_notloaded'
-  lob: 'ctp'

@@ -1,9 +1,0 @@
-valuation_subclass,juristiction,large_method,large_threshold,inflation_index,historical_periods_qtrs,inflated_triangles_required
-WC ACT,Australian Capital Territory,Groundup Everlarge,1000000,AWE ACT,60,Y
-WC TAS,Tasmania,Groundup Everlarge,1000000,AWE TAS,60,Y
-WC WA,Western Australia,Groundup Everlarge,1000000,AWE WA,60,Y
-WC SEA,Seafarers,Groundup Everlarge,1000000,AWE AUS,60,Y
-WC NT (inc TIO),Northern Territory,Groundup Everlarge,1000000,AWE NT,60,Y
-WC Excess,Excess of Loss,None,,AWE AUS,60,Y
-WC RO,Run Off,None,,AWE AUS,60,Y
-WC Swiss,Run Off,None,,AWE AUS,60,Y

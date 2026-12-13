@@ -5,8 +5,9 @@ data_domain: policies
 requested_by: policies               # Must equal this folder name.
 delivery: daily
 
-data:
-  classification: confidential       # internal | confidential | highly_confidential.
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   raw_path: policies/                # Folder inside the volume.

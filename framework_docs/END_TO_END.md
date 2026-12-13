@@ -221,7 +221,7 @@ Core registry tables in `<catalog>.framework_meta`: SCD2 `asset_registry` (every
 | `flow` | One layer: raw (volume path or table), bronze, or quarantine. |
 | `streaming_table`, `table`, `materialized_view` | The securable the flow writes or rejects into. |
 | `link` | Edge from the pipeline to a securable. |
-| `column` | One column of a securable, with type, description, classification, and PII. |
+| `column` | One column of a securable, with type, description, and `aal_pii_category`. |
 
 A new version is written when that object's own hash changes. The job name is a table tag, so a job rename versions the workflow, the pipeline, and its tables, and leaves an unchanged column alone. `parent_full_name` and `relation` (`owns`, `contains`, `reads`, `writes`, `rejects_to`, `column_of`) are the edges. The layout is drawn in [ARCHITECTURE.md](ARCHITECTURE.md#registry-logical).
 
@@ -247,7 +247,7 @@ A pipeline or table has one owner. Before inserting, `registry_sync` looks up th
 | `v_pipelines` | Owner, requester, delivery, domain, team, technical owner, mail lists. |
 | `v_dataflows` | Raw path or table, bronze, and quarantine for each table load. |
 | `v_flows` | Each layer flow with relation, path, or table. |
-| `v_tables` | Each securable's domain, team, technical owner, classification, PII, layer, pipeline, job, and load method. |
+| `v_tables` | Each securable's domain, team, technical owner, governed tags, layer, pipeline, job, and load method. |
 | `v_table_dependencies` | One table name. `self` is the table, its columns, its spec, its job, and its source. `upstream` is what it reads. `downstream` is what it writes and any table that reads it. |
 | `v_columns`, `v_column_history` | Current and past columns of raw, bronze, and quarantine. |
 | `v_rules`, `v_rule_history` | One row per data quality rule of each table: `rule_name`, `origin` (`declared`, or `key`, `type`, `schema` for the checks the framework adds), `action`, the SQL `expression`, and `enabled` (false for a rule the spec switched off with `enabled: false`; it is registered but not run). `v_rules` has every rule the table has ever had, in its latest state: a rule removed from the spec, or commented out, stays with `enabled = false`. Filter on `enabled` for the ones that run. The history view adds `valid_from`, `valid_to` (NULL while the rule is defined as shown), `is_current` and `is_active` (defined now and enabled). Results (how many rows passed each rule) are not here; they are in the pipeline's event log. |
@@ -353,8 +353,8 @@ Deploying the same document again does not insert. Putting an older document bac
 `registry_sync` sets the column comments (the spec descriptions) at every deploy, after it writes the registry, and is built to set the tags too. Phase 1 leaves `APPLY_TAGS` false, so tags wait for tag-policy grants, while `APPLY_COMMENTS` is true. It reads `information_schema` first and changes only what differs (with tags parked it reads only the columns view). A comment lives on the table, so a full refresh drops it: run `databricks bundle run registry_sync` to put it back.
 
 - Each schema the source uses: `domain`, `owner`, `owner_email`, `source_kind`, `layer`, `foreign_catalog`, and `engine`, from `source.yaml`.
-- Each table: `classification`, `domain`, `pii`, `data_domain`, `team`, `technical_owner`, `layer`, `pipeline_id`, `job_name`, `load_method`, `owner`, `requested_by`, and `delivery`.
-- Each column: `classification` and `pii`, and `description` as its comment.
+- Each table: governed tags (`data_classification`, `pii_present`, `aal_source_system`, `aal_quality_tier`, …), `domain`, `data_domain`, `team`, `technical_owner`, `layer`, `pipeline_id`, `job_name`, `load_method`, `owner`, `requested_by`, and `delivery`. See [phase3_upgrades/GOVERNANCE_TAGS.md](../phase3_upgrades/GOVERNANCE_TAGS.md).
+- Each column: `aal_pii_category`, and `description` as its comment.
 - Each generated job carries `lakeflow_framework_workflow` and the source's `domain`, `owner`, `owner_email`, `source_kind`, `delivery`, `requested_by`, and `data_domain`. The bundle deploy sets these; they are in the generated `<job>.job.yml`.
 
 A schema or table that does not exist yet, because its pipeline has not run, is tagged at the next deploy. A tag the spec no longer gives is unset; other tags are left alone. Owner email addresses are tags, and Databricks stores tags as plain text that may be replicated across regions.

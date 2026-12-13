@@ -1,6 +1,0 @@
-{
-"lkp_TMF_Policies_": ["polnumber string", "polextpolref string", "clntorgnm string", "clntmasternm string", "clntgroup string", "policy_num_name string", "Transfer_In_Policy_Flag string"],
-"lkp_TMF_CSAT_Exclusions_": ["File_Name string", "clmnumber string", "Exclusion_Category string", "Exclusion_EXPIRY_DATE string"],
-"lkp_TMF_Agency_": ["Reported_FY string","Agency_Name string","Agency_Code string","Master_Client string","FTE_LHS double","FTE double","Number_of_claims string"],
-"lkp_TMF_External_Policy_": ["clmextrnlpolnum STRING","iCare_agency_cluster STRING","iCare_Agency_name STRING","iCare_Agency_code STRING","iCare_Policy_Name STRING","iCare_TMF_Pool STRING"]
-}

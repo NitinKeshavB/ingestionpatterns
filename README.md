@@ -31,7 +31,7 @@ flowchart LR
   runs --> jobViews["v_job_status · v_job_runs"]
 ```
 
-Config → generate (`.build/` + `lff.manifest`) → deploy (DDL / `registry_sync`) → run (`unpack_zips` for zipped deliveries, `refresh_pipeline` + event-hook ledgers, `reconcile_zips`) → hourly `framework_runs` / daily archive (both schedules are paused until requested). Editable diagrams: [Lucidchart](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit).
+Config → generate (`.build/` + `lff.manifest`) → deploy (DDL / `registry_sync`) → run (`unpack_zips` for zipped deliveries, `refresh_pipeline` + event-hook ledgers, `reconcile_zips`) → hourly `framework_runs` / daily archive (both schedules are paused until requested). Editable diagrams: [framework meta Lucidchart](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit) · [governance tags](https://lucid.app/lucidchart/94b4f9b3-d032-40f0-8e02-7d2b78203e51/edit) · [AIF Phase 3 coverage](https://lucid.app/lucidchart/e8d5da20-f621-4d74-b6ae-6fc85d995b80/edit).
 
 
 | Folder | Role | Owner |
@@ -236,7 +236,7 @@ Written only by `registry_sync` at deploy. Look up what is supposed to exist and
 | `v_pipelines` | Domain, team, technical owner, notify lists |
 | `v_dataflows` | Raw path/table, bronze, quarantine per table load |
 | `v_flows` | Per-layer flow with relation, path, or table |
-| `v_tables` | Owner, requester, classification, PII, load method |
+| `v_tables` | Owner, requester, governed tags (`data_classification`, `pii_present`, …), load method |
 | `v_ownership_conflicts` | Names with more than one owner — should stay empty |
 | `v_ownership_refusals` | Deploys refused because another owner holds the name |
 
@@ -306,10 +306,11 @@ A file's earlier rows are removed from bronze and quarantine before it loads aga
 ## Read next
 
 - [framework_docs/README.md](framework_docs/README.md) for every YAML contract: `source.yaml`, table specs, quality rules, `project.yaml` (and [query views by usage](#query-views-by-usage))
+- [phase3_upgrades/](phase3_upgrades/) for Phase 3: [governed tags](phase3_upgrades/GOVERNANCE_TAGS.md) and [AIF connector coverage](phase3_upgrades/AIF_COVERAGE.md) (AIF / datagovernance are not vendored here)
 - [framework_docs/FLOWS.md](framework_docs/FLOWS.md) for what each file option does: arrival, acknowledgement, recon, quarantine, and schema evolution
 - [framework_ingestion/QUALITY_RULES.md](framework_ingestion/QUALITY_RULES.md) for writing rules, rule actions, and reloading files
 - [framework_docs/END_TO_END.md](framework_docs/END_TO_END.md) for the run path, quality rules, and the registry
 - [framework_docs/ARCHITECTURE.md](framework_docs/ARCHITECTURE.md) for the flows, the data model of every table the framework writes, the module boundaries, and the design choices
 - [framework_docs/META_MODEL_REVIEW.md](framework_docs/META_MODEL_REVIEW.md) for the frozen `framework_meta` schema, who writes what and when, and removed objects
 - [framework_docs/MAINTAINERS.md](framework_docs/MAINTAINERS.md) for versioning, deploy, and what not to change
-- [framework_docs/ROADMAP.md](framework_docs/ROADMAP.md) for what is built, phase 1, and what is not verified
+- [framework_docs/ROADMAP.md](framework_docs/ROADMAP.md) for what is built, phase 1, Phase 3 AIF gaps, and what is not verified

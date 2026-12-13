@@ -1,3 +1,0 @@
-Place preproduction overrides in .yml files here, under targets.preprod.
-Use <resource_type>_<resource_name>_overrides.yml. This production-mode
-target has one shared deployment per bundle; governed settings remain locked.

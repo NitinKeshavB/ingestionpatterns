@@ -1,3 +1,0 @@
-Place sandbox target overrides in .yml files here, under targets.sandbox.
-Use <resource_type>_<resource_name>_overrides.yml. The development mode
-automatically prefixes bundle-managed schema names for the current user.

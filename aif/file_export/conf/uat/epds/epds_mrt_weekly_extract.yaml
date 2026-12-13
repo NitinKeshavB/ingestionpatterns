@@ -1,6 +1,0 @@
-UAT:
-  hdfs_source_path: '/data/uat/gi/analytics/pds/mart/u_gi_mrt_pds'
-  local_target_path: '/mqfte_share/uat/pds/feeds/output/wkly'
-  meta_path: '/data/uat/gi/analytics/pds/aud/u_gi_aud_pds/aif_meta'
-  not_loaded_path: '/data/uat/gi/analytics/pds/aud/u_gi_aud_pds/aif_notloaded'
-  lob: 'gi'

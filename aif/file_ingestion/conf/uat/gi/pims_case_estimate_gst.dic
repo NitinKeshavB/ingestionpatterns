@@ -1,3 +1,0 @@
-{
-"case_estimate_gst_reinsurance":["LICENCE string","REG_FLAG string","DT_OCC_START date","DT_OCC_END date","GST_PERC decimal(5|4)"]
-}

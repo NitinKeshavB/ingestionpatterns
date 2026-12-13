@@ -1,6 +1,0 @@
-PROD:
- hdfs_source_path: '/data/prod/gi/analytics/fi/mart/p_gi_mrt_fi/hsbc'
- local_target_path: '/mqfte_share/prod/fi/feeds/output/hsbc'
- meta_path: '/data/prod/gi/analytics/fi/aud/p_gi_aud_fi/aif_meta'
- not_loaded_path: '/data/prod/gi/analytics/fi/aud/p_gi_aud_fi/aif_meta_notloaded'
- lob: 'fi'

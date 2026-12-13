@@ -354,14 +354,14 @@ erDiagram
 | `pipeline` | `pipeline_id` | `job_name` when set | `owns` | Canonical spec and compiled rules (`name`, `expression`, `origin`, `action`; a rule switched off carries `enabled: false`), which `v_rules` and `v_rule_history` read |
 | `dataflow` | `pipeline_id` | the pipeline | `contains` | Raw layer, bronze table, and quarantine table (null for a table with no quarantine) |
 | `flow` | `<pipeline_id>.raw`, `.bronze`, `.quarantine` | the dataflow | `reads`, `writes`, or `rejects_to` | Volume path, or table name and layer |
-| `streaming_table`, `table`, `materialized_view` | `<catalog>.<schema>.<table>` | the flow name | `writes` or `rejects_to` | Layer, domain, data domain, team, technical owner, classification, PII, `pipeline_id`, job name, and load method |
+| `streaming_table`, `table`, `materialized_view` | `<catalog>.<schema>.<table>` | the flow name | `writes` or `rejects_to` | Layer, domain, data domain, team, technical owner, governed tags (`data_classification`, `pii_present`, …), `pipeline_id`, job name, and load method |
 | `link` | `<pipeline_id>-><table>` | pipeline | `writes` or `rejects_to` | Child table name |
-| `column` | `<table>.<column>` | table name | `column_of` | Ordinal, type, description, classification, PII. A column read from bronze by `infer_columns` has `source = inferred` |
+| `column` | `<table>.<column>` | table name | `column_of` | Ordinal, type, description, `aal_pii_category`. A column read from bronze by `infer_columns` has `source = inferred` |
 | `ownership_refusals` row | the refused pipeline or table | none | none | refused owner, holder, and `failure_reason` |
 
 A file source whose raw layer is a volume still has a `raw` flow. That flow records the volume path and has no securable. A `cloud_files` raw flow has a securable, because its raw layer is a Delta table. A database load has no raw flow. Every row carries `owner_kind`, `owner`, `requested_by`, and `delivery`. A raw table is a `streaming_table` for Auto Loader and a `table` for COPY INTO and CTAS. Bronze and quarantine are a `materialized_view` for CTAS and for a database `snapshot`, and a `streaming_table` otherwise. Bronze written by Auto CDC (dedup, or database `merge`) stays a `streaming_table`.
 
-Each object is hashed on its own document. A job rename versions the workflow, the pipeline, and its tables, because the job name is a table tag. It does not version a column whose own fields did not change. A column hash covers ordinal, data type, description, classification, and PII. The column name is the key, so a rename is a different column.
+Each object is hashed on its own document. A job rename versions the workflow, the pipeline, and its tables, because the job name is a table tag. It does not version a column whose own fields did not change. A column hash covers ordinal, data type, description, and `aal_pii_category`. The column name is the key, so a rename is a different column.
 
 ### Data tables
 
@@ -378,8 +378,8 @@ Every published table gets a comment, `table_properties` (`quality` = its layer,
 | On | Tags | From |
 | --- | --- | --- |
 | each schema the source uses | `domain`, `owner` (the source system), `owner_email`, `source_kind`, `layer`, `foreign_catalog`, `engine` | `source.yaml`, and the layers its specs write there |
-| each table | `classification`, `domain`, `pii`, `data_domain`, `team`, `technical_owner`, `layer`, `pipeline_id`, `job_name`, `load_method`, `owner`, `requested_by`, `delivery` | the table spec, joined with `source.yaml` |
-| each column | `classification`, `pii`, and `description` as the comment | the spec's `columns` |
+| each table | governed tags (`data_classification`, `pii_present`, `aal_source_system`, `aal_quality_tier`, …), `domain`, `data_domain`, `team`, `technical_owner`, `layer`, `pipeline_id`, `job_name`, `load_method`, `owner`, `requested_by`, `delivery` | the table spec, joined with `source.yaml` |
+| each column | `aal_pii_category`, and `description` as the comment | the spec's `columns` |
 
 When tags are applied, a tag with no value is not set, and one the spec no longer gives is unset. Tags the framework does not own are left alone. A value is trimmed and cut to 255 characters, within the Unity Catalog limit. A schema or table that does not exist yet is skipped and tagged at the next deploy.
 

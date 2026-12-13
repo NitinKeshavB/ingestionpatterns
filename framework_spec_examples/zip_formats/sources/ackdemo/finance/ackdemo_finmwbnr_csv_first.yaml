@@ -17,8 +17,9 @@ layer: bronze                               # optional. bronze (the only layer)
 job_name: ackdemo_half_hourly               # optional. Must be <source_system>_<delivery>, or leave out
 delivery: half_hourly                       # REQUIRED when source.yaml has more than one delivery. A name under deliveries
 requested_by: finance                       # optional. Must equal the folder the spec is in (finance/)
-data:                                       # REQUIRED. classification is required; pii is optional
-  classification: internal                  # REQUIRED. internal | confidential | highly_confidential
+governance:                                       # REQUIRED. data_classification and pii_present are required
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:                                     # REQUIRED. The files: format and its settings
   raw_path: finmwbnr_csv_first/             # REQUIRED here. Folder inside the volume; files go to <raw_path>/<grain>/

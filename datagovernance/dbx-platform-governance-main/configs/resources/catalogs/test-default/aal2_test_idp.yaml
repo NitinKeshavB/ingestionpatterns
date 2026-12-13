@@ -1,9 +1,0 @@
-# Workspace target: test-default. Instantiates the IDP profiling and DQ mapping.
-resources:
-  catalogs:
-    aal2_test_idp:
-      $ref: $defs/catalogs/idp
-      $vars:
-        env: test
-        schema_prefix: q_
-      name: aal2_test_idp

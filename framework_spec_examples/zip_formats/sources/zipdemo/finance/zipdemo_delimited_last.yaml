@@ -8,8 +8,9 @@ layer: bronze                               # optional. bronze (the only layer)
 job_name: zipdemo_daily                     # optional. Must be <source_system>_<delivery>, or leave out
 delivery: daily                             # REQUIRED when source.yaml has more than one delivery. A name under deliveries
 requested_by: finance                       # optional. Must equal the folder the spec is in (finance/)
-data:                                       # REQUIRED. classification is required; pii is optional
-  classification: internal                  # REQUIRED. internal | confidential | highly_confidential
+governance:                                       # REQUIRED. data_classification and pii_present are required
+  data_classification: internal  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:  # REQUIRED. Where the rows come from and how they are read
   raw_path: delimited_last/                 # REQUIRED for a zip table. Members go to <raw_path>/<grain>/<member>

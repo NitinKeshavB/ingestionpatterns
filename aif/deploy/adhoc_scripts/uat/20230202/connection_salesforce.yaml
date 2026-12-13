@@ -1,8 +1,0 @@
-UAT:
-  meta_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta'
-  not_loaded_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_notloaded'
-  lob: 'gi'
-  base_url: 'http://dpwsprd:81/MPG_IIB_INT/services/salesforce/dbquery/'
-  db:
-    u_gi_stg_salesforce: '/data/uat/gi/staging/retention/stage/u_gi_stg_salesforce'
-    u_gi_lak_salesforce: '/data/uat/gi/storage/retention/lake/u_gi_lak_salesforce'

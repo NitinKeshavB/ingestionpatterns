@@ -25,8 +25,9 @@ team: finance_squad                           # REQUIRED. Inherited from the fol
 technical_owner: your.name@allianz.com        # REQUIRED. Email
 layer: bronze
 delivery: daily                               # a name under deliveries in source.yaml
-data:
-  classification: confidential                # REQUIRED. internal | confidential | highly_confidential
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   raw_path: polisy_finance/                   # REQUIRED. Files go to <raw_path>/<grain>/

@@ -5,8 +5,9 @@ data_domain: invoices                # REQUIRED. Identifier.
 requested_by: billing                # REQUIRED when the spec is in a folder. Must equal that folder name.
 delivery: daily                      # REQUIRED when source.yaml has a delivery. A name under deliveries.
 
-data:
-  classification: confidential       # REQUIRED. internal | confidential | highly_confidential.
+governance:
+  data_classification: confidential  # public | internal | confidential | strictly_confidential | not_defined
+  pii_present: "false"  # "true" | "false" | not_defined
 
 source:
   raw_path: invoices/                # Folder inside the volume. Empty means the files sit in the volume itself.

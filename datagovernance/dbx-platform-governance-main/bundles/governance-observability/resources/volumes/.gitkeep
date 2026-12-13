@@ -1,4 +1,0 @@
-Define Unity Catalog volume bundle resources here. Verify the catalog, schema, volume
-type, and permissions before deploying.
-See ../../examples/volumes and the Databricks resource reference:
-https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources#volume

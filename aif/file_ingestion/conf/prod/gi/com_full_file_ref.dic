@@ -1,7 +1,0 @@
-{
-"com_age_group":["working_age string","elapsed_age string","complaint_working_age string","dispute_working_age string","complaint_elapsed_age string","dispute_elapsed_age string"],
-"com_wc_ref":["assigned_to_team string","wc_uw_branch string"],
-"com_topic_prefill_ref":["topic_for_prefill string","IsCurrent string","topic string","L1 string","L2 string","L3 string"],
-"com_task_cat_ref":["task_type string","task_category string","task_subcategory string"]
-
-}
