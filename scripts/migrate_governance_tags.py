@@ -108,7 +108,7 @@ def migrate_data_block(match: re.Match[str]) -> str:
         f"{header}"
         f"{indent}  data_classification: {classification}"
         f"  # public | internal | confidential | strictly_confidential | not_defined\n"
-        f"{indent}  pii_present: {pii_present}  # \"true\" | \"false\" | not_defined\n"
+        f'{indent}  pii_present: {pii_present}  # "true" | "false" | not_defined\n'
         f"{hint}"
     )
 
@@ -210,8 +210,7 @@ def main() -> int:
             continue
         original = path.read_text(encoding="utf-8")
         if not any(
-            token in original
-            for token in ("\ndata:", "\ndata: ", "classification", "pii_", "pii:")
+            token in original for token in ("\ndata:", "\ndata: ", "classification", "pii_", "pii:")
         ) and not original.startswith("data:"):
             continue
         rewritten, flagged = migrate_text(original)

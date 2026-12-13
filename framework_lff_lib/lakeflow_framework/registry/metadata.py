@@ -273,9 +273,7 @@ def _column_rows(
             for column in config.columns
         ]
         if not fields and layer == "raw":
-            fields = [
-                (column.name, "string", "", default_pii) for column in config.fixed_columns
-            ]
+            fields = [(column.name, "string", "", default_pii) for column in config.fixed_columns]
         seen_names = {name for name, *_rest in fields}
         extras = audit_columns(config, layer, default_pii)
         if layer == "quarantine":
@@ -288,9 +286,7 @@ def _column_rows(
                 )
             )
         fields += [extra for extra in extras if extra[0] not in seen_names]
-        for ordinal, (name, type_name, description, aal_pii_category) in enumerate(
-            fields, start=1
-        ):
+        for ordinal, (name, type_name, description, aal_pii_category) in enumerate(fields, start=1):
             record = {
                 "name": name,
                 "ordinal": ordinal,

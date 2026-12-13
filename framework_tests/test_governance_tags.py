@@ -14,11 +14,7 @@ import yaml
 
 from lakeflow_framework import governance_tags as gov
 
-GOVERNANCE = (
-    Path(__file__).resolve().parents[1]
-    / "phase3_upgrades"
-    / "governed_tags_snapshot"
-)
+GOVERNANCE = Path(__file__).resolve().parents[1] / "phase3_upgrades" / "governed_tags_snapshot"
 
 
 def _load_allowed() -> dict[str, list[str] | None]:

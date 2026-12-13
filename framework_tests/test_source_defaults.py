@@ -103,7 +103,9 @@ def test_sensitivity_and_notify_are_the_tables_own(tmp_path: Path) -> None:
     )
     with pytest.raises(ConfigValidationError) as caught:
         load_sources(_bundle(tmp_path, spec=without))
-    assert "data_classification is required" in str(caught.value) or "governance" in str(caught.value)
+    assert "data_classification is required" in str(caught.value) or "governance" in str(
+        caught.value
+    )
 
 
 def test_tables_in_one_source_system_can_read_different_formats(tmp_path: Path) -> None:
@@ -200,7 +202,9 @@ def test_several_deliveries_need_the_table_to_choose(tmp_path: Path) -> None:
 
 
 def test_defaults_in_source_yaml_are_refused(tmp_path: Path) -> None:
-    source = SOURCE + 'defaults:\n  governance: {data_classification: internal, pii_present: "false"}\n'
+    source = (
+        SOURCE + 'defaults:\n  governance: {data_classification: internal, pii_present: "false"}\n'
+    )
     with pytest.raises(ConfigValidationError) as caught:
         load_sources(_bundle(tmp_path, source=source))
     assert "defaults is not supported" in str(caught.value)
@@ -246,5 +250,5 @@ def test_new_source_names_only_the_schema_and_new_table_names_the_volume(tmp_pat
         assert not any(line.startswith(inherited) for line in text.splitlines()), inherited
     assert "pipeline_id: files_things" in text
     assert "  volume: TODO_volume" in text
-    assert '\ngovernance:\n  data_classification: internal\n' in text
+    assert "\ngovernance:\n  data_classification: internal\n" in text
     assert path.parent.name == "reporting"

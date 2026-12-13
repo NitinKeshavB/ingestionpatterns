@@ -2117,13 +2117,10 @@ def _tags(
         shared = {}
     # Manifests and older canonical documents may carry tags only on the bronze target.
     if not shared:
-        shared = {
-            key: value for key, value in bronze_target.items() if key in SPEC_TABLE_TAGS
-        }
+        shared = {key: value for key, value in bronze_target.items() if key in SPEC_TABLE_TAGS}
     if not shared and "data" not in document:
         errors.append(
-            f"{label}: governance is required "
-            f"(data_classification and pii_present at minimum)"
+            f"{label}: governance is required (data_classification and pii_present at minimum)"
         )
     found: dict[str, TableTags] = {}
     layers = [("bronze", bronze_target), ("quarantine", quarantine)]
