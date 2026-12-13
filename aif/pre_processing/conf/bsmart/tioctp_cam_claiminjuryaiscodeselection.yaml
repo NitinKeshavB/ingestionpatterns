@@ -1,0 +1,10 @@
+aif_preprocess_config:
+    file_details:
+      {source_file: '/mqfte_share/{env}/ctp/feeds/input/cam/CTPNT_DW_Daily_Zip_YYYYMMDD_HHMMSS.zip',
+       source_member: 'CTPNTClaimInjuryAISCodeSelection.csv',
+       source_trigger: '/mqfte_share/{env}/ctp/feeds/input/cam/CTPNT_DW_Daily_NotificationFile_YYYYMMDD_HHMMSS.txt',
+       target_location: '/data/{env}/gi/staging/retention/land/{env_db}_gi_land_mqfte/cam',
+       archive_location: '/data/{env}/gi/staging/retention/land/{env_db}_gi_land_mqfte/cam/archive',
+       file_delimiter: '|',
+       header: 'H1.00|OID|Injury OID|Claim OID|Claim Number|AIS Injury Code|AIS Injury Description|Date|Time|Modified By Name|Modified By User ID|Notes|Registration Code|Archived|Date Last Modified|Time Last Modified'
+       }

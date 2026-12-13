@@ -1,0 +1,20 @@
+BATCH_ID;DOCUMENT_TYPE_CD;TENANT_CD;DOCUMENT_TYPE_DESC;IS_FI;IS_FOREIGN_CORPORATION;IS_FRGN_EMBASSY_OR_CONSULATE;IS_NBFI;IS_NGO;IS_PEP;IS_PSP;SHORT_NAME;DEFINITION;DOCUMENT_TYPE_DV;CUSTOM_BOOLEAN_01;CUSTOM_BOOLEAN_02;CUSTOM_BOOLEAN_03;CUSTOM_MEDIUM_STRING_01;CUSTOM_SMALL_STRING_01;CUSTOM_SMALL_STRING_02;CUSTOM_SMALL_STRING_03;PARTITIONING_KEY
+;AA;401;ID of applicant for asylum;1;1;;;;;;;;;;;;;;;;
+;BC;401;Birth Certificate;1;1;;;;;;;;;;;;;;;;
+;BPN;401;Birth Personal Number;1;1;;;;;;;;UDM.Party_Id_Type.1;;;;;;;;
+;CFA;401;Copy of Founding Act;1;1;;;;;;;;;;;;;;;;
+;DL;401;Driving Licence No.;1;1;;;;;;;;;;;;;;;;
+;ECR;401;Extract from commercial register;1;1;;;;;;;;;;;;;;;;
+;EFR;401;Extract from foreing register;1;1;;;;;;;;;;;;;;;;
+;EOR;401;Extract from other register;1;1;;;;;;;;;;;;;;;;
+;FRP;401;Foreign Residence permit;1;1;;;;;;;;UDM.Party.Alien_Reg_Num;;;;;;;;
+;ICO;401;Company Identification No.;1;1;;;;;;;;UDM.Party_Id_Type.1;;;;;;;;
+;ID;401;National ID;1;1;;;;;;;;;;;;;;;;
+;IRS;401;Internal revenue service;1;1;;;;;;;;;;;;;;;;
+;JRE;401;Judgment for Register Entry;1;1;;;;;;;;;;;;;;;;
+;ND;401;No data;1;1;;;;;;;;;;;;;;;;
+;OH;401;Other;1;1;;;;;;;;;;;;;;;;
+;PA;401;Power of attorney;1;1;;;;;;;;;;;;;;;;
+;PP;401;Passport No.;1;1;;;;;;;;UDM.Party.Passport_Number;;;;;;;;
+;RP;401;Residence permit;1;1;;;;;;;;;;;;;;;;
+;UDM.Party_Id_Type.1;401;Id party;1;1;;;;;;;;UDM.Party_Id_Type.1;;;;;;;;

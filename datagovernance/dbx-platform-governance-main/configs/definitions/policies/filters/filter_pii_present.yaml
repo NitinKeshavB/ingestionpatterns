@@ -1,0 +1,6 @@
+# Intentionally empty. PII is handled by the aal_pii_category column masks
+# (masks/mask_pii_categories.yaml). A separate pii_present row filter would
+# collide with the classification filters: Unity Catalog allows one row filter
+# per table and user. pii_present=not_defined is therefore handled by
+# filters|dc_not_defined (filter_data_classification.yaml).
+{}

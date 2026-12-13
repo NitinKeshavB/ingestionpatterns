@@ -1,0 +1,281 @@
+# Domain schemas generated from docs/domains.md; source-system extension maintained here.
+# Core catalog: one silver/gold schema per business domain. Each schema
+# instantiates core|domain_<tier> (core/schemas/domain/domain_tier_schemas.yml),
+# which stacks the tier's role grants on core|domain_layer. Catalog-wide masks
+# and filters are expanded to schemas during staging. USE CATALOG comes from one grants|domain|traverse per domain;
+# silver-/gold-reader: schema-driven via the tier templates; the tag-driven
+# (aal_quality_tier + aal_business_domain=<value>, catalog level) readers are commented out pending rollout of tag-driven access.
+# Env-equal: only the catalog name (overlay) and the env token inside the group
+# names differ between environments. platform_governance hosts the ABAC UDFs;
+# platform_compute holds the init-scripts volume read by dedicated-access clusters.
+definitions:
+  catalogs:
+    core:
+      $vars:
+        env:
+      name: core
+      comment: AAL core domain layers and ABAC governance functions
+      policies:
+        # Catalog-wide intent; staging attaches these to each schema, not the catalog.
+        - $ref: $defs/policies/masks|pii_basic
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_contact
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_financial
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_health
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_biometric
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_special_category
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_not_defined
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_confidential
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_strictly_confidential
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_not_defined
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/grants|platform|all_schemas_manage
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: customer, domain_grp_slug: customer, domain_name: 'Customer'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: customer, domain_grp_slug: customer, domain_value: customer, domain_name: 'Customer'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: customer, domain_grp_slug: customer, domain_value: customer, domain_name: 'Customer'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: distribution, domain_grp_slug: distribution, domain_name: 'Distribution'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: distribution, domain_grp_slug: distribution, domain_value: distribution, domain_name: 'Distribution'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: distribution, domain_grp_slug: distribution, domain_value: distribution, domain_name: 'Distribution'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: product, domain_grp_slug: product, domain_name: 'Product'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: product, domain_grp_slug: product, domain_value: product, domain_name: 'Product'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: product, domain_grp_slug: product, domain_value: product, domain_name: 'Product'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: contract_underwriting, domain_grp_slug: cntrct-uw, domain_name: 'Contract and Underwriting'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: contract_underwriting, domain_grp_slug: cntrct-uw, domain_value: contract_underwriting, domain_name: 'Contract and Underwriting'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: contract_underwriting, domain_grp_slug: cntrct-uw, domain_value: contract_underwriting, domain_name: 'Contract and Underwriting'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: claim, domain_grp_slug: claim, domain_name: 'Claim'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: claim, domain_grp_slug: claim, domain_value: claim, domain_name: 'Claim'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: claim, domain_grp_slug: claim, domain_value: claim, domain_name: 'Claim'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: billing_payments, domain_grp_slug: billing-payments, domain_name: 'Billing and Payments'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: billing_payments, domain_grp_slug: billing-payments, domain_value: billing_payments, domain_name: 'Billing and Payments'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: billing_payments, domain_grp_slug: billing-payments, domain_value: billing_payments, domain_name: 'Billing and Payments'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: reinsurance, domain_grp_slug: reinsurance, domain_name: 'Reinsurance'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: reinsurance, domain_grp_slug: reinsurance, domain_value: reinsurance, domain_name: 'Reinsurance'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: reinsurance, domain_grp_slug: reinsurance, domain_value: reinsurance, domain_name: 'Reinsurance'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: finance, domain_grp_slug: finance, domain_name: 'Finance'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: finance, domain_grp_slug: finance, domain_value: finance, domain_name: 'Finance'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: finance, domain_grp_slug: finance, domain_value: finance, domain_name: 'Finance'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: investment, domain_grp_slug: investment, domain_name: 'Investment'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: investment, domain_grp_slug: investment, domain_value: investment, domain_name: 'Investment'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: investment, domain_grp_slug: investment, domain_value: investment, domain_name: 'Investment'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: marketing_campaign, domain_grp_slug: marketing-campaign, domain_name: 'Marketing and Campaign'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: marketing_campaign, domain_grp_slug: marketing-campaign, domain_value: marketing_campaign, domain_name: 'Marketing and Campaign'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: marketing_campaign, domain_grp_slug: marketing-campaign, domain_value: marketing_campaign, domain_name: 'Marketing and Campaign'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: otherparty, domain_grp_slug: other-party, domain_name: 'Other Party'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: otherparty, domain_grp_slug: other-party, domain_value: other_party, domain_name: 'Other Party'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: otherparty, domain_grp_slug: other-party, domain_value: other_party, domain_name: 'Other Party'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: corp_govern_risk_legal, domain_grp_slug: corp-gov-risk-legal, domain_name: 'Corporate Governance, Risk and Legal'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: corp_govern_risk_legal, domain_grp_slug: corp-gov-risk-legal, domain_value: corporate_governance, domain_name: 'Corporate Governance, Risk and Legal'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: corp_govern_risk_legal, domain_grp_slug: corp-gov-risk-legal, domain_value: corporate_governance, domain_name: 'Corporate Governance, Risk and Legal'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: employee, domain_grp_slug: employee, domain_name: 'Employee'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: employee, domain_grp_slug: employee, domain_value: employee, domain_name: 'Employee'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: employee, domain_grp_slug: employee, domain_value: employee, domain_name: 'Employee'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: sustainability, domain_grp_slug: sustainability, domain_name: 'Sustainability'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: sustainability, domain_grp_slug: sustainability, domain_value: sustainability, domain_name: 'Sustainability'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: sustainability, domain_grp_slug: sustainability, domain_value: sustainability, domain_name: 'Sustainability'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: shared_ref_geography, domain_grp_slug: shr-ref-geo, domain_name: 'Shared Reference and Geography'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: shared_ref_geography, domain_grp_slug: shr-ref-geo, domain_value: shared_reference_geography, domain_name: 'Shared Reference and Geography'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: shared_ref_geography, domain_grp_slug: shr-ref-geo, domain_value: shared_reference_geography, domain_name: 'Shared Reference and Geography'}
+        - $ref: $defs/policies/grants|domain|traverse
+          $vars: {env: '${env}', domain_slug: technology_security, domain_grp_slug: technology-security, domain_name: 'Technology and Security'}
+        - $ref: $defs/policies/grants|domain_tagged|silver_reader
+          $vars: {env: '${env}', domain_slug: technology_security, domain_grp_slug: technology-security, domain_value: technology_security, domain_name: 'Technology and Security'}
+        - $ref: $defs/policies/grants|domain_tagged|gold_reader
+          $vars: {env: '${env}', domain_slug: technology_security, domain_grp_slug: technology-security, domain_value: technology_security, domain_name: 'Technology and Security'}
+        - $ref: $defs/policies/grants|platform|compute_traverse
+          $vars: {env: '${env}'}
+      schemas:
+        - $ref: $defs/schemas/core|platform_governance
+          $vars: {env: '${env}'}
+        - $ref: $defs/schemas/core|platform_compute
+          $vars: {env: '${env}'}
+
+        # AAL Customer  schemas customer_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: customer, domain_grp_slug: customer, domain_value: customer, domain_name: 'Customer', schema_comment: 'Business Domain: Customer'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: customer, domain_grp_slug: customer, domain_value: customer, domain_name: 'Customer', schema_comment: 'Business Domain: Customer'}
+
+        # AAL Distribution  schemas distribution_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: distribution, domain_grp_slug: distribution, domain_value: distribution, domain_name: 'Distribution', schema_comment: 'Allianz Australia Business Domain - Distribution'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: distribution, domain_grp_slug: distribution, domain_value: distribution, domain_name: 'Distribution', schema_comment: 'Allianz Australia Business Domain - Distribution'}
+
+        # AAL Product  schemas product_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: product, domain_grp_slug: product, domain_value: product, domain_name: 'Product', schema_comment: 'Allianz Australia Business Domain - Product'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: product, domain_grp_slug: product, domain_value: product, domain_name: 'Product', schema_comment: 'Allianz Australia Business Domain - Product'}
+
+        # AAL Contract and Underwriting  schemas contract_underwriting_{silver,gold} (groups: cntrct-uw)
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: contract_underwriting, domain_grp_slug: cntrct-uw, domain_value: contract_underwriting, domain_name: 'Contract and Underwriting', schema_comment: 'Allianz Australia Business Domain - Contract Underwriting'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: contract_underwriting, domain_grp_slug: cntrct-uw, domain_value: contract_underwriting, domain_name: 'Contract and Underwriting', schema_comment: 'Allianz Australia Business Domain - Contract Underwriting'}
+
+        # AAL Claim  schemas claim_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: claim, domain_grp_slug: claim, domain_value: claim, domain_name: 'Claim', schema_comment: 'Allianz Australia Business Domain - Claims'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: claim, domain_grp_slug: claim, domain_value: claim, domain_name: 'Claim', schema_comment: 'Allianz Australia Business Domain - Claims'}
+
+        # AAL Billing and Payments  schemas billing_payments_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: billing_payments, domain_grp_slug: billing-payments, domain_value: billing_payments, domain_name: 'Billing and Payments', schema_comment: 'Allianz Australia Business Domain - Billing & Payment'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: billing_payments, domain_grp_slug: billing-payments, domain_value: billing_payments, domain_name: 'Billing and Payments', schema_comment: 'Allianz Australia Business Domain - Billing & Payment'}
+
+        # AAL Reinsurance  schemas reinsurance_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: reinsurance, domain_grp_slug: reinsurance, domain_value: reinsurance, domain_name: 'Reinsurance', schema_comment: 'Business Domain: Reinsurance'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: reinsurance, domain_grp_slug: reinsurance, domain_value: reinsurance, domain_name: 'Reinsurance', schema_comment: 'Business Domain: Reinsurance'}
+
+        # AAL Finance  schemas finance_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: finance, domain_grp_slug: finance, domain_value: finance, domain_name: 'Finance', schema_comment: 'Business Domain: Finance'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: finance, domain_grp_slug: finance, domain_value: finance, domain_name: 'Finance', schema_comment: 'Business Domain: Finance'}
+
+        # AAL Investment  schemas investment_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: investment, domain_grp_slug: investment, domain_value: investment, domain_name: 'Investment', schema_comment: 'Allianz Australia Business Domain - Investment'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: investment, domain_grp_slug: investment, domain_value: investment, domain_name: 'Investment', schema_comment: 'Allianz Australia Business Domain - Investment'}
+
+        # AAL Marketing and Campaign  schemas marketing_campaign_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: marketing_campaign, domain_grp_slug: marketing-campaign, domain_value: marketing_campaign, domain_name: 'Marketing and Campaign', schema_comment: 'Business Domain: Marketing Campaign'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: marketing_campaign, domain_grp_slug: marketing-campaign, domain_value: marketing_campaign, domain_name: 'Marketing and Campaign', schema_comment: 'Business Domain: Marketing Campaign'}
+
+        # AAL Other Party  schemas otherparty_{silver,gold} (groups: other-party)
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: otherparty, domain_grp_slug: other-party, domain_value: other_party, domain_name: 'Other Party', schema_comment: 'Allianz Australia Business Domain - Other Party'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: otherparty, domain_grp_slug: other-party, domain_value: other_party, domain_name: 'Other Party', schema_comment: 'Allianz Australia Business Domain - Other Party'}
+
+        # AAL Corporate Governance, Risk and Legal  schemas corp_govern_risk_legal_{silver,gold} (groups: corp-gov-risk-legal)
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: corp_govern_risk_legal, domain_grp_slug: corp-gov-risk-legal, domain_value: corporate_governance, domain_name: 'Corporate Governance, Risk and Legal', schema_comment: 'Business Domain: Corporate Governance and Legal'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: corp_govern_risk_legal, domain_grp_slug: corp-gov-risk-legal, domain_value: corporate_governance, domain_name: 'Corporate Governance, Risk and Legal', schema_comment: 'Business Domain: Corporate Governance and Legal'}
+
+        # AAL Employee  schemas employee_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: employee, domain_grp_slug: employee, domain_value: employee, domain_name: 'Employee', schema_comment: 'Business Domain: Employee'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: employee, domain_grp_slug: employee, domain_value: employee, domain_name: 'Employee', schema_comment: 'Business Domain: Employee'}
+
+        # AAL Sustainability  schemas sustainability_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: sustainability, domain_grp_slug: sustainability, domain_value: sustainability, domain_name: 'Sustainability', schema_comment: 'Business Domain: Sustainability - Silver'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: sustainability, domain_grp_slug: sustainability, domain_value: sustainability, domain_name: 'Sustainability', schema_comment: 'Business Domain: Sustainability - Gold'}
+
+        # AAL Shared Reference and Geography  schemas shared_ref_geography_{silver,gold} (groups: shr-ref-geo)
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: shared_ref_geography, domain_grp_slug: shr-ref-geo, domain_value: shared_reference_geography, domain_name: 'Shared Reference and Geography', schema_comment: 'Business Domain: Geography'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: shared_ref_geography, domain_grp_slug: shr-ref-geo, domain_value: shared_reference_geography, domain_name: 'Shared Reference and Geography', schema_comment: 'Business Domain: Geography'}
+
+        # AAL Technology and Security  schemas technology_security_{silver,gold}
+        - $ref: $defs/schemas/core|domain_silver
+          $vars: {env: '${env}', domain_slug: technology_security, domain_grp_slug: technology-security, domain_value: technology_security, domain_name: 'Technology and Security', schema_comment: 'Business Domain: Technology Security'}
+        - $ref: $defs/schemas/core|domain_gold
+          $vars: {env: '${env}', domain_slug: technology_security, domain_grp_slug: technology-security, domain_value: technology_security, domain_name: 'Technology and Security', schema_comment: 'Business Domain: Technology Security'}
+
+    core|with_source_systems:
+      $ref: $defs/catalogs/core
+      $vars:
+        env:
+      schemas:
+        - $ref: $defs/schemas/core|source_system_layer
+          name: abs_bronze
+          $vars: {env: '${env}', source_system: abs, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: abs_raw
+          $vars: {env: '${env}', source_system: abs, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: abs_quarantine
+          $vars: {env: '${env}', source_system: abs, layer: quarantine, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: cm_bronze
+          $vars: {env: '${env}', source_system: cm, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: cm_raw
+          $vars: {env: '${env}', source_system: cm, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: cm_quarantine
+          $vars: {env: '${env}', source_system: cm, layer: quarantine, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pic_bronze
+          $vars: {env: '${env}', source_system: pic, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pic_raw
+          $vars: {env: '${env}', source_system: pic, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pic_quarantine
+          $vars: {env: '${env}', source_system: pic, layer: quarantine, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pol_bronze
+          $vars: {env: '${env}', source_system: pol, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pol_raw
+          $vars: {env: '${env}', source_system: pol, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/core|source_system_layer
+          name: pol_quarantine
+          $vars: {env: '${env}', source_system: pol, layer: quarantine, quality_tier: raw}

@@ -1,0 +1,2 @@
+flow_type,lob,subject_area,ingestion_type,load_type,destination_type,source_db,source_table,target_file,timestamp_format,hdfs_timestamp_format,select_cols,where_condition,is_external_filter,storage_type,delimiter,is_quote_enclosed,no_of_files,is_header_upper,escape_char,target_folder,currentts_as_filets,trig_file,filter_list
+hv_fs,cdsw,PICS,table-based,csv-extraction,csv-file,,,ClaimServiceStreamuw,%Y%m%d,%Y%m%d,,,Y,,,,1,,,ClaimServiceStreamuw,N,N,"active_dt"

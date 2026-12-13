@@ -1,0 +1,15 @@
+DEV:
+  db_user: ''
+  credential_file: ''
+  db_pwd: ''
+  driver: ''
+  db_host: ''
+  port: ''
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    d_gi_lak_api: '/data/dev/gi/storage/retention/lake/d_gi_lak_api'
+    d_gi_stg_api: '/data/dev/gi/staging/retention/stage/d_gi_stg_api'

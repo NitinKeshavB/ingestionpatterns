@@ -1,0 +1,7 @@
+{
+"claims_band_": ["incband STRING","band STRING"],
+"claims_cube_": ["act_key STRING","act_name STRING","inspr INT","classkey STRING","brchkey STRING","tran_qrt INT","qrt_eff INT","incband STRING","clm_typ1 STRING","clm_typ1_desc STRING","clm_group_desc STRING","occ INT","rep INT","sta STRING","clm_stat STRING","subrgn STRING","stafinit STRING","reopen STRING","inc DOUBLE","paid DOUBLE","bal DOUBLE","clmcount INT","largecnt INT","largeinc DOUBLE","itc DOUBLE","dam DOUBLE","claims_state STRING","division STRING","insprkey STRING","report_delay STRING","close_delay STRING","liability STRING","cat_code STRING","cat_flag STRING","mst_key1_name STRING","mst_key2_name STRING","mst_key3_name STRING","mst_key4_name STRING","mst_key5_name STRING"],
+"claims_payment_types_": ["pay_type STRING","pay_description STRING","pay_group STRING","division INT","nz_flag STRING","type STRING","lae STRING","category STRING"],
+"clm_payments_": ["chq_amt DOUBLE","clm_key STRING","clm_typ STRING","dam DOUBLE","div_type STRING","itc DOUBLE","tran_qrt INT","cat_code STRING","clm_stat STRING","clm_typ1 STRING","reported INT","occurred INT","brchkey STRING","claims_state STRING","classkey STRING","pay_desc STRING","liability STRING","cat_flag STRING"],
+"clm_type_": ["clm_typ1 STRING","clm_desc STRING","clm_typ_group STRING","clm_typ_group_desc STRING"]
+}

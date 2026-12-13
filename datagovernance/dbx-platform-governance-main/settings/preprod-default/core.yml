@@ -1,0 +1,9 @@
+# uc-abac settings for the core catalog (aal_prp_core) in the preprod-default GitHub environment.
+# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
+catalog_name: aal_prp_core
+tag_assignment_scopes: "aal_prp_core.*"
+tag_management_scopes: "aal_prp_core.*"
+privilege_management_scopes: "aal_prp_core.*"
+securable_modification_scopes: "aal_prp_core.*"
+policy_deletion_scopes: "aal_prp_core.*"
+securable_creation_scopes: ""

@@ -1,0 +1,14 @@
+Queue Lookup Name,Queue Lookup Name1,Queue Roll Up,Queue Category
+qu-landlord-sales,qu_landlord_sales,Direct,Sales
+sk-life-sales,sk_life_sales,Life,Sales
+sk-life-service,sk_life_service,Life,Service
+sk-sbd-sales,sk_sbd_sales,SBD,Sales
+sk-sbd-service,sk_sbd_service,SBD,Service
+qu-home-sales,qu_home_sales,Direct,Sales
+qu-car-sales,qu_car_sales,Direct,Sales
+sk-landlord-service,sk_landlord_service,Direct,Service
+sk-home-service,sk_home_service,Direct,Service
+sk-car-service,sk_car_service,Direct,Service
+qu-car-sales-mobile,qu_car_sales_mobile,Direct,Sales
+qu-home-sales-mobile,qu_home_sales_mobile,Direct,Sales
+landlord-homepage,landlord_homepage,Direct,Service

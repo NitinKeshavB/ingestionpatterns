@@ -1,0 +1,43 @@
+partner: adobe_campaign
+direction: push
+
+source_hdfs_path: /data/prod/gi/analytics/cdp/mart/p_gi_mrt_onemarketing/onemcsv
+source_recursive: true
+filter_by_date:   true
+source_suffix:    .csv
+
+azure_account_name: ausaepdlz
+azure_container:    onemcampaignprod
+blob_target_dir:    staging
+blob_env_prefix:    prd
+
+pgp_enabled:       true
+pgp_key_hdfs_path: /data/shared/prod/keys/sys_hdp_cdp_prod/public_key/azau-adobe-public_key_prod.gpg
+pgp_extension:     .gpg
+
+file_pattern: "*.csv"
+
+blob_finalize:  true
+trigger_prefix: tmp_idpfeed_to_onem_success
+
+tenant_id: 6e06e42d-6925-47c6-b9e7-9581c7ca302a
+client_id: 251c1f2d-4b5c-4ff9-b6e5-00e2a26eed53
+jceks_path:                jceks://hdfs/data/shared/prod/gi/sys-idp-prod1-cdp-outbound-storage.password.jceks
+jceks_alias_client_secret: sys-idp-prod1-cdp-outbound-storage.password.alias
+datahub_url: abfs://storagefs@idpdlprod1.dfs.core.windows.net
+
+delete_source_after_push: false
+
+max_retries:              3
+retry_delay_seconds:      30
+retry_backoff_multiplier: 2
+
+sync_copy_max_mb:        256
+async_copy_poll_seconds: 2
+async_copy_timeout_mins: 30
+
+stream_block_mb:   16
+max_stream_blocks: 50000
+
+audit_path: /data/prod/gi/analytics/cdp/aud/p_gi_aud_cdp/aif_meta_adobe_blob
+

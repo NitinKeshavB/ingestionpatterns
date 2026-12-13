@@ -1,0 +1,6 @@
+QA:
+  hdfs_source_path: '/data/qa/gi/analytics/pds/mart/q_gi_mrt_pds'
+  local_target_path: '/mqfte_share/qa/pds/feeds/output/mnth'
+  meta_path: '/data/qa/gi/analytics/pds/aud/q_gi_aud_pds/aif_meta'
+  not_loaded_path: '/data/qa/gi/analytics/pds/aud/q_gi_aud_pds/aif_notloaded'
+  lob: 'gi'

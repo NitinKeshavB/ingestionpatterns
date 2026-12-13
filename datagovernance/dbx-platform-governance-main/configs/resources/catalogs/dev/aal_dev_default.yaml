@@ -1,0 +1,85 @@
+# Workspace target: dev-default. Source-aligned schemas for ingress testing.
+resources:
+  catalogs:
+    aal_dev_default:
+      name: aal_dev_default
+      comment: Default development catalog for source-aligned ingestion.
+      policies:
+        - $ref: $defs/policies/grants|platform|all_schemas_manage
+      schemas:
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timclaims, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timclaims, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timclaims, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: tmfclaims, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: tmfclaims, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: tmfclaims, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: guidewire, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: guidewire, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: guidewire, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pics, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pics, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pics, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuw, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuw, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuw, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuwsunrise, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuwsunrise, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: timuwsunrise, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pims, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pims, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: pims, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cara, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cara, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cara, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cam, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cam, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: cam, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: elife, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: elife, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: elife, layer: quarantine, quality_tier: raw}
+
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: acms, layer: raw, quality_tier: raw}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: acms, layer: bronze, quality_tier: bronze}
+        - $ref: $defs/schemas/default|source_system_layer
+          $vars: {source_system: acms, layer: quarantine, quality_tier: raw}

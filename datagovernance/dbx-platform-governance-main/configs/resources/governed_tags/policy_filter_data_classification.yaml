@@ -1,0 +1,52 @@
+# Row-filter tags: table classification, PII presence, and the row-scope column.
+# data_classification and pii_present are central tags (no aal_ prefix).
+# data_classification drives the classification row filters
+# (definitions/policies/filters/filter_data_classification.yaml).
+# pii_present=not_defined fails closed through the same filters; PII masking
+# keys on aal_pii_category.
+resources:
+  governed_tags:
+    data_classification:
+      assigners: &all_contributors
+        - OE-AAL-ADPDBX-dev-customer-contributor
+        - OE-AAL-ADPDBX-dev-distribution-contributor
+        - OE-AAL-ADPDBX-dev-product-contributor
+        - OE-AAL-ADPDBX-dev-cntrct-uw-contributor
+        - OE-AAL-ADPDBX-dev-claim-contributor
+        - OE-AAL-ADPDBX-dev-billing-payments-contributor
+        - OE-AAL-ADPDBX-dev-reinsurance-contributor
+        - OE-AAL-ADPDBX-dev-finance-contributor
+        - OE-AAL-ADPDBX-dev-investment-contributor
+        - OE-AAL-ADPDBX-dev-marketing-campaign-contributor
+        - OE-AAL-ADPDBX-dev-other-party-contributor
+        - OE-AAL-ADPDBX-dev-corp-gov-risk-legal-contributor
+        - OE-AAL-ADPDBX-dev-employee-contributor
+        - OE-AAL-ADPDBX-dev-sustainability-contributor
+        - OE-AAL-ADPDBX-dev-shr-ref-geo-contributor
+        - OE-AAL-ADPDBX-dev-technology-security-contributor
+        - OE-AAL-ADPDBX-default-dev-users-wsadmin
+        - Allianz Australia_sp-adp-dbx-aal-dev-platform-iac  # TEMPORARY (app id 6121b922-9136-4e93-a060-fbb5dd232279)
+      description: AFRIM confidentiality class. Default not_defined if unclassified.
+      allowed_values:
+        - not_defined
+        - internal
+        - public
+        - confidential
+        - strictly_confidential
+    pii_present:
+      assigners: *all_contributors
+      description: Whether the object has been classified for PII. Default not_defined if unclassified.
+      allowed_values:
+        - not_defined
+        - "false"
+        - "true"
+    # DISABLED: row_scope filter is not in use yet.
+    # aal_row_scope:
+    #   assigners: *all_contributors
+    #   description: Column that drives the row-scope filter (filters/filter_row_scope.yaml). One attribute per column.
+    #   allowed_values:
+    #     - lob
+    #     - segment
+    #     - channel
+    #     - brand
+    #     - jurisdiction

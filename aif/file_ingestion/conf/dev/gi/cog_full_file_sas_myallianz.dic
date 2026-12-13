@@ -1,0 +1,8 @@
+{
+"myallianz_counts_":["seq_id string","coy string","brch_code string","plcy_no string","prdct_code string","intermediary string","qte_no string","page_exit_ind string","chnl string","quote_exp_date string","trans_typ string","rec_src string","cust_inet_id string","rec_ct int","tran_qrt string","purch_save_ct int","purch_not_save_ct int","purch_dir_ct int","purch_other_ct int","act_quote int","exp_quote int","portinit string","sale_expired int"],
+"myallianz_cust_idp_":["cust_inet_id string","cust_inet_nm string","user_count int","portinit string","source string","email string","email_domain string","page_exit_ind string","rec_src string","trans_typ string","prdct_code string","tran_qrt string"],
+"myallianz_cust_snapshot_":["cust_inet_nm string","user_count int","portinit string","port_count int","poly_count int","expire_next7 int","expire_prev7 int","source string","email string","email_domain string"],
+"myallianz_logins_":["cust_inet_nm string","portinit string","login_count int","tran_qrt string","page_exit_ind string","rec_src string","trans_typ string","prdct_code string"],
+"myallianz_ports_":["cust_inet_nm string","portinit string","init_count int","tran_qrt string","page_exit_ind string","rec_src string","trans_typ string","prdct_code string"],
+"myallianz_regs_":["cust_inet_nm string","portinit string","reg_count int","tran_qrt string","page_exit_ind string","rec_src string","trans_typ string","prdct_code string"]
+}

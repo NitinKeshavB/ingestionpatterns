@@ -1,0 +1,6 @@
+PROD:
+ hdfs_source_path: '/data/prod/gi/analytics/fi/mart/p_gi_mrt_fiq/fiqcsv'
+ local_target_path: '/mqfte_share/prod/processing/fi/output/nab'
+ meta_path: '/data/prod/gi/analytics/fi/aud/p_gi_aud_fi/aif_meta'
+ not_loaded_path: '/data/prod/gi/analytics/fi/aud/p_gi_aud_fi/aif_meta_notloaded'
+ lob: 'fi'

@@ -1,0 +1,12 @@
+{
+"valuation_subclass_mapping":["valuation_subclass STRING","risk_class STRING","dt_occ STRING","large_method STRING","large_threshold STRING","inflation_index STRING","historical_periods STRING","Inflated_triangles_required STRING"],
+"inflation_index_mapping":["month_start_date STRING","month_end_date STRING","Type STRING","Region STRING","inflation_value STRING"],
+"ctp_payment_code_mapping":["clm_type STRING","eff_date STRING","exp_date STRING","qld_claveq_mapping_id STRING","nswsa_claved_mapping_id STRING","aal_paymnt_code_dscr STRING","cara_id STRING"],
+"ctp_claim_segments":["claim_segment STRING","claim_segment_id STRING"],
+"ctp_estimate_types":["est_type_desc STRING","est_type_id STRING","iscara STRING"],
+"maia_claim_segment_mapping":["valuation_subclass STRING","claim_segment_id STRING","mod_clm_type STRING","clm_profile STRING","clm_fault_status STRING","mod_threshold_decision STRING","wpi_severity STRING","injury_severity STRING"],
+"non_maia_modelling_segment_mapping":["valuation_subclass STRING","claim_segment_id STRING","mod_clm_type STRING", "legal_representation_flag STRING","injury_severity STRING","capped_excess STRING"],
+"maia_modelling_segments":["modelling_segment STRING","modelling_segment_id STRING"],
+"maia_modelling_segment_mapping":["claim_segment_id STRING","modelling_segment_id STRING","est_type_id STRING"],
+"ctp_exclude_template":["valuation_subclass STRING","rule_id STRING","claim_key STRING","accdt_no STRING","policy_key STRING","risk_key STRING","claim_company_code STRING","claim_branch_code STRING","claim_prefix STRING","claim_state_loss STRING","claim_post_code_loss STRING","claim_catastrophe_code STRING","claim_occurrence_date_start STRING","claim_occurrence_date_end STRING","claim_reported_date_start STRING","claim_reported_date_end STRING","policy_company_code STRING","policy_branch_code STRING","policy_inception_date_start STRING","policy_inception_date_end STRING","policy_expiry_date_start STRING","policy_expiry_date_end STRING","mod_clm_type STRING"]
+}

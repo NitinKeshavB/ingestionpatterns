@@ -1,0 +1,13 @@
+DEV:
+  meta_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  ssl_certificate: 'False'
+  credential_file: 'jceks://hdfs/opt/apps/sandbox/user/sys_hdp_gi_dev/Verint/ccm_api.password.jceks'
+  db_pwd: 'dp_key'
+  base_url: 'https://dpwsaasmbau.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_VERINT_EXT/edh/data-extraction/'
+  header: {'Content-Type': 'application/json', 'Authorization': "Basic {dp_key}"}
+  CONFIG_DIC_FILE_NAME: ''
+  db:
+    d_gi_stg_verint: '/data/dev/gi/staging/retention/stage/d_gi_stg_verint'
+    d_gi_lak_verint: '/data/dev/gi/storage/retention/lake/d_gi_lak_verint'

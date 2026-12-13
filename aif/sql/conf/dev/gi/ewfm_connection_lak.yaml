@@ -1,0 +1,16 @@
+DEV:
+  db_host: 'sm832613.wwg00m.rootdom.net:1433'
+  db_user: 'svc_idp_sql'
+  credential_file: 'jceks://hdfs/data/shared/dev/gi/svc_idp_sql_ewfm.password.jceks'
+  conn_parameters: 'encrypt=true;trustServerCertificate=true;'
+  db_pwd: 'svc_idp_sql_ewfm.password.alias'
+  con_mgr: 'org.apache.sqoop.manager.SQLServerManager'
+  driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_notloaded'
+  lob: 'ccm'
+  db:
+    d_gi_stg_hr: '/data/dev/gi/staging/retention/stage/d_gi_stg_hr'
+    d_gi_lak_hr: '/data/dev/gi/storage/retention/lake/d_gi_lak_hr'

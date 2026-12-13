@@ -1,0 +1,265 @@
+{
+    "tables": {
+        "meta_data_ei": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions"
+            }
+        }
+        ,
+        "meta_data_eiaq": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_audio_quality"
+            }
+        },
+        "meta_data_eic": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_cases"
+            }
+        },
+        "meta_data_ec": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_cases"
+            }
+        },
+        "meta_data_eicg": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_categories"
+            }
+        },
+        "meta_data_ecg": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_categories"
+            }
+        },
+        "meta_data_eicn": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_contacts"
+            }
+        },
+        "meta_data_eicd": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_custom_data"
+            }
+        },
+        "meta_data_eid": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_deletions"
+            }
+        },
+        "meta_data_eiet": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_event_tags"
+            }
+        },
+        "meta_data_eie": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_events"
+            }
+        },
+        "meta_data_eil": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_inum_locations"
+            }
+        },
+        "meta_data_eii": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_inums"
+            }
+        },
+        "meta_data_emt": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_mime_types"
+            }
+        },
+        "meta_data_eipd": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_private_data"
+            }
+        },
+        "meta_data_eir": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_remarks"
+            }
+        },
+        "meta_data_eirn": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_retentions"
+            }
+        },
+        "meta_data_eit": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_transcribed"
+            }
+        },
+        "meta_data_eity": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "edm_interactions_types"
+            }
+        },
+        "edm_interactions": {
+            "sel_fields": "id,sid_key,start_time,local_start_time,end_time,local_end_time,wrapup_time,ani,direction,contact_id,number_of_holds,total_hold_time,duration,qm_analytics_employee_id,num_of_evaluations,qm_analytics_datasource_id,switch_call_id,dnis,extension,pbx_login_id,num_of_agent_cross,num_of_other_cross,seconds_of_agent_talk,seconds_of_other_talk,seconds_of_silence,type_id,is_hidden,has_transcript,is_no_cti,no_media,has_audio,has_screen,has_attachments,has_text,has_video,has_vbss,is_mute,qm_analytics_org_id,capture_health_score,n2_sibling_interaction_id,n2_primary_recorder,n2_primary_interaction,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_audio_quality": {
+            "sel_fields": "id,is_stereo,duration,crosstalk,left_netspeech,left_snr,left_volume,left_silence,left_noise,left_beep,left_sharp_changes,left_unnatural_silence,left_envelope_variance,left_rtp_loss,left_decryption_errors,left_decoding_errors,left_mixing_errors,left_overall,right_netspeech,right_snr,right_volume,right_silence,right_noise,right_beep,right_sharp_changes,right_unnatural_silence,right_envelope_variance,right_rtp_loss,right_decryption_errors,right_decoding_errors,right_mixing_errors,right_overall,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_audio_quality' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_cases": {
+            "sel_fields": "id,case_id,interaction_id,assignment_type,status,expiration_date,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_cases' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_cases": {
+            "sel_fields": "id,tenantid,name,type,retention,created_by,updated_by,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_cases' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_categories": {
+            "sel_fields": "id,interaction_id,category_id,category_name,contact_id,instance_id,instance_name,score,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_categories' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_categories": {
+            "sel_fields": "id,name,tenantid,published_time,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_categories' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_contacts": {
+            "sel_fields": "id,start_time,end_time,local_start_time,local_end_time,duration,number_of_holds,number_of_conferences,number_of_transfers,total_hold_time,ani,dnis,last_interaction_id,num_of_assessments,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_contacts' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_custom_data": {
+            "sel_fields": "id,interaction_id,field_id,value,tenantid,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_custom_data' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_deletions": {
+            "sel_fields": "id,reason,tenantid,deleted_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_deletions' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_event_tags": {
+            "sel_fields": "id,interaction_id,interaction_event_id,tag_key,tag_value,tenantid,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_event_tags' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_events": {
+            "sel_fields": "id,interaction_id,event_time,event_name,tenantid,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_events' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_inum_locations": {
+            "sel_fields": "id,inum,media_id,media_name,campaign_id,campaign_name,inum_expiry,container_expiry,tenantid,updated_time,media_lock_status,data_size",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_inum_locations' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_inums": {
+            "sel_fields": "id,interaction_id,inum,inum_start_time,inum_end_time,mime_type_id,tenantid,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_inums' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_mime_types": {
+            "sel_fields": "id,name,default_extension,content_type_id,content_type,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_mime_types' and file like 'part%.snappy.parquet' "
+            }
+        },
+        "edm_interactions_remarks": {
+            "sel_fields": "id,interaction_id,qm_analytics_employee_id,remark,remarked_at,tenantid,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_remarks' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_retentions": {
+            "sel_fields": "id,retention_source,retention_source_id,tenantid,expiration_date,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_retentions' and file like 'part%.snappy.parquet'"
+            }
+        },
+        "edm_interactions_transcribed": {
+            "sel_fields": "id,interaction_id,instance_id,name,tenantid,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_transcribed' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        },
+        "edm_interactions_types": {
+            "sel_fields": "id,name,updated_time",
+            "delta_capture": {
+                "hive_query": "select file from u_gi_lak_verint.meta_data_edm where tablename='edm_interactions_types' and file like 'part%.snappy.parquet'  and lastmodified >= '2026-01-01T00:00:00Z' "
+            }
+        }
+    }
+}

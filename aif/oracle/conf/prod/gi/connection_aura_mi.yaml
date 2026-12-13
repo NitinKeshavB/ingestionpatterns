@@ -1,0 +1,17 @@
+PROD:
+  db_host: 'aaldbppdc008'
+  port: '1522'
+  db_user: 'hdpaifwp'
+  db_name: 'MI1P'
+  credential_file: 'jceks://hdfs/data/shared/prod/gi/svc_idp_aura.password.jceks'
+  db_pwd: 'svc_idp_aura.password.alias'
+  con_mgr: 'org.apache.sqoop.manager.SQLServerManager'
+  driver: 'oracle.jdbc.driver.OracleDriver'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    p_gi_stg_aur: '/data/prod/gi/staging/retention/stage/p_gi_stg_aur'
+    p_gi_lak_aur: '/data/prod/gi/storage/retention/lake/p_gi_lak_aur'

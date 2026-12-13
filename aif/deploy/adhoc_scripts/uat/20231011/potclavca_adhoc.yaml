@@ -1,0 +1,12 @@
+DEV:
+  DDL_SCRIPT: potclavca_adhoc.ddl
+  STG_DWH_DB_NAME: d_gi_stg_dwh
+  LAK_DWH_DB_NAME: d_gi_lak_dwh
+UAT:
+  DDL_SCRIPT: potclavca_adhoc.ddl
+  STG_DWH_DB_NAME: u_gi_stg_dwh
+  LAK_DWH_DB_NAME: u_gi_lak_dwh
+PROD:
+  DDL_SCRIPT: potclavca_adhoc.ddl
+  STG_DWH_DB_NAME: p_gi_stg_dwh
+  LAK_DWH_DB_NAME: p_gi_lak_dwh

@@ -1,0 +1,6 @@
+QA:
+ hdfs_source_path: '/data/qa/gi/analytics/rein/mart/q_gi_mrt_rein/reincsv'
+ local_target_path: '/mqfte_share/qa/processing/rein'
+ meta_path: '/data/qa/gi/analytics/rein/aud/q_gi_aud_rein/aif_meta'
+ not_loaded_path: '/data/qa/gi/analytics/rein/aud/q_gi_aud_rein/aif_meta_notloaded'
+ lob: 'rein'

@@ -1,0 +1,2 @@
+feed_name,source_hdfs_path,source_suffix,azure_container,blob_target_subdir,pgp_enabled,expected_file_count,fail_on_mismatch,skip_if_empty
+idpfeed_to_onem_success,/data/prod/gi/analytics/cdp/mart/p_gi_mrt_onemarketing/onemcsv/idpfeed_to_onem_success,.csv,onemcampaignprod,control/onem,N,1,Y,Y

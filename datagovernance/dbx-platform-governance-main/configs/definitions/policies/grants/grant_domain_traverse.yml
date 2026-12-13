@@ -1,0 +1,21 @@
+# Catalog-level USE CATALOG for one business domain's three role groups (no tag
+# match). Schema-attached policies cannot grant USE CATALOG, so aal_core.yml
+# (generated) attaches one instance per domain to the core catalog. ABAC viewer
+# groups need no traverse: membership only lifts masks and filters.
+definitions:
+  policies:
+    grants|domain|traverse:
+      $vars:
+        env:
+        domain_slug:      # UC schema prefix (policy name)
+        domain_grp_slug:  # GIAM slug (group names)
+        domain_name:      # display name (comment)
+      name: grant_${env}_${domain_slug}_traverse
+      comment: USE CATALOG for ${domain_name} groups in ${env}.
+      type: grant
+      privileges:
+        - use_catalog
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-contributor
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-silver-reader
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-gold-reader

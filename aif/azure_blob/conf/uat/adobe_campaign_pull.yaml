@@ -1,0 +1,42 @@
+partner: adobe_campaign
+direction: pull
+
+azure_account_name: ausaepdlzdev
+azure_container:    onemcampaignuat
+# Adobe drops one subfolder per table under this prefix, e.g.
+# uat/campaign_feed/RecipientDeliveryLogReport/azauRecipientDeliveryLogReport_20260902.csv
+# there is no per-date subfolder — date_partition is matched against the filename instead
+blob_source_dir:    uat/campaign_feed
+filter_by_date:     true
+source_suffix:      .csv
+
+target_hdfs_path: /data/uat/gi/analytics/cdp/landing/u_gi_lnd_onemarketing/adobe_inbound
+
+# Adobe always sends PGP-encrypted files for this feed — decrypt with our private key
+pgp_enabled:               true
+pgp_private_key_hdfs_path: /data/shared/uat/keys/sys_hdp_gi_uat/private_key/azau-idp-private_key_nprod.asc
+# Private key's passphrase, stored by the platform team as a JCEKS alias (never plaintext here).
+# Lives in its own keystore file (separate from jceks_path below, which holds the Azure client secret).
+jceks_alias_pgp_passphrase:  sys-idp-nprod1-privatekey-passphrase.password.alias
+jceks_path_pgp_passphrase:   jceks://hdfs/data/shared/uat/gi/sys-idp-nprod1-privatekey-passphrase.password.jceks
+
+file_pattern:  "*"
+skip_if_empty: true
+
+tenant_id: 6e06e42d-6925-47c6-b9e7-9581c7ca302a
+client_id: eff3820d-ea19-4084-b874-a53a88d0210a
+# client_secret loaded at runtime from JCEKS via the Hadoop Java API
+jceks_path:                jceks://hdfs/data/shared/uat/gi/sys-idp-nprod1-cdp-outbound-storage.password.jceks
+jceks_alias_client_secret: sys-idp-nprod1-cdp-outbound-storage.password.alias
+# ABFS datahub where the JCEKS keystore lives; loader sets fs.defaultFS + rewrites jceks scheme hdfs->abfs
+datahub_url: abfs://storagefs@idpdluat1.dfs.core.windows.net
+
+# Local staging root — a unique per-run subdir is created under this path
+staging_path: /tmp
+
+max_retries:              3
+retry_delay_seconds:      30
+retry_backoff_multiplier: 2
+
+# Optional HDFS audit trail (one run-summary CSV per run); omit to disable
+audit_path: /data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta/adobe_blob

@@ -1,0 +1,7 @@
+{
+"AALEC_FILTERS_POLICIES":["master_client_number string","master_client_division string","policy_number string"],
+"ALLIANZ_ONE_ALL_ACCESS":["EMAIL_ADDRESS string"],
+"ALLIANZ_ONE_DISTRIBUTION":["MASTER_CLIENT_NUMBER string","MASTER_CLIENT_DIVISION string","EMAIL_ADDRESS string"],
+"AALEC_FILTERS_20":["master_client_number string","master_client_division string","master_client_name string","master_client_division_name string","state_of_origin string","account_manager string","cost_centre_1 string","cost_centre_2 string","cost_centre_3 string","cost_centre_4 string","cost_centre_5 string","establishment_number string","claim_status string","policy_risk string","vic_tariff string","policy_year_from string","injury_date_from string","injury_date_to string","consolidated string","victoria string","south_australia string","queensland string","policy_list string"],
+"Current_REFT_VWA_MASTER_CLIENT":["EMPLOYER_NUMBER string","MASTER_CLIENT_NUMBER string"]
+}

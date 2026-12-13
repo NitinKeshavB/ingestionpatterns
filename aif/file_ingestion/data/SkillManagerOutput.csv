@@ -1,0 +1,231 @@
+Skill Number,Skill Name,First Landing Point,Business Division,Business Division 2,Subset,Category,WFP Map,Intra-Day,Group,Cost Centre,PCS Attached,From,To,Owner,Retired
+7,RD Life Direct Sales,TRUE,Life,Life - Sales,Direct Sales,Sales,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2013-12-30,2999-12-31,ITYE,FALSE
+10,ContactCentreDefault,FALSE,Reporting,Reporting - Other,Reporting,Other,Reporting,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2018-02-28,TBZH,TRUE
+15,RDg MB Comm Sales,TRUE,RPT,RPT - Sales,RPT - Sales,Sales,RPT,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+18,RD CIC,TRUE,WCTP,WCTP - Service,NSW Service,Service,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+20,20,FALSE,Reporting,Reporting - Other,Reporting,Other,Reporting,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2018-02-28,TBZH,TRUE
+26,RD Caravan,TRUE,Direct,Life - Sales,Caravan,Sales,Life,TRUE,Retail Distribution,DIRECT,TRUE,2022-04-24,2999-12-31,IFAP,FALSE
+26,RD Caravan,TRUE,Direct,SAS - Sales,Caravan,Sales,SAS,TRUE,Retail Distribution,DIRECT,TRUE,2019-02-01,2022-04-23,IFAP,FALSE
+26,RD Caravan,TRUE,Direct,Life - Sales,Caravan,Sales,Life,TRUE,Retail Distribution,DIRECT,TRUE,2017-12-01,2019-01-31,TBZH,FALSE
+26,RDd Direct CVN TRLR,TRUE,Direct,WCTP - Sales,Caravan,Sales,WCTP,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2017-11-30,TBZH,FALSE
+27,RD Dealer Sales,TRUE,Life,Life - Sales,PST Dealer,Sales,Life,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2013-12-30,2018-09-26,TBZH,TRUE
+30,30,FALSE,Hub,Hub,Hub,Other,Hub,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2018-02-28,TBZH,TRUE
+31,RDf CCIL CC SALES,TRUE,Partners,Partners - Sales,CCIL,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+32,RDf CCIL CC SERVICE,TRUE,Partners,Partners - Service,CCIL,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+33,RDg IDS Team 1 Blue,TRUE,Partners,IDS - Sales,IDS - Sales,Sales,IDS,FALSE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+34,RDec CCIL OFlow,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+35,NAB Travel,TRUE,Partners,Partners - NAB - Sales,Travel,Sales,NAB Sales,TRUE,Retail Distribution,NAB SALES,TRUE,2019-03-27,2019-07-14,TBZH,TRUE
+35,RDnb DirTravel,TRUE,Direct,Direct - Sales,Travel,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+36,RDec HSBC,TRUE,Partners,Partners - Service,HSBC,Service,Partners,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+37,RDsbd WComp,TRUE,WCTP,SBD - Sales,WksComp,Sales,SBD,TRUE,Retail Distribution,WKSCOMP SALES,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+38,RDc CCI,TRUE,Life,Life - Service,Retention,Service,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+39,RD Life Direct Service,TRUE,Life,Life - Service,Retention,Service,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+40,RD Sales Motor,TRUE,ABS Direct,Direct - Sales,Motor,Sales,ABS Direct,TRUE,Retail Distribution,DIRECT,TRUE,2021-09-09,2999-12-31,TJVB,FALSE
+40,RD Sales Motor,TRUE,Direct,Direct - Sales,Motor,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2021-09-08,IFAP,FALSE
+41,RD Service Motor,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+42,RD FI PIC,TRUE,Partners,Dealer,Partners,Service,FI & Dealer,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+42,RDD Partner PIC,TRUE,Partners,Dealer,Partners,Service,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2018-08-01,2020-07-31,TJVB,FALSE
+42,APS NB,FALSE,Hub,Hub,Hub,Other,Hub,FALSE,Retail Distribution,EXCL,TRUE,2013-12-30,2018-02-28,TBZH,TRUE
+43,RD HCT,FALSE,Complaints,Complaints - Other,Others,Other,Customer Solutions Team,FALSE,Retail Distribution,Unallocated CST,TRUE,2022-01-01,2999-12-31,ITYE,FALSE
+43,RD HCT,FALSE,Complaints,Complaints - Other,Others,Other,Customer Solutions Team,FALSE,Retail Distribution,1211101 - Project 1442,TRUE,2020-06-01,2021-12-31,ITYE,FALSE
+43,RDec PST DLR,TRUE,Partners,Partners - Service,PST Dealer,Service,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+44,RD FI_SS NAB MTR EC,TRUE,Partners,NAB,NAB,Service,FI Sales & Service,TRUE,Retail Distribution,NAB SERVICE,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+44,RDec NAB MOTOR,TRUE,Partners,NAB,NAB,Service,Partners,TRUE,Retail Distribution,NAB SERVICE,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+45,RDg IDS Team 2 Green,TRUE,Partners,RM,IDS - Sales,Sales,IDS,FALSE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+46,RD WBC Portfolio Trsf,TRUE,Complaints,Complaints - Other,Others,Other,Customer Solutions Team,TRUE,Retail Distribution,Unallocated CST,TRUE,2022-12-16,2999-12-31,TJVB,FALSE
+46,RD WBC Portfolio Trsf,TRUE,Partners,Westpac,Home Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-10-01,2022-12-15,IFAP,FALSE
+46,RDec Ray White,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+48,RD FI_DLR Port Trans,TRUE,Partners,Dealer,FI Retention,Service,FI & Dealer,TRUE,Retail Distribution,OTHER FI,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+48,Portfolio Trans,TRUE,Partners,Partners,FI Retention,Service,NAB Sales,TRUE,Retail Distribution,OTHER FI,TRUE,2019-03-27,2020-07-31,TJVB,FALSE
+48,RDec eSales SR,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+49,RD SAS IT Support,FALSE,SAS,SAS,Technical,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,FALSE,2021-11-25,2999-12-31,IFAP,FALSE
+49,RD WFP,FALSE,Hub,Hub,Hub,Other,WFP,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2021-11-24,IFAP,FALSE
+50,RD FI_SS Sales,TRUE,Partners,Dealer,Others,Sales,FI Sales & Service,TRUE,Retail Distribution,OTHER FI,TRUE,2020-08-03,2999-12-31,TJVB,FALSE
+50,RDd Marine,TRUE,Marine,Marine - Sales,Partners,Sales,Marine,TRUE,Retail Distribution,CLUB MARINE,TRUE,2013-12-30,2017-09-30,TBZH,TRUE
+51,RD FI Service,TRUE,Partners,Dealer,Partners,Service,FI & Dealer,TRUE,Retail Distribution,OTHER FI,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+51,RD Partner Service,TRUE,Partners,Partners - Service,Partners,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2020-07-31,TBZH,FALSE
+52,RD SpotRefer OB Rtn,TRUE,Partners,S&R,,Sales,RPT S&R,TRUE,Retail Distribution,OTHER FI,TRUE,2021-06-28,2999-12-31,TJVB,FALSE
+52,RD SpotRefer OB Rtn,TRUE,Partners,S&R,,Sales,Spot & Refer Outbound,FALSE,Retail Distribution,OTHER FI,TRUE,2020-09-28,2021-06-27,TJVB,FALSE
+52,RDec Heritage,TRUE,Partners,Partners - Service,Heritage,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+53,RD Dealer Service,TRUE,Partners,Dealer,Dealer,Service,FI & Dealer,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+53,RD Dealer Service,TRUE,Partners,Dealer,Dealer,Service,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+54,RD FI_Dealer Sales,TRUE,Partners,Dealer,Others,Sales,FI & Dealer,TRUE,Retail Distribution,OTHER FI,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+54,RD Partner Sales,TRUE,Partners,Partners,Others,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+56,ABS Policy Admin Enquiry,FALSE,ABS Direct,Direct - Service,Motor,Other,ABS Policy Admin,TRUE,Retail Distribution,DIRECT,FALSE,2023-02-01,2999-12-31,TJVB,FALSE
+56,ABS Policy Admin Enquiry,TRUE,ABS Direct,Direct - Service,Retention,Other,ABS Direct,TRUE,Retail Distribution,DIRECT,FALSE,2021-09-09,2023-01-31,TJVB,FALSE
+57,RD SBD Partner Sales,TRUE,SBD,SBD FI,FI Sales,Sales,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+58,RD eSupport,TRUE,Partners,Esupport,Esupport,Other,ESUPPORT,TRUE,Retail Distribution,EXCL,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+59,RDf CBA Misc,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+60,RDg Broker Sales,TRUE,Partners,Growth Markets,RPT - Sales,Sales,RPT S&R,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2021-06-28,2999-12-31,TJVB,FALSE
+60,RDg Broker Sales,TRUE,Partners,Growth Markets,RPT - Sales,Sales,RPT,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2021-06-27,TJVB,FALSE
+61,RD FI_DLR Motorcycl,TRUE,Partners,Dealer,Others,Service,FI & Dealer,TRUE,Retail Distribution,OTHER FI,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+61,RD Partner Motorcycl,TRUE,Partners,Dealer,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+62,RDec Payments Line,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2018-03-14,KSVB,TRUE
+63,RD QLD CTP,TRUE,WCTP,WCTP - Sales,QLD CTP Sales,Sales,WCTP,TRUE,Retail Distribution,QLD CTP,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+64,RD FI_SS NAB Home EC,TRUE,Partners,NAB,NAB,Service,FI Sales & Service,TRUE,Retail Distribution,NAB SERVICE,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+64,RDec NAB HOME,TRUE,Partners,NAB,NAB,Service,Partners,TRUE,Retail Distribution,NAB SERVICE,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+65,RDe CMC,TRUE,CMC,CMC,CMC,Other,WEBSUPPORT,TRUE,Retail Distribution,Unallocated CMC,FALSE,2019-10-01,2999-12-31,TBZH,FALSE
+65,RDe CMC,TRUE,CMC,CMC,CMC,Other,CMC,TRUE,Retail Distribution,Unallocated CMC,FALSE,2013-12-30,2019-09-30,TBZH,FALSE
+66,RD TMF Claims,TRUE,WCTP,WCTP - Claims,TMF,Other,WCTP,TRUE,Retail Distribution,TMF CLAIMS,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+67,RD SBD Partner Serv,TRUE,SBD,SBD - Service,FI Retention,Service,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+68,RDc AEGIS Life Outbd,TRUE,Life,Life - Service,Retention,Service,Life,TRUE,Retail Distribution,LIFE,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+70,RD Complaints,FALSE,Complaints,Complaints - Other,Others,Other,Customer Solutions Team,FALSE,Retail Distribution,Unallocated CST,TRUE,2019-11-27,2999-12-31,ITYE,FALSE
+70,RDf Over50s,TRUE,Partners,Partners - Sales,OFI,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+71,RD Serv Rec CBack,FALSE,SAS,Service Recovery,,Other,Other,FALSE,Retail Distribution,,TRUE,2020-08-18,2999-12-31,TJVB,FALSE
+71,RDd ClubMar_Sales,TRUE,Marine,Marine - Sales,Sales,Sales,Marine,TRUE,Retail Distribution,CLUB MARINE,TRUE,2013-12-30,2017-09-30,TBZH,TRUE
+72,RDd ClubMar_Retent,TRUE,Marine,Marine - Service,Retention,Service,Marine,TRUE,Retail Distribution,CLUB MARINE,TRUE,2013-12-30,2017-09-30,TBZH,TRUE
+73,RD Staff Insurance,TRUE,Direct,Staff,Staff Insurance,Other,Life,TRUE,Retail Distribution,DIRECT,TRUE,2022-04-25,2999-12-31,TJVB,FALSE
+73,RD Staff Insurance,TRUE,Direct,Staff,Staff Insurance,Other,SAS,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2022-04-24,TJVB,FALSE
+74,Partners_LCC Support,FALSE,SAS,Technical,Technical,Other,Other,FALSE,Retail Distribution,Unallocated SAS,FALSE,2020-06-01,2999-12-31,TJVB,FALSE
+74,RD WFP Afterhours,FALSE,Hub,Hub,Hub,Other,Hub,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2019-10-31,TBZH,TRUE
+75,Direct_LCC Support,FALSE,SAS,Technical,Technical,Other,Other,FALSE,Retail Distribution,Unallocated SAS,FALSE,2020-06-01,2999-12-31,TJVB,FALSE
+75,RD SAS Afterhours,FALSE,SAS,SAS,Afterhours,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,FALSE,2013-12-30,2020-05-31,TBZH,TRUE
+76,RD CTP Drives,TRUE,WCTP,WCTP - Service,NSW Service,Service,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2020-05-01,2999-12-31,KSVB,FALSE
+76,RDes Dir Web Supp,TRUE,eSupport,Esupport,Web Supp,Other,ESUPPORT,TRUE,Retail Distribution,EXCL,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+77,RD CTP Service,TRUE,WCTP,WCTP - Service,NSW Service,Service,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+78,RD CTP Sales,TRUE,WCTP,WCTP - Sales,NSW Sales,Sales,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2022-05-01,2999-12-31,IFAP,FALSE
+78,RD CTP Sales,TRUE,WCTP,WCTP - Sales,NSW Sales,Other,Direct,TRUE,Retail Distribution,NSW CTP,TRUE,2019-12-01,2022-04-30,IFAP,FALSE
+78,RD CTP Sales,TRUE,WCTP,WCTP - Sales,NSW Sales,Sales,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2018-01-01,2019-11-30,TBZH,FALSE
+78,RDnb NCTP,TRUE,WCTP,Direct - Sales,NSW Sales,Sales,Direct,TRUE,Retail Distribution,NSW CTP,TRUE,2013-12-30,2017-12-31,TBZH,FALSE
+79,RDcc Pts and Prems,FALSE,SAS,SAS,Technical,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,FALSE,2013-12-30,2018-06-13,KSVB,TRUE
+80,RD Wcomp Claims,TRUE,WCTP,WCTP - Claims,Claims,Other,WCTP,TRUE,Retail Distribution,WKSCOMP CLAIMS,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+90,RD Dir Cancellations,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2020-07-01,2999-12-31,TBZH,FALSE
+94,Qu_Flood_Cover,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2013-12-30,2018-01-30,TBZH,TRUE
+95,RDnb Dir Landlord,TRUE,Direct,Direct - Sales,Home Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2018-03-14,KSVB,TRUE
+97,RDvcc WFH VCC,FALSE,SAS,SAS,Technical,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+106,Int_portfolio,TRUE,eSupport,Websupport,Websupport,Other,WEBSUPPORT,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+109,RD FI_SS NAB Sales,TRUE,Partners,NAB,NAB,Sales,FI Sales & Service,TRUE,Retail Distribution,NAB SALES,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+109,RDf NAB Sales,TRUE,Partners,NAB,NAB,Sales,NAB Sales,TRUE,Retail Distribution,NAB SALES,TRUE,2013-12-30,2020-07-31,TJVB,FALSE
+114,RD Life Partner Sale,TRUE,Life,Life FI,FI Sales,Sales,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+115,RD WebSupport,TRUE,Direct,Websupport,eSupport,Other,WEBSUPPORT,TRUE,Retail Distribution,Unassigned Password resets,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+116,RDec MBroker,TRUE,Partners,S&R,Others,Service,RPT S&R,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2021-06-28,2999-12-31,TJVB,FALSE
+116,RDec MBroker,TRUE,Partners,S&R,Others,Service,RPT,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2021-06-27,TJVB,FALSE
+117,RDsbd MB Service,TRUE,SBD,SBD - Service,FI Retention,Service,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2013-12-30,2018-06-30,TBZH,TRUE
+118,RDnb Dir Mob Motor,TRUE,Direct,Direct - Sales,Retention,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-01-22,2018-03-14,KSVB,TRUE
+126,Partner Enquiries,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2017-07-27,2018-06-30,TBZH,TRUE
+130,RD FI_SS Westpac Ref,TRUE,Partners,Westpac,Westpac,Sales,FI Sales & Service,TRUE,Retail Distribution,WESTPAC,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+130,RD Westpac Referral,TRUE,Partners,Westpac,Westpac,Sales,Partners,TRUE,Retail Distribution,WESTPAC,TRUE,2017-06-26,2020-07-31,TJVB,FALSE
+131,Volvo Insurance,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2016-11-29,2018-06-30,TBZH,TRUE
+132,RD SBD NAB,TRUE,SBD,NAB,FI Sales,Sales,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2015-08-05,2999-12-31,TJVB,FALSE
+134,RDf BMW Mini,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2014-12-18,2018-01-30,TBZH,TRUE
+135,NAB Payments BCP,TRUE,Partners,NAB,BCP Payments,Other,FI Sales & Service,TRUE,Retail Distribution,NAB SERVICE,TRUE,2022-09-22,2999-12-31,IFAP,FALSE
+135,NAB Payments BCP,TRUE,SAS,NAB,BCP Payments,Other,SAS,TRUE,Retail Distribution,NAB SERVICE,TRUE,2021-05-17,2022-09-21,IFAP,FALSE
+135,RDsbd CUA PT TFR,TRUE,SBD,SBD - Service,FI Retention,Service,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2014-10-15,2018-06-30,TBZH,TRUE
+136,RDg RM ADL,TRUE,Partners,RM,IDS - Sales,Sales,IDS,FALSE,Retail Distribution,GROWTH MARKETS,TRUE,2014-10-15,2999-12-31,TJVB,FALSE
+137,RD Life Underwriting,FALSE,Life,Life,Underwiting,Other,Other,FALSE,Retail Distribution,ALLIANZ LIFE,FALSE,2014-08-21,2999-12-31,TJVB,FALSE
+138,Partner Payments BCP,TRUE,SAS,Partners,BCP Payments,Other,SAS,TRUE,Retail Distribution,OTHER FI,FALSE,2020-03-20,2999-12-31,TJVB,FALSE
+138,LIFE UW HO,FALSE,Life,Other,Underwiting,Other,Other,FALSE,Retail Distribution,ALLIANZ LIFE,FALSE,2014-08-21,2020-03-19,ITYE,TRUE
+139,RD Life Partner Serv,TRUE,Life,Life - Service,FI Sales,Service,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+140,RD Sales Home,TRUE,Direct,Direct - Sales,Home,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+141,RD Service Home,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+142,APS EC,FALSE,Hub,Hub,Hub,Other,Hub,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2018-02-28,TBZH,TRUE
+145,RDnb Dir Mob Home,TRUE,Direct,Direct - Sales,Retention,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-07-31,2018-03-14,KSVB,TRUE
+146,RDd ClubMar_AllOther,TRUE,Marine,Marine - Sales,Retention,Sales,Marine,TRUE,Retail Distribution,CLUB MARINE,TRUE,2014-09-01,2017-09-30,TBZH,TRUE
+148,SBD Outbound,TRUE,SBD,SBD - Sales,FI Sales,Sales,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2017-03-28,2999-12-31,KSVB,FALSE
+149,RD Service General,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+158,RD MB Gen Enq,TRUE,Partners,S&R,RPT - Service,Service,RPT S&R,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2021-06-28,2999-12-31,TJVB,FALSE
+158,RD MB Gen Enq,TRUE,Partners,S&R,RPT - Service,Service,RPT,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2013-12-30,2021-06-27,TJVB,FALSE
+164,RD UPA,FALSE,Hub,Hub,Hub,Other,WFP,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2021-12-31,IFAP,TRUE
+167,RD SBD Westpac Serv,TRUE,SBD,Westpac,FI Retention,Service,SBD,TRUE,Retail Distribution,WESTPAC,TRUE,2013-12-30,2999-12-31,TJVB,FALSE
+168,BNE TL UPA,FALSE,Hub,Hub,Hub,Other,Hub,FALSE,Retail Distribution,EXCL,FALSE,2013-12-30,2018-06-30,TBZH,TRUE
+169,Westp CM Service,TRUE,Marine,Marine - Service,Retention,Service,Marine,TRUE,Retail Distribution,WESTPAC,TRUE,2013-12-30,2017-09-30,TBZH,TRUE
+175,ASIC,TRUE,SAS,SAS - Service,SAS ASIC,Service,SAS,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2019-04-01,2999-12-31,TBZH,FALSE
+175,ASIC,TRUE,SAS,SAS - Service,SAS ASIC,Service,SAS,TRUE,Retail Distribution,1211101 Project 1386,TRUE,2018-01-17,2019-03-31,ITYE,FALSE
+179,RDbl DirTravel,TRUE,Direct,Direct - Sales,Travel,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-09-20,TBZH,TRUE
+180,RD ABS DIR Cancel,TRUE,ABS Direct,Direct - Service,Retention,Service,ABS Direct,TRUE,Retail Distribution,DIRECT,TRUE,2021-09-09,2999-12-31,TJVB,FALSE
+180,RDbl Dir Motor,TRUE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+181,RD ABS Service Motor,TRUE,ABS Direct,Direct - Service,Retention,Service,ABS Direct,TRUE,Retail Distribution,DIRECT,TRUE,2021-09-09,2999-12-31,TJVB,FALSE
+181,RDbl QCTP,TRUE,WCTP,WCTP - Sales,QLD CTP Sales,Sales,WCTP,TRUE,Retail Distribution,QLD CTP,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+182,RD ABS General Serv,TRUE,ABS Direct,Direct - Service,Retention,Service,ABS Direct,TRUE,Retail Distribution,DIRECT,TRUE,2021-09-09,2023-01-17,IFAP,TRUE
+182,RDbl NCTP,TRUE,WCTP,WCTP - Sales,NSW Sales,Sales,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+183,RDbl Dir Landlord,TRUE,Direct,Direct - Sales,Home Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+184,RDbl Dir Mob Motor,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+185,RDbl Dir Home,TRUE,Direct,Direct - Sales,Home Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+186,RDbl Dir Mob Home,TRUE,Direct,Direct - Service,Retention,Service,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2014-11-18,2017-10-07,TBZH,TRUE
+187,RDnb AR CUA,TRUE,Partners,Partners - Sales,Others,Sales,Partners,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2014-12-01,2018-06-30,TBZH,TRUE
+188,RDec CUA,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,GROWTH MARKETS,TRUE,2014-12-01,2018-06-30,TBZH,TRUE
+192,Westp eSupport,TRUE,eSupport,Esupport,Esupport,Other,ESUPPORT,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2018-06-30,TBZH,TRUE
+194,RD FI_SS Wpac MTR NB,TRUE,Partners,Westpac,Westpac,Sales,FI Sales & Service,TRUE,Retail Distribution,WESTPAC,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+194,RD Westpac Motor,TRUE,Partners,Westpac,Westpac,Sales,Partners,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2020-07-31,TJVB,FALSE
+195,RD FI_SS Wpac MTR EC,TRUE,Partners,Westpac,Westpac,Service,FI Sales & Service,TRUE,Retail Distribution,WESTPAC,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+195,RD Westpac Service,TRUE,Partners,Westpac,Westpac,Service,Partners,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2020-07-31,TJVB,FALSE
+197,RD SBD Westpac Sales,TRUE,SBD,Westpac,FI Sales,Sales,SBD,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2999-12-31,TJVB,FALSE
+198,RD FI_SS Wpac Travel,TRUE,Partners,Westpac,Westpac Travel,Sales,FI Sales & Service,TRUE,Retail Distribution,WESTPAC,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+198,RD Westpac Travel,TRUE,Partners,Westpac,Westpac Travel,Sales,Partners,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2020-07-31,TJVB,FALSE
+199,Westp CC Marine,TRUE,Marine,Marine - Sales,Sales,Sales,Marine,TRUE,Retail Distribution,WESTPAC,TRUE,2015-08-31,2017-09-30,TBZH,TRUE
+240,RDnb Add Risk 7525,TRUE,Partners,Partners - Sales,Others,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2015-02-20,2018-06-30,TBZH,TRUE
+241,RDnb Add Risk 8020,TRUE,Partners,Partners - Sales,NAB,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2015-02-20,2018-06-30,TBZH,TRUE
+250,SBD Payments BCP,TRUE,SAS,Other,BCP Payments,Other,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2020-03-20,2999-12-31,TBZH,FALSE
+250,Dealer SR Pilot,TRUE,Partners,Partners - Sales,Dealer,Sales,Partners,TRUE,Retail Distribution,DEALER RETAIL,TRUE,2019-10-01,2020-03-19,ITYE,TRUE
+250,RDbl Add Risk 7525,TRUE,Partners,Partners - Sales,Others,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2015-05-01,2017-10-01,TBZH,TRUE
+251,Direct ABS Payments,TRUE,SAS,Other,BCP Payments,Other,SAS,TRUE,Retail Distribution,DIRECT,TRUE,2021-09-15,2999-12-31,IFAP,FALSE
+251,RDbl Add Risk 8020,TRUE,Partners,Partners - Sales,NAB,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2015-05-01,2017-10-01,TBZH,TRUE
+261,RDsbd Vic WComp,TRUE,SBD,SBD - Service,Direct Retention,Service,SBD,TRUE,Retail Distribution,4536101 vic WrksComp,TRUE,2015-08-05,2018-01-30,TBZH,TRUE
+262,RDg RM Silver,TRUE,IDS,IDS - Other,IDS - Other,Other,IDS,FALSE,Retail Distribution,GROWTH MARKETS,TRUE,2017-04-26,2018-09-07,KSVB,TRUE
+263,RDg RM NAB,TRUE,Partners,NAB,IDS - Other,Other,IDS,FALSE,Retail Distribution,NAB SALES,TRUE,2015-08-24,2023-02-02,IFAP,TRUE
+264,RD FI_SS NAB Transf,TRUE,Partners,NAB,NAB,Sales,FI Sales & Service,TRUE,Retail Distribution,NAB SALES,TRUE,2020-08-01,2999-12-31,TJVB,FALSE
+264,RDf NAB Tsfer,TRUE,Partners,NAB,NAB,Sales,NAB Sales,TRUE,Retail Distribution,NAB SALES,TRUE,2017-12-01,2020-07-31,TJVB,FALSE
+264,RDf NAB Tsfer,TRUE,Partners,NAB,IDS - Other,Other,IDS,FALSE,Retail Distribution,NAB SALES,TRUE,2016-02-10,2017-11-30,TJVB,FALSE
+267,RD SA CTP,TRUE,WCTP,WCTP - Sales,QLD CTP Sales,Sales,WCTP,TRUE,Retail Distribution,QLD CTP,TRUE,2016-04-26,2022-12-09,IFAP,TRUE
+268,Direct Payments BCP,TRUE,SAS,Direct,BCP Payments,Other,SAS,TRUE,Retail Distribution,DIRECT,FALSE,2020-03-20,2999-12-31,TJVB,FALSE
+268,268,FALSE,Life,Other,Underwiting,Other,Other,FALSE,Retail Distribution,ALLIANZ LIFE,FALSE,2016-05-26,2020-03-19,ITYE,TRUE
+269,NSW ESL,FALSE,Underwiting,Other,Underwiting,Other,Other,FALSE,Retail Distribution,"WksComp - 4311101
+",TRUE,2016-08-15,2018-06-30,TBZH,TRUE
+270,RDnb Add Risk,TRUE,Partners,Partners - Sales,Others,Sales,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2015-02-02,2018-01-30,TBZH,TRUE
+271,NB TIO Life,TRUE,Life,Life - Sales,Direct Sales,Sales,Life,TRUE,Retail Distribution,LIFE TIO,TRUE,2016-11-10,2018-06-30,TBZH,TRUE
+272,EC TIO Life,TRUE,Life,Life - Service,Retention,Service,Life,TRUE,Retail Distribution,LIFE TIO,TRUE,2016-11-10,2018-06-30,TBZH,TRUE
+276,RDD Mandarin,TRUE,Partners,RM,IDS - Other,Other,IDS,FALSE,Retail Distribution,GROWTH MARKETS,TRUE,2016-11-11,2999-12-31,TJVB,FALSE
+278,VIC Originating Call,TRUE,WCTP,WCTP - Other,Underwriting,Other,WCTP,TRUE,Retail Distribution,4537101 VicWksComp,TRUE,2017-01-19,2018-06-30,TBZH,TRUE
+320,WComp Tax,TRUE,WCTP,WCTP - Other,Underwiting,Other,WCTP,TRUE,Retail Distribution,WC Tax,TRUE,2017-10-04,2018-03-27,TBZH,TRUE
+370,RDf OFI Service,TRUE,Partners,Partners - Service,Others,Service,Partners,TRUE,Retail Distribution,OTHER FI,TRUE,2016-08-01,2018-06-30,TBZH,TRUE
+402,TIO SBD,TRUE,TIO,TIO,SBD Sales,Sales,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+406,TIO Service,TRUE,TIO,TIO,Service,Service,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+408,TIO Motor Sales,TRUE,TIO,TIO,Motor Sales,Sales,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+409,TIO LDN,TRUE,TIO,TIO,Service,Service,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+410,TIO Campaign,TRUE,TIO,TIO,Service,Service,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+411,TIO Branches,TRUE,TIO,TIO,Service,Service,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+415,TIO Outbound Return,TRUE,TIO,TIO,Service,Service,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2020-08-24,2999-12-31,TBZH,FALSE
+416,TIO Comprehen Car,TRUE,TIO,TIO,Claims,Claims,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2020-02-10,2999-12-31,TBZH,FALSE
+420,TIO Home Sales,TRUE,TIO,TIO,Home Sales,Sales,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+421,TIO Travel Sales,TRUE,TIO,TIO,Travel Sales,Sales,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2999-12-31,IJVI,FALSE
+422,TIO Boat Sales,TRUE,TIO,TIO,Boat Sales,Sales,TIO,TRUE,Retail Distribution,TIO CONTACT CENTRE,TRUE,2015-01-01,2020-08-23,TBZH,TRUE
+530,RD AGIL Home Sales,TRUE,Partners,Westpac,Home Sales,Sales,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+531,RD AGIL Home Retent,TRUE,Partners,Westpac,Home Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+532,RD AGIL Home Service,TRUE,Partners,Westpac,Home Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+533,RD AGIL CCI Service,TRUE,Partners,Westpac,CCI Service,Other,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+534,RD AGIL Home Payments,TRUE,Partners,Westpac,Home Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+535,RD AGIL Prem Bank,TRUE,Partners,Westpac,Prem Sales,Sales,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2022-11-11,IFAP,TRUE
+536,RD AGIL LCC Line,FALSE,SAS,Technical,Technical,Other,Other,FALSE,Retail Distribution,WBC Contact Centre,FALSE,2023-03-01,2999-12-31,IFAP,FALSE
+536,RD AGIL SME,TRUE,Partners,Westpac,AGIL Other,Other,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2023-02-28,IFAP,FALSE
+537,RD AGIL Banker,TRUE,Partners,Westpac,AGIL Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-09-06,2999-12-31,TJVB,FALSE
+538,RD AGIL SMS Retent,TRUE,Partners,Westpac,Home Service,Service,FI Westpac,TRUE,Retail Distribution,WBC Contact Centre,TRUE,2021-10-28,2999-12-31,TJVB,FALSE
+639,RD SBD Direct Sales,TRUE,SBD,SBD - Sales,Direct Sales,Sales,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+640,RDws Credit,TRUE,WCTP,WCTP - Other,Underwriting,Other,WCTP,TRUE,Retail Distribution,WKSCOMP CREDIT,TRUE,2013-12-30,2017-11-20,TBZH,TRUE
+642,RDwc NSW 131000,TRUE,WCTP,WCTP - Other,Underwriting,Other,WCTP,TRUE,Retail Distribution,131000,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+643,RD SBD Direct Serv,TRUE,SBD,SBD - Service,Direct Retention,Service,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2013-12-30,2999-12-31,TBZH,FALSE
+666,Verint Call Recorder,FALSE,Reporting,Reporting - Other,Reporting,Other,Reporting,FALSE,Retail Distribution,EXCL,TRUE,2018-03-01,2999-12-31,TBZH,FALSE
+720,RDnb Dir Multi,TRUE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2018-03-14,KSVB,TRUE
+740,Concierge Motor,FALSE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2016-06-20,2017-10-07,TBZH,TRUE
+741,Concierge H C LL,FALSE,Direct,Direct - Sales,Home Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2016-06-20,2017-10-06,TBZH,TRUE
+742,Concierge Business,FALSE,SBD,SBD - Sales,Direct Sales,Sales,SBD,TRUE,Retail Distribution,SMALL BUSINESS DIRECT,TRUE,2016-06-20,2017-10-19,TBZH,TRUE
+743,Concierge Life,FALSE,Life,Life - Sales,Direct Sales,Sales,Life,TRUE,Retail Distribution,ALLIANZ LIFE,TRUE,2016-06-20,2017-10-11,TBZH,TRUE
+744,Concierge Boat,FALSE,Marine,Marine - Sales,Sales,Sales,Marine,TRUE,Retail Distribution,CLUB MARINE,TRUE,2016-06-20,2017-10-16,TBZH,TRUE
+745,Concierge Cvan Trler,FALSE,WCTP,WCTP - Sales,Caravan,Sales,WCTP,TRUE,Retail Distribution,DIRECT,TRUE,2016-06-20,2017-10-16,TBZH,TRUE
+746,Concierge All Other,FALSE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2016-06-20,2017-10-06,TBZH,TRUE
+747,Concierge NSW CTP,FALSE,WCTP,WCTP - Sales,NSW Sales,Sales,WCTP,TRUE,Retail Distribution,NSW CTP,TRUE,2016-06-20,2017-10-07,TBZH,TRUE
+748,Concierge NSW WC,TRUE,SBD,SBD - Sales,WksComp,Sales,SBD,TRUE,Retail Distribution,Wkscomp Sales,TRUE,2016-06-20,2017-10-19,TBZH,TRUE
+749,Concierge QLD CTP,FALSE,WCTP,WCTP - Sales,QLD CTP Sales,Sales,WCTP,TRUE,Retail Distribution,QLD CTP,TRUE,2016-06-20,2017-10-07,TBZH,TRUE
+750,Con QLDSA AllOther,FALSE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,QLD CTP,TRUE,2016-06-20,2017-10-18,TBZH,TRUE
+760,RD SAS,FALSE,SAS,SAS,Technical,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,FALSE,2013-12-30,2999-12-31,TBZH,FALSE
+770,Concierge,TRUE,Concierge,Concierge,Initial,Other,Concierge,TRUE,Retail Distribution,DIRECT,TRUE,2016-05-11,2017-10-12,TBZH,TRUE
+820,RDbl Dir Multi,TRUE,Direct,Direct - Sales,Motor Sales,Sales,Direct,TRUE,Retail Distribution,DIRECT,TRUE,2013-12-30,2017-10-23,TBZH,TRUE
+830,RD Escalation,FALSE,SAS,SAS,Escalations,Other,SAS,TRUE,Retail Distribution,Unallocated SAS,FALSE,2013-12-30,2020-09-12,TBZH,TRUE
+900,NZ Office,TRUE,CMC,CMC,CMC,Other,WEBSUPPORT,TRUE,Retail Distribution,NZ CMC ASSIST,FALSE,2019-10-01,2999-12-31,TBZH,FALSE
+900,NZ Office,TRUE,CMC,CMC,CMC,Other,CMC,TRUE,Retail Distribution,NZ CMC ASSIST,FALSE,2013-12-30,2019-09-30,TBZH,FALSE
+1659,RDwc WCompUW,TRUE,WCTP,WCTP - UW,Underwriting,Other,WCTP,TRUE,Retail Distribution,Wcomp Uw,TRUE,2013-12-30,2018-08-31,TBZH,TRUE
+2010,RD DIR OUTB Home,TRUE,Direct,Direct - Outbound Sales,Outbound Home,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE
+2011,RD DIR OUTB Motor,TRUE,Direct,Direct - Outbound Sales,Outbound Motor,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE
+2012,RD DIR OUTB Llord,TRUE,Direct,Direct - Outbound Sales,Outbound Landlord,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE
+2020,RD DIR OUTB Home RTN,TRUE,Direct,Direct - Outbound Sales,Outbound Home,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE
+2021,RD DIR OUTB Motor RT,TRUE,Direct,Direct - Outbound Sales,Outbound Motor,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE
+2022,RD DIR OUTB Llord RT,TRUE,Direct,Direct - Outbound Sales,Outbound Landlord,Sales,Web Follow Up Direct,FALSE,Retail Distribution,DIRECT,TRUE,2018-10-22,2999-12-31,TBZH,FALSE

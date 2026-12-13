@@ -1,0 +1,9 @@
+{
+"com_product_ref":["Product_type string","Respond_Product string","Respond_Product_Level_1 string","Respond_Product_Level_2 string","Respond_Product_Level_3 string","asic_product_value integer","asic_product_level_1 string","asic_product_level_2 string","asic_product_reporting_status string","AFCA_Product string","CGC_Product string"],
+"com_category_ref":["Category_type string","Respond_Category string","Respond_Category_Level_1 string","Respond_Category_Level_2 string","Respond_Category_Level_3 string","asic_category_value integer","asic_category_level_1 string","asic_category_level_2 string","CGC_Category string","NFRM_Risk_Vectors string","pre_asic_category_level_1 string","pre_asic_category_level_2 string"],
+"com_bu_ref":["reported_division string","business_unit_respond string","business_unit_reporting string","business_unit_grouped string","regulator string","idr_regulator_duedate string","type string","asic_branding string","asic_report_by string","asic_reporting_status string"],
+"com_outcome_ref":["respond_outcome string","asic_flag string","in_favour_of_outcome string"],
+"com_outcome_priority_ref":["in_favour_of_outcome string","priority string"],
+"com_gender_ref":["asic_value string","asic_gender string"],
+"com_age_ref":["asic_value string","asic_age_band string"]
+}

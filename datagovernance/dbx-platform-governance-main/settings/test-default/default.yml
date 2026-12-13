@@ -1,0 +1,3 @@
+# Schema-manager grants only; other mutations remain disabled.
+catalog_name: aal2_test_default
+privilege_management_scopes: "aal2_test_default.*"

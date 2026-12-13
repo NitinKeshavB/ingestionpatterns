@@ -1,0 +1,7 @@
+flow_type,lob,subject_area,ingestion_type,load_type,destination_type,source_db,source_table,target_table,target_db,lake_db,work_db,select_columns,is_col_has_special_char,special_chars_in_column,lake_max_column,where_condition,primary_key,lake_partitions,partition_deriving_columns,lake_partition_logic,bucket_columns,no_of_buckets,work_partition,work_rank_columns,work_where_condition,storage_type,lake_storage_type,last_value,dq_options,delimiter,split_column,no_of_mappers,mask_columns,db_version
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.H#AGM15L0,hagm15l0,d_gi_stg_pcs,d_gi_lak_pcs,,,Y,#:Hash;$:Dollar,,,,,AGTNBR,,,,,,,parquetfile,parquet,,,,,8,,AS400
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.HLFPCD,hlfpcd,d_gi_stg_pcs,d_gi_lak_pcs,,,,,,,,,CDCLIN,,,,,,,parquetfile,parquet,,,,,8,,AS400
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.H#PLM15LQ,hplm15lq,d_gi_stg_pcs,d_gi_lak_pcs,,,,,,,,,POLNO,,,,,,,parquetfile,parquet,,,,,8,,AS400
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.HLFPAX,hlfpax,d_gi_stg_pcs,d_gi_lak_pcs,,,,,,,,,AXAGN2,,,,,,,parquetfile,parquet,,,,,8,,AS400
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.HLFPCY,hlfpcy,d_gi_stg_pcs,d_gi_lak_pcs,,,,,,,,,CYCLMN,,,,,,,parquetfile,parquet,,,,,8,,AS400
+db2_hv,tpd,gi,table-based,full,hive-table,S652B37E,PCSDEVDTAA.HLFPCP,hlfpcp,d_gi_stg_pcs,d_gi_lak_pcs,,,,,,,,,CPPAYE,,,,,,,parquetfile,parquet,,,,,8,,AS400

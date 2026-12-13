@@ -1,0 +1,5 @@
+PROD:
+  hdfs_source_path: '/data/prod/pooled/analytics/gsss/mart/p_pld_mrt_gsss/export'
+  meta_path: '/data/prod/pooled/analytics/gsss/aud/p_pld_aud_gsss/aif_meta'
+  not_loaded_path: '/data/prod/pooled/analytics/gsss/aud/p_pld_aud_gsss/aif_notloaded'
+  lob: 'sanctions'

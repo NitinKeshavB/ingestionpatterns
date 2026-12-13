@@ -1,0 +1,9 @@
+QA:
+  hdfs_source_path: '/data/qa/gi/analytics/cdp/mart/q_gi_mrt_onemarketing/onemcsv'
+  local_target_path: '/campaign_cifs_share/sys/campaign/qa/onem_feed'
+  local_control_path: '/campaign_cifs_share/sys/campaign/qa/control/onem'
+  local_control_prefix: 'idpfeed_to_onem_'
+  control_timestamp: '%Y%m%d'
+  meta_path: '/data/qa/gi/analytics/cdp/aud/q_gi_aud_cdp/aif_meta_cdp'
+  not_loaded_path: '/data/qa/gi/analytics/cdp/aud/q_gi_aud_cdp/aif_notloaded'
+  lob: 'cdp'

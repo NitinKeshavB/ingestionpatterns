@@ -1,0 +1,8 @@
+UAT:
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/uat/pooled/analytics/arm/mart/u_pld_mrt_arm/archive/aif_meta'
+  not_loaded_path: '/data/uat/pooled/analytics/arm/mart/u_pld_mrt_arm/archive/aif_notloaded'
+  lob: 'arm'
+  db:
+    u_pld_mrt_arm: '/data/uat/pooled/analytics/arm/mart/u_pld_mrt_arm'

@@ -1,0 +1,16 @@
+DEV:
+  db_host: 'respondbi111.database.windows.net:1433;instanceName=dbo'
+  db_user: 'ASE-BIUser@RespondAAD.onmicrosoft.com'
+  conn_parameters: 'encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.database.windows.net;loginTimeout=10;authentication=ActiveDirectoryPassword;'
+  credential_file: 'jceks://hdfs/data/shared/dev/gi/svc_idp_aptean_cloud.password.jceks'
+  db_pwd: 'svc_idp_aptean_cloud.password.alias'
+  con_mgr: 'org.apache.sqoop.manager.SQLServerManager'
+  driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/dev/gi/storage/retention/lake/d_gi_lak_apt/aif_meta'
+  not_loaded_path: '/data/dev/gi/storage/retention/lake/d_gi_lak_apt/aif_notloaded'
+  lob: 'complaints'
+  db:
+    d_gi_stg_apt: '/data/dev/gi/staging/retention/stage/d_gi_stg_apt'
+    d_gi_lak_apt: '/data/dev/gi/storage/retention/lake/d_gi_lak_apt'

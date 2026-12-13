@@ -1,0 +1,18 @@
+{
+"siteview_billing":["Report_Row_Id string","Claim_Id_360 string","Claim_Id_External string","RFE_Number string","Timestamp string","Event_Type string","User_Id_360 string","User_Id_External string","User_Name string","User_Organisation_Name string","Charge_Type string"],
+		"siteview_billing_xml_rules" :
+			{
+			  "source_column" : "xml_value",
+			  "xml_parent_xpath": "row",
+			  "xml_child_tag" : "Report_Row_Id,Claim_Id_360,Claim_Id_External,RFE_Number,Timestamp,Event_Type,User_Id_360,User_Id_External,User_Name,User_Organisation_Name,Charge_Type",
+			  "target_column" : "report_row_id, claim_id_360,claim_id_external,rfe_number,timestamp,event_type,user_id_360,user_id_external,user_name,user_organisation_name,charge_type,file_name,access_time,modified_time,load_dt"
+			},
+"siteview_site_history":["Report_Row_Id string","Claim_Id_360 string","Claim_Id_External string","User_Id_360 string","User_Id_External string","User_Name string","User_Organisation_Name string","Timestamp string","RFE_Id string","Status_Data string","Status_Label string","RFE_Template_Name string","Brand_Name string"],
+		"siteview_site_history_xml_rules" :
+			{
+			  "source_column" : "xml_value",
+			  "xml_parent_xpath": "row",
+			  "xml_child_tag" : "Report_Row_Id,Claim_Id_360,Claim_Id_External,User_Id_360,User_Id_External,User_Name,User_Organisation_Name,Timestamp,RFE_Id,Status_Data,Status_Label,RFE_Template_Name,Brand_Name",
+			  "target_column" : "report_row_id,claim_id_360,claim_id_external,user_id_360,user_id_external,user_name,user_organisation_name,timestamp,rfe_id,status_data,status_label,rfe_template_name,brand_name,file_name,access_time,modified_time,load_dt"
+			}
+}

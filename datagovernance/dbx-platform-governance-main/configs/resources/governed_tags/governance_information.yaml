@@ -1,0 +1,127 @@
+# Reference copy of governance context tags. Central keys are unprefixed;
+# custom AAL keys retain their prefix. Assign to tables (availability also
+# applies to views, volumes, and functions). Definitions and ASSIGN are owned
+# by platform-services, not deployed from this file.
+resources:
+  governed_tags:
+    data_availability:
+      assigners: &all_contributors
+        - OE-AAL-ADPDBX-dev-customer-contributor
+        - OE-AAL-ADPDBX-dev-distribution-contributor
+        - OE-AAL-ADPDBX-dev-product-contributor
+        - OE-AAL-ADPDBX-dev-cntrct-uw-contributor
+        - OE-AAL-ADPDBX-dev-claim-contributor
+        - OE-AAL-ADPDBX-dev-billing-payments-contributor
+        - OE-AAL-ADPDBX-dev-reinsurance-contributor
+        - OE-AAL-ADPDBX-dev-finance-contributor
+        - OE-AAL-ADPDBX-dev-investment-contributor
+        - OE-AAL-ADPDBX-dev-marketing-campaign-contributor
+        - OE-AAL-ADPDBX-dev-other-party-contributor
+        - OE-AAL-ADPDBX-dev-corp-gov-risk-legal-contributor
+        - OE-AAL-ADPDBX-dev-employee-contributor
+        - OE-AAL-ADPDBX-dev-sustainability-contributor
+        - OE-AAL-ADPDBX-dev-shr-ref-geo-contributor
+        - OE-AAL-ADPDBX-dev-technology-security-contributor
+        - OE-AAL-ADPDBX-default-dev-users-wsadmin
+        - Allianz Australia_sp-adp-dbx-aal-dev-platform-iac  # TEMPORARY (app id 6121b922-9136-4e93-a060-fbb5dd232279)
+      description: Data availability class (ADP/Global vocabulary). Default not_defined if unclassified.
+      allowed_values:
+        - very_low
+        - low
+        - medium
+        - high
+        - very_high
+        - not_defined
+    data_integrity:
+      assigners: *all_contributors
+      description: Data integrity class (ADP/Global vocabulary). Default not_defined if unclassified.
+      allowed_values:
+        - standard
+        - advanced
+        - maximum
+        - not_defined
+    retention_class:
+      assigners: *all_contributors
+      description: Retention class (ADP/Global vocabulary). Default not_defined if unclassified.
+      allowed_values:
+        - short
+        - standard
+        - long
+        - regulatory_7y
+        - regulatory_10y
+        - regulatory_30y
+        - indefinite
+        - not_defined
+    cif_flag:
+      assigners: *all_contributors
+      description: Critical information flag. Default not_defined if unclassified.
+      allowed_values:
+        - "true"
+        - "false"
+        - not_defined
+    aal_cif_category:
+      assigners: *all_contributors
+      description: Critical information category. Default not_defined if unclassified.
+      allowed_values:
+        - core
+        - data_products
+        - group
+        - high_internal_value
+        - management
+        - operational
+        - regulatory
+        - statutory
+        - transaction
+        - not_defined
+    regulatory_scope:
+      assigners: *all_contributors
+      description: Regulatory scope. Default not_defined if unclassified.
+      allowed_values:
+        - basel
+        - dora
+        - finra
+        - gdpr
+        - hipaa
+        - ifrs17
+        - none
+        - pci_dss
+        - solvency_ii
+        - sox
+        - not_defined
+    aal_environment:
+      assigners: *all_contributors
+      description: Environment the securable belongs to. Default not_defined if unclassified.
+      allowed_values:
+        - dev
+        - test
+        - preprod
+        - prod
+        - lab
+        - not_defined
+    data_residency:
+      assigners: *all_contributors
+      description: Data residency region.
+      allowed_values:
+        - au
+    # data_owner and cost_center are not assigned by this repository: governed tags
+    # do not support free-text values.
+    data_owner:
+      assigners: *all_contributors
+      description: Data owner (free text).
+    # required: tbc
+    cost_center:
+      assigners: *all_contributors
+      description: Cost center (free text).
+    # required: tbc
+    aal_owning_oe:
+      assigners: *all_contributors
+      description: Owning operating entity (free text).
+    aal_backup_policy:
+      assigners: *all_contributors
+      description: Backup cadence for the securable. Default not_defined if unclassified.
+      allowed_values:
+        - hourly
+        - daily
+        - weekly
+        - monthly
+        - not_defined

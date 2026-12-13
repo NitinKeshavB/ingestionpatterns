@@ -1,0 +1,6 @@
+# Shared abac runtime settings for every catalog in dev.
+target_schema: aal_dev_core.platform_governance
+exclude_tables: governed_tag_assigners,group_assumers
+warehouse_id: "39e89b84832b6643"
+per_catalog_information_schema: true
+warn_on_nonexistent_securables: true

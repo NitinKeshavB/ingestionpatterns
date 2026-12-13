@@ -1,0 +1,228 @@
+{
+    "tables": {
+        "meta_data_qetp": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_entity_type_privileges"
+            }
+        },
+        "meta_data_qet": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_evaluation_tags"
+            }
+        },
+        "meta_data_qgtu": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_groups_to_users"
+            }
+        },
+        "meta_data_qera": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_entity_role_assignments"
+            }
+        },
+        "meta_data_qesa": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_entity_scope_assignments"
+            }
+        },
+        "meta_data_qfch": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_form_component_hierarchy"
+            }
+        },
+        "meta_data_qem": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_entity_metadata"
+            }
+        },
+        "meta_data_qfr": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_form_revisions"
+            }
+        },
+        "meta_data_qfcp": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_form_component_properties"
+            }
+        },
+        "meta_data_qwca": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_workflow_call_actions"
+            }
+        },
+        "meta_data_qwsi": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_workflow_shared_interactions"
+            }
+        },
+        "meta_data_qiat": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_interaction_annotation_tags"
+            }
+        },
+        "meta_data_qwi": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_workflow_interactions"
+            }
+        },
+        "meta_data_qwea": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_workflow_evaluation_actions"
+            }
+        },
+        "meta_data_qwe": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_workflow_evaluations"
+            }
+        },
+        "meta_data_qeofch": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "qm_evaluations_on_form_component_history"
+            }
+        },
+        "qm_entity_type_privileges": {
+            "sel_fields": "id,entity_type_id,entity_subtype_id,privilege_id,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_entity_type_privileges' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_evaluation_tags": {
+            "sel_fields": "id,tenantid,form_id,form_revision_id,evaluation_id,form_component_id,form_component_type_id,form_component_relation_id,tag_id,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_evaluation_tags' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_groups_to_users": {
+            "sel_fields": "id,tenantid,group_id,qm_analytics_employee_id,user_type,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_groups_to_users' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_entity_role_assignments": {
+            "sel_fields": "id,tenantid,entity_id,entity_type_id,role_id,assignment_state_id,assignment_state_name,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_entity_role_assignments' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_entity_scope_assignments": {
+            "sel_fields": "id,tenantid,entity_id,entity_type_id,scope_id,scope_type_id,scope_type_name,assignment_state_id,assignment_state_name,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_entity_scope_assignments' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_form_component_hierarchy": {
+            "sel_fields": "id,tenantid,form_id,form_revision_id,section_id,category_id,element_id,section_order_in_form,category_order_in_section,element_order_in_category,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_form_component_hierarchy' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_entity_metadata": {
+            "sel_fields": "id,tenantid,entity_id,entity_name,entity_type_id,entity_type_name,entity_subtype_id,entity_subtype_name,scope_id,scope_type_id,scope_type_name,state_id,version,parent_entity_id,parent_entity_type_id,parent_entity_type_name,entity_content,created_by_qm_analytics_employee_id,updated_by_qm_analytics_employee_id,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_entity_metadata' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_form_revisions": {
+            "sel_fields": "id,tenantid,form_id,scope_id,scope_type_id,scope_type_name,state_id,state_name,revision_content,created_by_qm_analytics_employee_id,updated_by_qm_analytics_employee_id,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_form_revisions' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_form_component_properties": {
+            "sel_fields": "id,tenantid,form_id,form_revision_id,form_component_id,form_component_type_id,form_component_type_name,form_component_relation_id,form_component_parent_id,component_type_id,component_type_name,control_type_id,control_type_name,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_form_component_properties' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_workflow_call_actions": {
+            "sel_fields": "id,tenantid,updated_time,contact_id,interaction_id,interaction_time,folder_id,folder_name,folder_role,folder_active_status,qm_analytics_employee_id,created_local_time,created_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_workflow_call_actions' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_workflow_shared_interactions": {
+            "sel_fields": "id,tenantid,interaction_id,interaction_time,folder_id,folder_name,folder_role,folder_active_status,folder_description,user_qm_analytics_employee_id,agent_qm_analytics_employee_id,status,rejected,selection_query_id,query_id_type,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_workflow_shared_interactions' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_interaction_annotation_tags": {
+            "sel_fields": "id,tenantid,tag_name,tag_access,tag_offset,qm_analytics_employee_id,content,interaction_id,created_local_time,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_interaction_annotation_tags' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_workflow_interactions": {
+            "sel_fields": "id,tenantid,interaction_id,interaction_time,folder_id,folder_name,folder_role,folder_active_status,user_qm_analytics_employee_id,agent_qm_analytics_employee_id,evaluation_count,seen_status,selection_query_id,query_id_type,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_workflow_interactions' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_workflow_evaluation_actions": {
+            "sel_fields": "id,tenantid,evaluation_id,folder_id,folder_name,folder_role,folder_active_status,qm_analytics_employee_id,created_local_time,created_time,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_workflow_evaluation_actions' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_workflow_evaluations": {
+            "sel_fields": "id,tenantid,evaluation_id,evaluation_date,interaction_id,folder_id,folder_name,folder_role,folder_active_status,user_qm_analytics_employee_id,agent_qm_analytics_employee_id,group_id,feedback,seen_status,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_workflow_evaluations' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "qm_evaluations_on_form_component_history": {
+            "sel_fields": "id,tenantid,form_id,form_revision_id,evaluation_id,form_component_relation_id,order_id,qm_analytics_employee_id,answer_id,numeric_score,textual_score,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from q_gi_lak_verint.meta_data_qm where tablename='qm_evaluations_on_form_component_history' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        }
+    }
+}

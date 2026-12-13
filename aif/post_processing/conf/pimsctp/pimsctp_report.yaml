@@ -1,0 +1,39 @@
+global:
+  local_base_folder: '/mqfte_share/{env}/processing/ctp'
+  hdfs_base_folder: '/data/{env}/gi/analytics/ctp/mart/{env_first}_gi_mrt_ctp'
+  hdfs_bkp_folder: 'extract_backup'
+  date_format: '%y%m'
+  input_date_format: '%Y%m%d'
+  summary_format: 'txt'
+  summary_suffix: '_ctrl'
+  input_folder: '/mqfte_share/{env}/ctp/feeds/output/regu_rpt_extract'
+  output_folder: '/mqfte_share/{env}/ctp/feeds/output/regu_rpt_extract'
+  hdfs_backup: 'N'
+  create_summary: 'Y'
+  require_zip: 'N'
+  require_tar: 'N'
+  file_extension: 'txt'
+
+file_types:
+  CLAIMS:
+    output_code: 'C'
+  PAYMENTS:
+    output_code: 'P'
+
+jobs:
+  SA_CLAIMS: {}
+  SA_PAYMENTS: {}
+
+  NSW_CLAIMS:
+    require_zip: 'Y'
+
+  NSW_PAYMENTS:
+    require_zip: 'Y'
+
+  QLD_CLAIMS:
+    require_zip: 'Y'
+    file_extension: 'QLD'
+
+  QLD_PAYMENTS:
+    require_zip: 'Y'
+    file_extension: 'QLD'

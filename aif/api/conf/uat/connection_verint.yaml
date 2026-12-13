@@ -1,0 +1,13 @@
+UAT:
+  meta_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  ssl_certificate: 'False'
+  credential_file: 'jceks://hdfs/data/shared/uat/gi/ccm_api.password.jceks'
+  db_pwd: 'dp_key'
+  base_url: 'https://dpwsauat1.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_VERINT_EXT/edh/data-extraction/'
+  header: {'Content-Type': 'application/json', 'Authorization': "Basic {dp_key}"}
+  CONFIG_DIC_FILE_NAME: ''
+  db:
+    u_gi_stg_verint: '/data/uat/gi/staging/retention/stage/u_gi_stg_verint'
+    u_gi_lak_verint: '/data/uat/gi/storage/retention/lake/u_gi_lak_verint'

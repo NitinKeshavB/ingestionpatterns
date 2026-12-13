@@ -1,0 +1,25 @@
+scheme,active_flg,first_name,last_name,full_name,cc_code,lan_id,polisy_id,role_title,desk_phone_no,mobile_no,availability_note,team_id,team_name,leader_name,leader_lan_id
+SA CTP,1,Lisa,Kay,Lisa Kay,801,PLXK,H329,Operations Manager,08 8394 8107,0447 294 155,,1,Management,Marie Colquhoun,JMKC
+SA CTP,1,Dianne,Ferreira,Dianne Ferreira,802,JDWF,AQ87,Team Manager,,0478 973 591,,11,Team 2,Lisa Kay,PLXK
+SA CTP,1,Melissa,Sobey,Melissa Sobey,803,LMLS,T872,Senior Case Manager Level 1,08 7420 2605,0478 921 546,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Carmen,French,Carmen French,805,XCYD,H526,Senior Case Manager Level 2,08 7420 2758,0478 921 917,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Carolyn,La,Carolyn La,806,JKLL,AS69,Case Manager Level 1,08 7420 2629,0478 982 925,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Marie,Colquhoun,Marie Colquhoun,807,JMKC,AT40,Head of SA CTP Claims,,0466 463 213,,1,Management,Craig Wylie,JCEW
+SA CTP,1,Luke,Godwin,Luke Godwin,808,ILJG,G006,Case Manager Level 1,08 7420 2582,,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Josh,Lugg,Josh Lugg,809,JJKL,M297,Case Manager Level 1,08 7420 2641,,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Erin,Burke,Erin Burke,810,JEWB,G094,Case Manager Level 2,08 7420 2577,0478 921 918,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Jannah,Lungwitz,Jannah Lungwitz,811,QJZL,J752,Resolution Officer,,0478 921 933,,101,Resolution Officer,Marie Colquhoun,JMKC
+SA CTP,1,Marilyn,Burke,Marilyn Burke,812,WMSB,T508,Senior Case Manager Level 2,08 7420 2704,,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Stephanie ,Moreau,Stephanie Moreau,814,NSLM,J936,Technical Specialist,,0478 921 930,,100,Technical Specialist,Marie Colquhoun,JMKC
+SA CTP,1,Lucie,Audras,Lucie Audras,815,JLUA,Y994,Case Manager Level 1,08 7420 2530,0478 976 868,,10,Team 2,Zoe Ross,SZXP
+SA CTP,1,Maree,Barba,Maree Barba,816,PMTB,K217,Case Manager Level 2,08 7420 2635,0478 921 916,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Latovah,Tragakis,Latovah Tragakis,817,JLIT,AA42,Case Manager Level 2,08 7420 2553,0435 062 747,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Zoe,Ross,Zoe Ross,818,SZXP,E258,Team Manager,,0478 921 927,,10,Team 1,Lisa Kay,PLXK
+SA CTP,1,Jamie,Yu,Jamie Yu,819,JJXY,W249,Senior Case Manager Level 2,08 7420 2722,0478 921 924,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Briony,Goodfellow,Briony Goodfellow,820,YBXG,J386,Senior Case Manager Level 2,08 7420 2505,0478 921 920,,10,Team 1,Zoe Ross,SZXP
+SA CTP,1,Carly,Clothier,Carly Clothier,821,KCHC,AF16,Case Manager Level 2,08 7420 2565,0478 922 941,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Daniel,Paton,Daniel Paton,822,JDIP,AA66,Technical Specialist,08 7420 2760,0435 058 826,,100,Technical Specialist,Marie Colquhoun,JMKC
+SA CTP,1,Tiffany,Wilson,Tiffany Wilson,823,YTZW,A149,Claims Service Officer,08 7420 2728,0478 921 594,,10,Team 1,Lisa Kay,PLXK
+SA CTP,1,Eleni,Brady,Eleni Brady,824,IEAK,H360,Case Manager Level 2,08 7420 2713,0478 921 547,,11,Team 2,Dianne Ferreira,JDWF
+SA CTP,1,Laurene,Young,Laurene Young,825,ILAY,,Claims Specialist,08 7420 2551,0478 992 996,,11,Team 2,Lisa Kay,PLXK
+SA CTP,1,Sarah,Grasby,Sarah Grasby,826,KSEG,AI39,Case Manager Level 1,08 7420 2651,0478 975 249,,11,Team 2,Dianne Ferreira,JDWF

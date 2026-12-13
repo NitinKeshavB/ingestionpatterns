@@ -1,0 +1,6 @@
+PROD:
+  hdfs_source_path: '/data/prod/gi/analytics/cdsw/mart/p_gi_mrt_cdsw/csv'
+  local_target_path: '/mqfte_share/prod/processing/cdsw'
+  meta_path: '/data/prod/gi/analytics/cdsw/aud/p_gi_aud_cdsw/aif_meta'
+  not_loaded_path: '/data/prod/gi/analytics/cdsw/aud/p_gi_aud_cdsw/aif_notloaded'
+  lob: 'cdsw'

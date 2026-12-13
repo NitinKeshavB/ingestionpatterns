@@ -1,0 +1,7 @@
+{
+"abs_valuation_subclass_mapping": ["Division STRING","ProductCode STRING","SalesPackage STRING","PremiumClass STRING","Valuation_subclass STRING","Premium_Subclass STRING"],
+"abs_valuation_portfolio_mapping": ["Valuation_portfolio STRING","Valuation_Class STRING","Valuation_subclass STRING","Source STRING","Large_Method STRING","Large_Inflation_flag STRING","Large_Threshold STRING","Large_Threshold_date STRING","Inflation_Index STRING","Historical_periods STRING"],
+"abs_prodclass_prem_cls_mapping": ["premium_class_surkey STRING","main_prod_class_cd STRING","insr_prod_shrt_nm STRING","insr_prod_nm STRING","premium_class_key STRING","company_code STRING","legacy_company_code STRING","prod_class_cd STRING","prod_class_shrt_nm STRING","prod_class_nm STRING","lbi_a STRING","lbi_b STRING","lbi_c STRING","lbi_d STRING"],
+"abs_prodclass_riskclass_mapping": ["risk_surkey STRING","main_prod_class_cd STRING","insr_prod_shrt_nm STRING","insr_prod_nm STRING","risk_key STRING","company_code STRING","legacy_company_code STRING","prod_class_cd STRING","prod_class_shrt_nm STRING","prod_class_nm STRING","prod_class_cd_desc STRING","global_ref_nm STRING","customer_segment_code STRING","customer_segment STRING","lob_code STRING","lob STRING"],
+"abs_prodclass_sales_package_mapping": ["sales_package_surkey STRING","main_prod_class_cd STRING","insr_prod_shrt_nm STRING","insr_prod_nm STRING","sls_ofr_shrt_nm STRING","sales_package STRING","global_ref_nm STRING"]
+}

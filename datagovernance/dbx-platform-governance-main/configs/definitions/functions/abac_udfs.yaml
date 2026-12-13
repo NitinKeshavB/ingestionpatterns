@@ -1,0 +1,145 @@
+# ABAC governance UDFs, deployed into <core catalog>.platform_governance (see the
+# platform_governance schema definition). The row filters are declared as
+# structured RLS mapping rules (uc-declarative-abac >= 0.14): the engine renders
+# the SQL body and validates every mapped group at build time. The mask keeps a
+# SQL body because rule-based functions are filter-only. Policies reference these
+# by fully qualified core-catalog name rather than inline, because the policies
+# attach to every core and IDP schema and an inline function is created per schema. ${env} is supplied by the core catalog
+# resource. Viewer group names must match ABAC_VIEWERS in
+# scripts/generate_domain_configs.py (the generator checks this file).
+#
+# Environment contributors and automation wsadmin are exempted on the policy,
+# not here. PII viewers are also explicit policy exceptions.
+definitions:
+  functions:
+    # Column mask for aal_pii_category. The policy passes the category as a
+    # constant (one policy per value), so one function covers every category.
+    # VARIANT in/out masks any column type (Databricks casts to the column type).
+    # not_defined is masked for everyone: classify the column to unmask it.
+    abac|pii_mask:
+      $vars:
+        env:
+      name: pii_mask
+      comment: "ABAC PII column mask for ${env}: clear text only for the category viewer group"
+      parameters:
+        - name: col
+          type: variant
+        - name: category
+          type: string
+      return: |-
+        CASE
+          WHEN category = 'basic' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-basic-viewer') THEN col
+          WHEN category = 'contact' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-contact-viewer') THEN col
+          WHEN category = 'financial' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-financial-viewer') THEN col
+          WHEN category = 'health' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-health-viewer') THEN col
+          WHEN category = 'biometric' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-biometric-viewer') THEN col
+          WHEN category = 'special_category' AND is_account_group_member('OE-AAL-ADPDBX-${env}-abac-pii-special-category-viewer') THEN col
+          WHEN schema_of_variant(col) = 'STRING' THEN '***'::VARIANT
+          WHEN schema_of_variant(col) IN ('TINYINT', 'SMALLINT', 'INT', 'BIGINT') THEN 0::VARIANT
+          WHEN schema_of_variant(col) IN ('FLOAT', 'DOUBLE') THEN 0.0::VARIANT
+          WHEN schema_of_variant(col) LIKE 'DECIMAL%' THEN 0::VARIANT
+          WHEN schema_of_variant(col) = 'BOOLEAN' THEN false::VARIANT
+          WHEN schema_of_variant(col) = 'DATE' THEN DATE'1970-01-01'::VARIANT
+          WHEN schema_of_variant(col) LIKE 'TIMESTAMP%' THEN TIMESTAMP'1970-01-01 00:00:00'::VARIANT
+          ELSE NULL::VARIANT
+        END
+
+    # Table-level classification gate (all rows or none). The policy passes the
+    # table's data_classification value as a constant, so one rls_mapping rule
+    # maps that value to the viewer groups allowed to see the table. Strictly-
+    # confidential viewers also see confidential tables. not_defined (or any value
+    # without a key) has no match and fails closed.
+    abac|classification_filter:
+      $vars:
+        env:
+      name: classification_filter
+      comment: "ABAC classification row filter for ${env}: fail closed unless in the viewer group"
+      parameters:
+        - name: classification
+          type: string
+      match_rules:
+        - rls_mapping:
+            confidential:
+              - OE-AAL-ADPDBX-${env}-abac-dc-conf-viewer
+              - OE-AAL-ADPDBX-${env}-abac-dc-strconf-viewer
+            strictly_confidential: OE-AAL-ADPDBX-${env}-abac-dc-strconf-viewer
+
+    # Row filter over the five row-scope columns (aal_row_scope = lob / segment /
+    # channel / brand / jurisdiction). One rls_mapping rule per attribute; match_rules
+    # ANDs them, entries inside a rule OR: a row is visible when, for every attribute,
+    # the row value is n_a (does not apply: everyone), or the user holds the group
+    # for that value, or the <attribute>-all viewer ('*'). ILIKE keeps the match
+    # case-insensitive ('NSW' matches nsw); slugs are controlled values, so the `_`
+    # single-character wildcard in mid_corp etc. is harmless. NULL / unknown values
+    # match no key and fail closed (an -all viewer still sees them, as before).
+    # Keys must stay in sync with ROW_SCOPES in scripts/generate_domain_configs.py.
+    # TODO: Disabled until the row-scope viewer groups exist (the engine validates every mapped group).
+    # abac|row_scope_filter:
+    #   $vars:
+    #     env:
+    #   name: row_scope_filter
+    #   comment: "ABAC row-scope filter for ${env}: lob AND segment AND channel AND brand AND jurisdiction viewer groups"
+    #   parameters:
+    #     - name: lob
+    #       type: string
+    #     - name: segment
+    #       type: string
+    #     - name: channel
+    #       type: string
+    #     - name: brand
+    #       type: string
+    #     - name: jurisdiction
+    #       type: string
+    #   match_rules:
+    #     - parameter: lob
+    #       operator: ILIKE
+    #       rls_mapping:
+    #         n_a: account users
+    #         motor: OE-AAL-ADPDBX-${env}-abac-lob-motor-viewer
+    #         home: OE-AAL-ADPDBX-${env}-abac-lob-home-viewer
+    #         marine: OE-AAL-ADPDBX-${env}-abac-lob-marine-viewer
+    #         cci: OE-AAL-ADPDBX-${env}-abac-lob-cci-viewer
+    #         life: OE-AAL-ADPDBX-${env}-abac-lob-life-viewer
+    #         '*': OE-AAL-ADPDBX-${env}-abac-lob-all-viewer
+    #     - parameter: segment
+    #       operator: ILIKE
+    #       rls_mapping:
+    #         n_a: account users
+    #         retail: OE-AAL-ADPDBX-${env}-abac-segment-retail-viewer
+    #         sme: OE-AAL-ADPDBX-${env}-abac-segment-sme-viewer
+    #         mid_corp: OE-AAL-ADPDBX-${env}-abac-segment-mid-corp-viewer
+    #         large_corp: OE-AAL-ADPDBX-${env}-abac-segment-large-corp-viewer
+    #         sma: OE-AAL-ADPDBX-${env}-abac-segment-sma-viewer
+    #         '*': OE-AAL-ADPDBX-${env}-abac-segment-all-viewer
+    #     - parameter: channel
+    #       operator: ILIKE
+    #       rls_mapping:
+    #         n_a: account users
+    #         direct: OE-AAL-ADPDBX-${env}-abac-channel-direct-viewer
+    #         broker: OE-AAL-ADPDBX-${env}-abac-channel-broker-viewer
+    #         uw_agency: OE-AAL-ADPDBX-${env}-abac-channel-uw-agency-viewer
+    #         non_uw_agency: OE-AAL-ADPDBX-${env}-abac-channel-non-uw-agency-viewer
+    #         fi_partnerships: OE-AAL-ADPDBX-${env}-abac-channel-fi-partnerships-viewer
+    #         retail_distribution: OE-AAL-ADPDBX-${env}-abac-channel-retail-distribution-viewer
+    #         '*': OE-AAL-ADPDBX-${env}-abac-channel-all-viewer
+    #     - parameter: brand
+    #       operator: ILIKE
+    #       rls_mapping:
+    #         n_a: account users
+    #         allianz: OE-AAL-ADPDBX-${env}-abac-brand-allianz-viewer
+    #         club_marine: OE-AAL-ADPDBX-${env}-abac-brand-club-marine-viewer
+    #         partner_white_label: OE-AAL-ADPDBX-${env}-abac-brand-partner-white-label-viewer
+    #         '*': OE-AAL-ADPDBX-${env}-abac-brand-all-viewer
+    #     - parameter: jurisdiction
+    #       operator: ILIKE
+    #       rls_mapping:
+    #         n_a: account users
+    #         nsw: OE-AAL-ADPDBX-${env}-abac-jurisdiction-nsw-viewer
+    #         vic: OE-AAL-ADPDBX-${env}-abac-jurisdiction-vic-viewer
+    #         qld: OE-AAL-ADPDBX-${env}-abac-jurisdiction-qld-viewer
+    #         sa: OE-AAL-ADPDBX-${env}-abac-jurisdiction-sa-viewer
+    #         wa: OE-AAL-ADPDBX-${env}-abac-jurisdiction-wa-viewer
+    #         tas: OE-AAL-ADPDBX-${env}-abac-jurisdiction-tas-viewer
+    #         act: OE-AAL-ADPDBX-${env}-abac-jurisdiction-act-viewer
+    #         nt: OE-AAL-ADPDBX-${env}-abac-jurisdiction-nt-viewer
+    #         '*': OE-AAL-ADPDBX-${env}-abac-jurisdiction-all-viewer

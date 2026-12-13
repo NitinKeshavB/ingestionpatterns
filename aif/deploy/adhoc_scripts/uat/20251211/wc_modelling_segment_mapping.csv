@@ -1,0 +1,945 @@
+valuation_subclass,paycode,paydesc,estcode,estdesc,valn_modelling_segment
+WC TAS,009,Weekly Payment,02,Weekly Benefit,Weekly
+WC TAS,045,Pay - Time Lost,02,Weekly Benefit,Weekly
+WC TAS,046,Pay - No Time Lost,02,Weekly Benefit,Weekly
+WC TAS,048,IME Time Lost,02,Weekly Benefit,Weekly
+WC TAS,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Weekly
+WC TAS,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Weekly
+WC TAS,109,Tax,02,Weekly Benefit,TBC
+WC TAS,008A,Redemption,03,Redemption,Lumpsum(CLA)
+WC TAS,008B,Redemption,03,Redemption,Lumpsum(CLA)
+WC TAS,061,92(f) deed (Div 78),03,Redemption,Lumpsum(CLA)
+WC TAS,108,Commutation,03,Redemption,Lumpsum(CLA)
+WC TAS,002,Medical,04,"Medical, Doctor, etc",Other
+WC TAS,021,Chemist,04,"Medical, Doctor, etc",Other
+WC TAS,022,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC TAS,023,Chiropractor,04,"Medical, Doctor, etc",Other
+WC TAS,028,Acupuncture,04,"Medical, Doctor, etc",Other
+WC TAS,029,Osteopath,04,"Medical, Doctor, etc",Other
+WC TAS,056,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC TAS,057,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC TAS,058,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC TAS,059,Massage,04,"Medical, Doctor, etc",Other
+WC TAS,059,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC TAS,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Other
+WC TAS,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Other
+WC TAS,063,Counseling (Div 78),04,"Medical, Doctor, etc",Other
+WC TAS,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Other
+WC TAS,065,Optometry,04,"Medical, Doctor, etc",Other
+WC TAS,066,Dentistry,04,"Medical, Doctor, etc",Other
+WC TAS,067,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC TAS,068,Podiatry,04,"Medical, Doctor, etc",Other
+WC TAS,069,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC TAS,082,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC TAS,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Other
+WC TAS,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC TAS,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC TAS,302,Medical,04,"Medical, Doctor, etc",Other
+WC TAS,321,Chemist,04,"Medical, Doctor, etc",Other
+WC TAS,322,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC TAS,323,Chiropractor,04,"Medical, Doctor, etc",Other
+WC TAS,328,Acupuncture,04,"Medical, Doctor, etc",Other
+WC TAS,329,Osteopath,04,"Medical, Doctor, etc",Other
+WC TAS,356,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC TAS,357,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC TAS,358,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC TAS,359,Massage,04,"Medical, Doctor, etc",Other
+WC TAS,359,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC TAS,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Other
+WC TAS,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Other
+WC TAS,363,Counseling (Div 11),04,"Medical, Doctor, etc",Other
+WC TAS,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Other
+WC TAS,365,Optometry,04,"Medical, Doctor, etc",Other
+WC TAS,366,Dentistry,04,"Medical, Doctor, etc",Other
+WC TAS,367,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC TAS,368,Podiatry,04,"Medical, Doctor, etc",Other
+WC TAS,369,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC TAS,382,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC TAS,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC TAS,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC TAS,003,Hospital,05,Hospital,Other
+WC TAS,083,Hospital (In-Patient) (Provisional),05,Hospital,Other
+WC TAS,093,Hospital (Out-Patient),05,Hospital,Other
+WC TAS,303,Hospital,05,Hospital,Other
+WC TAS,024,Rehab Services,06,Rehabilitation,Other
+WC TAS,053,Sect 53,06,Rehabilitation,Other
+WC TAS,324,Rehab Services,06,Rehabilitation,Other
+WC TAS,006A,Death Benefits,07,Death Benefits,Other
+WC TAS,006B,Death Benefits,07,Death Benefits,Other
+WC TAS,018,Funeral,07,Death Benefits,Other
+WC TAS,007,Maim Lump Sum,08,Permanent Impairment,Lumpsum(PI)
+WC TAS,080,Noise Induced Hearing Loss,08,Permanent Impairment,Lumpsum(PI)
+WC TAS,107,Permanent Impairment (WA),08,Permanent Impairment,Lumpsum(PI)
+WC TAS,013,Legal - At Comp,09,Legal Costs,TBC
+WC TAS,014,Legal - C/Law,09,Legal Costs,TBC
+WC TAS,041,Resp Sols Costs,09,Legal Costs,TBC
+WC TAS,042,Dept Sols Costs,09,Legal Costs,TBC
+WC TAS,043,Legal WC Barris,09,Legal Costs,TBC
+WC TAS,044,Legal CL Barris,09,Legal Costs,TBC
+WC TAS,050,APT Sols CST WC,09,Legal Costs,TBC
+WC TAS,051,PLT Sols CST CL,09,Legal Costs,TBC
+WC TAS,095,NT Court Costs,09,Legal Costs,TBC
+WC TAS,011,C/Law Verdict,10,Common Law,Lumpsum(CLA)
+WC TAS,047,Legal C/Law,10,Common Law,Lumpsum(CLA)
+WC TAS,361,92(f) deed (Div 11),10,Common Law,Lumpsum(CLA)
+WC TAS,001,Ambulance,12,Other Costs,Other
+WC TAS,004,Artificial Aid,12,Other Costs,Other
+WC TAS,005,Clothing,12,Other Costs,Other
+WC TAS,010,Travelling Reim,12,Other Costs,Other
+WC TAS,012,Invest - Medical,12,Other Costs,Other
+WC TAS,015,Interest,12,Other Costs,Other
+WC TAS,016,Invest - Factual,12,Other Costs,Other
+WC TAS,017,Invest - Observ,12,Other Costs,Other
+WC TAS,019,N.T Set-up cost,12,Other Costs,Lumpsum(CLA)
+WC TAS,025,Home Srv/Mbshp,12,Other Costs,Other
+WC TAS,026,Med Reports etc,12,Other Costs,Other
+WC TAS,027,Interpreter Fee,12,Other Costs,Other
+WC TAS,054,Other Empl Reim,12,Other Costs,Other
+WC TAS,070,Covid Testing,12,Other Costs,Other
+WC TAS,071,TMP - Physical,12,Other Costs,Other
+WC TAS,072,TMP - Psychology,12,Other Costs,Other
+WC TAS,085,Medical Investigation (TAS),12,Other Costs,Other
+WC TAS,091,Home Help (Provisional),12,Other Costs,Other
+WC TAS,301,Ambulance,12,Other Costs,Other
+WC TAS,304,Artificial Aid,12,Other Costs,Other
+WC TAS,305,Clothing,12,Other Costs,Other
+WC TAS,310,Travelling Reim,12,Other Costs,Other
+WC TAS,325,Home Srv/Mbshp,12,Other Costs,Other
+WC TAS,327,Interpreter Fee,12,Other Costs,Other
+WC TAS,391,Home Help (Provisional),12,Other Costs,Other
+WC TAS,700,Migration,,"TBC, not in original extract",TBC
+WC TAS,20,Migration,,"TBC, not in original extract",TBC
+WC TAS,33,Weekly Pay (SSEAR),,"TBC, not in original extract",TBC
+WC TAS,31,Weekly Pay (SSE),,"TBC, not in original extract",TBC
+WC TAS,500,Migration,,"TBC, not in original extract",TBC
+WC TAS,38,038 - Migration,,"TBC, not in original extract",TBC
+WC TAS,32,Weekly Pay (Rehab),,"TBC, not in original extract",TBC
+WC TAS,100,Migration,,"TBC, not in original extract",TBC
+WC TAS,600,Over Excess,,"TBC, not in original extract",Weekly
+WC TAS,30,Pain & Suffering,,"TBC, not in original extract",TBC
+WC WA,009,Weekly Payment,02,Weekly Benefit,Weekly
+WC WA,045,Pay - Time Lost,02,Weekly Benefit,Weekly
+WC WA,046,Pay - No Time Lost,02,Weekly Benefit,Weekly
+WC WA,048,IME Time Lost,02,Weekly Benefit,Weekly
+WC WA,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Weekly
+WC WA,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Weekly
+WC WA,109,Tax,02,Weekly Benefit,TBC
+WC WA,008A,Redemption,03,Redemption,Lumpsum(CLA)
+WC WA,008B,Redemption,03,Redemption,Lumpsum(CLA)
+WC WA,061,92(f) deed (Div 78),03,Redemption,Lumpsum(CLA)
+WC WA,108,Commutation,03,Redemption,Lumpsum(CLA)
+WC WA,002,Medical,04,"Medical, Doctor, etc",Other
+WC WA,021,Chemist,04,"Medical, Doctor, etc",Other
+WC WA,022,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC WA,023,Chiropractor,04,"Medical, Doctor, etc",Other
+WC WA,028,Acupuncture,04,"Medical, Doctor, etc",Other
+WC WA,029,Osteopath,04,"Medical, Doctor, etc",Other
+WC WA,056,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC WA,057,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC WA,058,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC WA,059,Massage,04,"Medical, Doctor, etc",Other
+WC WA,059,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC WA,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Other
+WC WA,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Other
+WC WA,063,Counseling (Div 78),04,"Medical, Doctor, etc",Other
+WC WA,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Other
+WC WA,065,Optometry,04,"Medical, Doctor, etc",Other
+WC WA,066,Dentistry,04,"Medical, Doctor, etc",Other
+WC WA,067,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC WA,068,Podiatry,04,"Medical, Doctor, etc",Other
+WC WA,069,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC WA,082,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC WA,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Other
+WC WA,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC WA,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC WA,302,Medical,04,"Medical, Doctor, etc",Other
+WC WA,321,Chemist,04,"Medical, Doctor, etc",Other
+WC WA,322,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC WA,323,Chiropractor,04,"Medical, Doctor, etc",Other
+WC WA,328,Acupuncture,04,"Medical, Doctor, etc",Other
+WC WA,329,Osteopath,04,"Medical, Doctor, etc",Other
+WC WA,356,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC WA,357,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC WA,358,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC WA,359,Massage,04,"Medical, Doctor, etc",Other
+WC WA,359,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC WA,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Other
+WC WA,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Other
+WC WA,363,Counseling (Div 11),04,"Medical, Doctor, etc",Other
+WC WA,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Other
+WC WA,365,Optometry,04,"Medical, Doctor, etc",Other
+WC WA,366,Dentistry,04,"Medical, Doctor, etc",Other
+WC WA,367,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC WA,368,Podiatry,04,"Medical, Doctor, etc",Other
+WC WA,369,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC WA,382,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC WA,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC WA,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC WA,003,Hospital,05,Hospital,Other
+WC WA,083,Hospital (In-Patient) (Provisional),05,Hospital,Other
+WC WA,093,Hospital (Out-Patient),05,Hospital,Other
+WC WA,303,Hospital,05,Hospital,Other
+WC WA,024,Rehab Services,06,Rehabilitation,Other
+WC WA,053,Sect 53,06,Rehabilitation,Other
+WC WA,324,Rehab Services,06,Rehabilitation,Other
+WC WA,006A,Death Benefits,07,Death Benefits,Other
+WC WA,006B,Death Benefits,07,Death Benefits,Other
+WC WA,018,Funeral,07,Death Benefits,Other
+WC WA,007,Maim Lump Sum,08,Permanent Impairment,Lumpsum(PI)
+WC WA,080,Noise Induced Hearing Loss,08,Permanent Impairment,Lumpsum(PI)
+WC WA,107,Permanent Impairment (WA),08,Permanent Impairment,Lumpsum(PI)
+WC WA,013,Legal - At Comp,09,Legal Costs,TBC
+WC WA,014,Legal - C/Law,09,Legal Costs,TBC
+WC WA,041,Resp Sols Costs,09,Legal Costs,TBC
+WC WA,042,Dept Sols Costs,09,Legal Costs,TBC
+WC WA,043,Legal WC Barris,09,Legal Costs,TBC
+WC WA,044,Legal CL Barris,09,Legal Costs,TBC
+WC WA,050,APT Sols CST WC,09,Legal Costs,TBC
+WC WA,051,PLT Sols CST CL,09,Legal Costs,TBC
+WC WA,095,NT Court Costs,09,Legal Costs,TBC
+WC WA,011,C/Law Verdict,10,Common Law,Lumpsum(CLA)
+WC WA,047,Legal C/Law,10,Common Law,Lumpsum(CLA)
+WC WA,361,92(f) deed (Div 11),10,Common Law,Lumpsum(CLA)
+WC WA,001,Ambulance,12,Other Costs,Other
+WC WA,004,Artificial Aid,12,Other Costs,Other
+WC WA,005,Clothing,12,Other Costs,Other
+WC WA,010,Travelling Reim,12,Other Costs,Other
+WC WA,012,Invest - Medical,12,Other Costs,Other
+WC WA,015,Interest,12,Other Costs,Other
+WC WA,016,Invest - Factual,12,Other Costs,Other
+WC WA,017,Invest - Observ,12,Other Costs,Other
+WC WA,019,N.T Set-up cost,12,Other Costs,Lumpsum(CLA)
+WC WA,025,Home Srv/Mbshp,12,Other Costs,Other
+WC WA,026,Med Reports etc,12,Other Costs,Other
+WC WA,027,Interpreter Fee,12,Other Costs,Other
+WC WA,054,Other Empl Reim,12,Other Costs,Other
+WC WA,070,Covid Testing,12,Other Costs,Other
+WC WA,071,TMP - Physical,12,Other Costs,Other
+WC WA,072,TMP - Psychology,12,Other Costs,Other
+WC WA,085,Medical Investigation (TAS),12,Other Costs,Other
+WC WA,091,Home Help (Provisional),12,Other Costs,Other
+WC WA,301,Ambulance,12,Other Costs,Other
+WC WA,304,Artificial Aid,12,Other Costs,Other
+WC WA,305,Clothing,12,Other Costs,Other
+WC WA,310,Travelling Reim,12,Other Costs,Other
+WC WA,325,Home Srv/Mbshp,12,Other Costs,Other
+WC WA,327,Interpreter Fee,12,Other Costs,Other
+WC WA,391,Home Help (Provisional),12,Other Costs,Other
+WC WA,700,Migration,,"TBC, not in original extract",TBC
+WC WA,20,Migration,,"TBC, not in original extract",TBC
+WC WA,33,Weekly Pay (SSEAR),,"TBC, not in original extract",TBC
+WC WA,31,Weekly Pay(SSE),,"TBC, not in original extract",TBC
+WC WA,500,Migration,,"TBC, not in original extract",TBC
+WC WA,38,038-Migration,,"TBC, not in original extract",TBC
+WC WA,32,Weekly Pay(Rehab),,"TBC, not in original extract",TBC
+WC WA,100,Migration,,"TBC, not in original extract",TBC
+WC WA,600,Over Excess,,"TBC, not in original extract",Weekly
+WC WA,30,Pain & Suffering,,"TBC, not in original extract",TBC
+WC SEA,009,Weekly Payment,02,Weekly Benefit,Weekly
+WC SEA,045,Pay - Time Lost,02,Weekly Benefit,Weekly
+WC SEA,046,Pay - No Time Lost,02,Weekly Benefit,Weekly
+WC SEA,048,IME Time Lost,02,Weekly Benefit,Weekly
+WC SEA,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Weekly
+WC SEA,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Weekly
+WC SEA,109,Tax,02,Weekly Benefit,TBC
+WC SEA,008A,Redemption,03,Redemption,Lumpsum(CLA)
+WC SEA,008B,Redemption,03,Redemption,Lumpsum(CLA)
+WC SEA,061,92(f) deed (Div 78),03,Redemption,Lumpsum(CLA)
+WC SEA,108,Commutation,03,Redemption,Lumpsum(CLA)
+WC SEA,002,Medical,04,"Medical, Doctor, etc",Other
+WC SEA,021,Chemist,04,"Medical, Doctor, etc",Other
+WC SEA,022,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC SEA,023,Chiropractor,04,"Medical, Doctor, etc",Other
+WC SEA,028,Acupuncture,04,"Medical, Doctor, etc",Other
+WC SEA,029,Osteopath,04,"Medical, Doctor, etc",Other
+WC SEA,056,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC SEA,057,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC SEA,058,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC SEA,059,Massage,04,"Medical, Doctor, etc",Other
+WC SEA,059,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC SEA,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Other
+WC SEA,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Other
+WC SEA,063,Counseling (Div 78),04,"Medical, Doctor, etc",Other
+WC SEA,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Other
+WC SEA,065,Optometry,04,"Medical, Doctor, etc",Other
+WC SEA,066,Dentistry,04,"Medical, Doctor, etc",Other
+WC SEA,067,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC SEA,068,Podiatry,04,"Medical, Doctor, etc",Other
+WC SEA,069,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC SEA,082,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC SEA,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Other
+WC SEA,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC SEA,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC SEA,302,Medical,04,"Medical, Doctor, etc",Other
+WC SEA,321,Chemist,04,"Medical, Doctor, etc",Other
+WC SEA,322,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC SEA,323,Chiropractor,04,"Medical, Doctor, etc",Other
+WC SEA,328,Acupuncture,04,"Medical, Doctor, etc",Other
+WC SEA,329,Osteopath,04,"Medical, Doctor, etc",Other
+WC SEA,356,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC SEA,357,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC SEA,358,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC SEA,359,Massage,04,"Medical, Doctor, etc",Other
+WC SEA,359,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC SEA,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Other
+WC SEA,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Other
+WC SEA,363,Counseling (Div 11),04,"Medical, Doctor, etc",Other
+WC SEA,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Other
+WC SEA,365,Optometry,04,"Medical, Doctor, etc",Other
+WC SEA,366,Dentistry,04,"Medical, Doctor, etc",Other
+WC SEA,367,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC SEA,368,Podiatry,04,"Medical, Doctor, etc",Other
+WC SEA,369,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC SEA,382,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC SEA,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC SEA,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC SEA,003,Hospital,05,Hospital,Other
+WC SEA,083,Hospital (In-Patient) (Provisional),05,Hospital,Other
+WC SEA,093,Hospital (Out-Patient),05,Hospital,Other
+WC SEA,303,Hospital,05,Hospital,Other
+WC SEA,024,Rehab Services,06,Rehabilitation,Other
+WC SEA,053,Sect 53,06,Rehabilitation,Other
+WC SEA,324,Rehab Services,06,Rehabilitation,Other
+WC SEA,006A,Death Benefits,07,Death Benefits,Other
+WC SEA,006B,Death Benefits,07,Death Benefits,Other
+WC SEA,018,Funeral,07,Death Benefits,Other
+WC SEA,007,Maim Lump Sum,08,Permanent Impairment,Lumpsum(PI)
+WC SEA,080,Noise Induced Hearing Loss,08,Permanent Impairment,Lumpsum(PI)
+WC SEA,107,Permanent Impairment (WA),08,Permanent Impairment,Lumpsum(PI)
+WC SEA,013,Legal - At Comp,09,Legal Costs,TBC
+WC SEA,014,Legal - C/Law,09,Legal Costs,TBC
+WC SEA,041,Resp Sols Costs,09,Legal Costs,TBC
+WC SEA,042,Dept Sols Costs,09,Legal Costs,TBC
+WC SEA,043,Legal WC Barris,09,Legal Costs,TBC
+WC SEA,044,Legal CL Barris,09,Legal Costs,TBC
+WC SEA,050,APT Sols CST WC,09,Legal Costs,TBC
+WC SEA,051,PLT Sols CST CL,09,Legal Costs,TBC
+WC SEA,095,NT Court Costs,09,Legal Costs,TBC
+WC SEA,011,C/Law Verdict,10,Common Law,Lumpsum(CLA)
+WC SEA,047,Legal C/Law,10,Common Law,Lumpsum(CLA)
+WC SEA,361,92(f) deed (Div 11),10,Common Law,Lumpsum(CLA)
+WC SEA,001,Ambulance,12,Other Costs,Other
+WC SEA,004,Artificial Aid,12,Other Costs,Other
+WC SEA,005,Clothing,12,Other Costs,Other
+WC SEA,010,Travelling Reim,12,Other Costs,Other
+WC SEA,012,Invest - Medical,12,Other Costs,Other
+WC SEA,015,Interest,12,Other Costs,Other
+WC SEA,016,Invest - Factual,12,Other Costs,Other
+WC SEA,017,Invest - Observ,12,Other Costs,Other
+WC SEA,019,N.T Set-up cost,12,Other Costs,Lumpsum(CLA)
+WC SEA,025,Home Srv/Mbshp,12,Other Costs,Other
+WC SEA,026,Med Reports etc,12,Other Costs,Other
+WC SEA,027,Interpreter Fee,12,Other Costs,Other
+WC SEA,054,Other Empl Reim,12,Other Costs,Other
+WC SEA,070,Covid Testing,12,Other Costs,Other
+WC SEA,071,TMP - Physical,12,Other Costs,Other
+WC SEA,072,TMP - Psychology,12,Other Costs,Other
+WC SEA,085,Medical Investigation (TAS),12,Other Costs,Other
+WC SEA,091,Home Help (Provisional),12,Other Costs,Other
+WC SEA,301,Ambulance,12,Other Costs,Other
+WC SEA,304,Artificial Aid,12,Other Costs,Other
+WC SEA,305,Clothing,12,Other Costs,Other
+WC SEA,310,Travelling Reim,12,Other Costs,Other
+WC SEA,325,Home Srv/Mbshp,12,Other Costs,Other
+WC SEA,327,Interpreter Fee,12,Other Costs,Other
+WC SEA,391,Home Help (Provisional),12,Other Costs,Other
+WC SEA,700,Migration,,"TBC, not in original extract",TBC
+WC SEA,20,Migration,,"TBC, not in original extract",TBC
+WC SEA,33,Weekly Pay (SSEAR),,"TBC, not in original extract",TBC
+WC SEA,31,Weekly Pay (SSE),,"TBC, not in original extract",TBC
+WC SEA,500,Migration,,"TBC, not in original extract",TBC
+WC SEA,38,038 - Migration,,"TBC, not in original extract",TBC
+WC SEA,32,Weekly Pay (Rehab),,"TBC, not in original extract",TBC
+WC SEA,100,Migration,,"TBC, not in original extract",TBC
+WC SEA,600,Over Excess,,"TBC, not in original extract",Weekly
+WC SEA,30,Pain & Suffering,,"TBC, not in original extract",TBC
+WC NT (inc TIO),009,Weekly Payment,02,Weekly Benefit,Weekly
+WC NT (inc TIO),045,Pay - Time Lost,02,Weekly Benefit,Weekly
+WC NT (inc TIO),046,Pay - No Time Lost,02,Weekly Benefit,Weekly
+WC NT (inc TIO),048,IME Time Lost,02,Weekly Benefit,Weekly
+WC NT (inc TIO),098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Weekly
+WC NT (inc TIO),099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Weekly
+WC NT (inc TIO),109,Tax,02,Weekly Benefit,TBC
+WC NT (inc TIO),008A,Redemption,03,Redemption,Lumpsum(CLA)
+WC NT (inc TIO),008B,Redemption,03,Redemption,Lumpsum(CLA)
+WC NT (inc TIO),061,92(f) deed (Div 78),03,Redemption,Lumpsum(CLA)
+WC NT (inc TIO),108,Commutation,03,Redemption,Lumpsum(CLA)
+WC NT (inc TIO),002,Medical,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),021,Chemist,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),022,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),023,Chiropractor,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),028,Acupuncture,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),029,Osteopath,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),056,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),057,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),058,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),059,Massage,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),059,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),063,Counseling (Div 78),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),065,Optometry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),066,Dentistry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),067,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),068,Podiatry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),069,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),082,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),090,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),092,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),302,Medical,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),321,Chemist,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),322,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),323,Chiropractor,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),328,Acupuncture,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),329,Osteopath,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),356,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),357,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),358,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),359,Massage,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),359,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),363,Counseling (Div 11),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),365,Optometry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),366,Dentistry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),367,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),368,Podiatry,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),369,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),382,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),390,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),392,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC NT (inc TIO),003,Hospital,05,Hospital,Other
+WC NT (inc TIO),083,Hospital (In-Patient) (Provisional),05,Hospital,Other
+WC NT (inc TIO),093,Hospital (Out-Patient),05,Hospital,Other
+WC NT (inc TIO),303,Hospital,05,Hospital,Other
+WC NT (inc TIO),024,Rehab Services,06,Rehabilitation,Other
+WC NT (inc TIO),053,Sect 53,06,Rehabilitation,Other
+WC NT (inc TIO),324,Rehab Services,06,Rehabilitation,Other
+WC NT (inc TIO),006A,Death Benefits,07,Death Benefits,Other
+WC NT (inc TIO),006B,Death Benefits,07,Death Benefits,Other
+WC NT (inc TIO),018,Funeral,07,Death Benefits,Other
+WC NT (inc TIO),007,Maim Lump Sum,08,Permanent Impairment,Lumpsum(PI)
+WC NT (inc TIO),080,Noise Induced Hearing Loss,08,Permanent Impairment,Lumpsum(PI)
+WC NT (inc TIO),107,Permanent Impairment (WA),08,Permanent Impairment,Lumpsum(PI)
+WC NT (inc TIO),013,Legal - At Comp,09,Legal Costs,TBC
+WC NT (inc TIO),014,Legal - C/Law,09,Legal Costs,TBC
+WC NT (inc TIO),041,Resp Sols Costs,09,Legal Costs,TBC
+WC NT (inc TIO),042,Dept Sols Costs,09,Legal Costs,TBC
+WC NT (inc TIO),043,Legal WC Barris,09,Legal Costs,TBC
+WC NT (inc TIO),044,Legal CL Barris,09,Legal Costs,TBC
+WC NT (inc TIO),050,APT Sols CST WC,09,Legal Costs,TBC
+WC NT (inc TIO),051,PLT Sols CST CL,09,Legal Costs,TBC
+WC NT (inc TIO),095,NT Court Costs,09,Legal Costs,TBC
+WC NT (inc TIO),011,C/Law Verdict,10,Common Law,Lumpsum(CLA)
+WC NT (inc TIO),047,Legal C/Law,10,Common Law,Lumpsum(CLA)
+WC NT (inc TIO),361,92(f) deed (Div 11),10,Common Law,Lumpsum(CLA)
+WC NT (inc TIO),001,Ambulance,12,Other Costs,Other
+WC NT (inc TIO),004,Artificial Aid,12,Other Costs,Other
+WC NT (inc TIO),005,Clothing,12,Other Costs,Other
+WC NT (inc TIO),010,Travelling Reim,12,Other Costs,Other
+WC NT (inc TIO),012,Invest - Medical,12,Other Costs,Other
+WC NT (inc TIO),015,Interest,12,Other Costs,Other
+WC NT (inc TIO),016,Invest - Factual,12,Other Costs,Other
+WC NT (inc TIO),017,Invest - Observ,12,Other Costs,Other
+WC NT (inc TIO),019,N.T Set-up cost,12,Other Costs,Lumpsum(CLA)
+WC NT (inc TIO),025,Home Srv/Mbshp,12,Other Costs,Other
+WC NT (inc TIO),026,Med Reports etc,12,Other Costs,Other
+WC NT (inc TIO),027,Interpreter Fee,12,Other Costs,Other
+WC NT (inc TIO),054,Other Empl Reim,12,Other Costs,Other
+WC NT (inc TIO),070,Covid Testing,12,Other Costs,Other
+WC NT (inc TIO),071,TMP - Physical,12,Other Costs,Other
+WC NT (inc TIO),072,TMP - Psychology,12,Other Costs,Other
+WC NT (inc TIO),085,Medical Investigation (TAS),12,Other Costs,Other
+WC NT (inc TIO),091,Home Help (Provisional),12,Other Costs,Other
+WC NT (inc TIO),301,Ambulance,12,Other Costs,Other
+WC NT (inc TIO),304,Artificial Aid,12,Other Costs,Other
+WC NT (inc TIO),305,Clothing,12,Other Costs,Other
+WC NT (inc TIO),310,Travelling Reim,12,Other Costs,Other
+WC NT (inc TIO),325,Home Srv/Mbshp,12,Other Costs,Other
+WC NT (inc TIO),327,Interpreter Fee,12,Other Costs,Other
+WC NT (inc TIO),391,Home Help (Provisional),12,Other Costs,Other
+WC NT (inc TIO),700,Migration,,"TBC, not in original extract",TBC
+WC NT (inc TIO),20,Migration,,"TBC, not in original extract",TBC
+WC NT (inc TIO),33,Weekly Pay (SSEAR),,"TBC, not in original extract",TBC
+WC NT (inc TIO),31,Weekly Pay (SSE),,"TBC, not in original extract",TBC
+WC NT (inc TIO),500,Migration,,"TBC, not in original extract",TBC
+WC NT (inc TIO),38,038 - Migration,,"TBC, not in original extract",TBC
+WC NT (inc TIO),32,Weekly Pay (Rehab),,"TBC, not in original extract",TBC
+WC NT (inc TIO),100,Migration,,"TBC, not in original extract",TBC
+WC NT (inc TIO),600,Over Excess,,"TBC, not in original extract",Weekly
+WC NT (inc TIO),30,Pain & Suffering,,"TBC, not in original extract",TBC
+WC ACT,009,Weekly Payment,02,Weekly Benefit,Weekly
+WC ACT,045,Pay - Time Lost,02,Weekly Benefit,Weekly
+WC ACT,046,Pay - No Time Lost,02,Weekly Benefit,Weekly
+WC ACT,048,IME Time Lost,02,Weekly Benefit,Weekly
+WC ACT,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Weekly
+WC ACT,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Weekly
+WC ACT,109,Tax,02,Weekly Benefit,TBC
+WC ACT,008A,Redemption,03,Redemption,Lumpsum(CLA)
+WC ACT,008B,Redemption,03,Redemption,Lumpsum(CLA)
+WC ACT,061,92(f) deed (Div 78),03,Redemption,Lumpsum(CLA)
+WC ACT,108,Commutation,03,Redemption,Lumpsum(CLA)
+WC ACT,002,Medical,04,"Medical, Doctor, etc",Other
+WC ACT,021,Chemist,04,"Medical, Doctor, etc",Other
+WC ACT,022,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC ACT,023,Chiropractor,04,"Medical, Doctor, etc",Other
+WC ACT,028,Acupuncture,04,"Medical, Doctor, etc",Other
+WC ACT,029,Osteopath,04,"Medical, Doctor, etc",Other
+WC ACT,056,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC ACT,057,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC ACT,058,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC ACT,059,Massage,04,"Medical, Doctor, etc",Other
+WC ACT,059,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC ACT,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Other
+WC ACT,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Other
+WC ACT,063,Counseling (Div 78),04,"Medical, Doctor, etc",Other
+WC ACT,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Other
+WC ACT,065,Optometry,04,"Medical, Doctor, etc",Other
+WC ACT,066,Dentistry,04,"Medical, Doctor, etc",Other
+WC ACT,067,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC ACT,068,Podiatry,04,"Medical, Doctor, etc",Other
+WC ACT,069,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC ACT,082,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC ACT,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Other
+WC ACT,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC ACT,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC ACT,302,Medical,04,"Medical, Doctor, etc",Other
+WC ACT,321,Chemist,04,"Medical, Doctor, etc",Other
+WC ACT,322,Physiotherapist,04,"Medical, Doctor, etc",Other
+WC ACT,323,Chiropractor,04,"Medical, Doctor, etc",Other
+WC ACT,328,Acupuncture,04,"Medical, Doctor, etc",Other
+WC ACT,329,Osteopath,04,"Medical, Doctor, etc",Other
+WC ACT,356,Diagnostic Inv,04,"Medical, Doctor, etc",Other
+WC ACT,357,Hydrotherapy,04,"Medical, Doctor, etc",Other
+WC ACT,358,Exercise Physio,04,"Medical, Doctor, etc",Other
+WC ACT,359,Massage,04,"Medical, Doctor, etc",Other
+WC ACT,359,Remedial Massag,04,"Medical, Doctor, etc",Other
+WC ACT,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Other
+WC ACT,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Other
+WC ACT,363,Counseling (Div 11),04,"Medical, Doctor, etc",Other
+WC ACT,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Other
+WC ACT,365,Optometry,04,"Medical, Doctor, etc",Other
+WC ACT,366,Dentistry,04,"Medical, Doctor, etc",Other
+WC ACT,367,Occupational Therapy,04,"Medical, Doctor, etc",Other
+WC ACT,368,Podiatry,04,"Medical, Doctor, etc",Other
+WC ACT,369,Speech Pathology,04,"Medical, Doctor, etc",Other
+WC ACT,382,Medical (Provisional),04,"Medical, Doctor, etc",Other
+WC ACT,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Other
+WC ACT,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Other
+WC ACT,003,Hospital,05,Hospital,Other
+WC ACT,083,Hospital (In-Patient) (Provisional),05,Hospital,Other
+WC ACT,093,Hospital (Out-Patient),05,Hospital,Other
+WC ACT,303,Hospital,05,Hospital,Other
+WC ACT,024,Rehab Services,06,Rehabilitation,Other
+WC ACT,053,Sect 53,06,Rehabilitation,Other
+WC ACT,324,Rehab Services,06,Rehabilitation,Other
+WC ACT,006A,Death Benefits,07,Death Benefits,Other
+WC ACT,006B,Death Benefits,07,Death Benefits,Other
+WC ACT,018,Funeral,07,Death Benefits,Other
+WC ACT,007,Maim Lump Sum,08,Permanent Impairment,Lumpsum(PI)
+WC ACT,080,Noise Induced Hearing Loss,08,Permanent Impairment,Lumpsum(PI)
+WC ACT,107,Permanent Impairment (WA),08,Permanent Impairment,Lumpsum(PI)
+WC ACT,013,Legal - At Comp,09,Legal Costs,TBC
+WC ACT,014,Legal - C/Law,09,Legal Costs,TBC
+WC ACT,041,Resp Sols Costs,09,Legal Costs,TBC
+WC ACT,042,Dept Sols Costs,09,Legal Costs,TBC
+WC ACT,043,Legal WC Barris,09,Legal Costs,TBC
+WC ACT,044,Legal CL Barris,09,Legal Costs,TBC
+WC ACT,050,APT Sols CST WC,09,Legal Costs,TBC
+WC ACT,051,PLT Sols CST CL,09,Legal Costs,TBC
+WC ACT,095,NT Court Costs,09,Legal Costs,TBC
+WC ACT,011,C/Law Verdict,10,Common Law,Lumpsum(CLA)
+WC ACT,047,Legal C/Law,10,Common Law,Lumpsum(CLA)
+WC ACT,361,92(f) deed (Div 11),10,Common Law,Lumpsum(CLA)
+WC ACT,001,Ambulance,12,Other Costs,Other
+WC ACT,004,Artificial Aid,12,Other Costs,Other
+WC ACT,005,Clothing,12,Other Costs,Other
+WC ACT,010,Travelling Reim,12,Other Costs,Other
+WC ACT,012,Invest - Medical,12,Other Costs,Other
+WC ACT,015,Interest,12,Other Costs,Other
+WC ACT,016,Invest - Factual,12,Other Costs,Other
+WC ACT,017,Invest - Observ,12,Other Costs,Other
+WC ACT,019,N.T Set-up cost,12,Other Costs,Lumpsum(CLA)
+WC ACT,025,Home Srv/Mbshp,12,Other Costs,Other
+WC ACT,026,Med Reports etc,12,Other Costs,Other
+WC ACT,027,Interpreter Fee,12,Other Costs,Other
+WC ACT,054,Other Empl Reim,12,Other Costs,Other
+WC ACT,070,Covid Testing,12,Other Costs,Other
+WC ACT,071,TMP - Physical,12,Other Costs,Other
+WC ACT,072,TMP - Psychology,12,Other Costs,Other
+WC ACT,085,Medical Investigation (TAS),12,Other Costs,Other
+WC ACT,091,Home Help (Provisional),12,Other Costs,Other
+WC ACT,301,Ambulance,12,Other Costs,Other
+WC ACT,304,Artificial Aid,12,Other Costs,Other
+WC ACT,305,Clothing,12,Other Costs,Other
+WC ACT,310,Travelling Reim,12,Other Costs,Other
+WC ACT,325,Home Srv/Mbshp,12,Other Costs,Other
+WC ACT,327,Interpreter Fee,12,Other Costs,Other
+WC ACT,391,Home Help (Provisional),12,Other Costs,Other
+WC ACT,700,Migration,,"TBC, not in original extract",TBC
+WC ACT,20,Migration,,"TBC, not in original extract",TBC
+WC ACT,33,Weekly Pay (SSEAR),,"TBC, not in original extract",TBC
+WC ACT,31,Weekly Pay (SSE),,"TBC, not in original extract",TBC
+WC ACT,500,Migration,,"TBC, not in original extract",TBC
+WC ACT,38,038 - Migration,,"TBC, not in original extract",TBC
+WC ACT,32,Weekly Pay (Rehab),,"TBC, not in original extract",TBC
+WC ACT,100,Migration,,"TBC, not in original extract",TBC
+WC ACT,600,Over Excess,,"TBC, not in original extract",Weekly
+WC ACT,30,Pain & Suffering,,"TBC, not in original extract",TBC
+WC Excess,009,Weekly Payment,02,Weekly Benefit,Total
+WC Excess,045,Pay - Time Lost,02,Weekly Benefit,Total
+WC Excess,046,Pay - No Time Lost,02,Weekly Benefit,Total
+WC Excess,048,IME Time Lost,02,Weekly Benefit,Total
+WC Excess,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Total
+WC Excess,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Total
+WC Excess,109,Tax,02,Weekly Benefit,Total
+WC Excess,008A,Redemption,03,Redemption,Total
+WC Excess,008B,Redemption,03,Redemption,Total
+WC Excess,061,92(f) deed (Div 78),03,Redemption,Total
+WC Excess,108,Commutation,03,Redemption,Total
+WC Excess,002,Medical,04,"Medical, Doctor, etc",Total
+WC Excess,021,Chemist,04,"Medical, Doctor, etc",Total
+WC Excess,022,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC Excess,023,Chiropractor,04,"Medical, Doctor, etc",Total
+WC Excess,028,Acupuncture,04,"Medical, Doctor, etc",Total
+WC Excess,029,Osteopath,04,"Medical, Doctor, etc",Total
+WC Excess,056,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC Excess,057,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC Excess,058,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC Excess,059,Massage,04,"Medical, Doctor, etc",Total
+WC Excess,059,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC Excess,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Total
+WC Excess,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Total
+WC Excess,063,Counseling (Div 78),04,"Medical, Doctor, etc",Total
+WC Excess,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Total
+WC Excess,065,Optometry,04,"Medical, Doctor, etc",Total
+WC Excess,066,Dentistry,04,"Medical, Doctor, etc",Total
+WC Excess,067,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC Excess,068,Podiatry,04,"Medical, Doctor, etc",Total
+WC Excess,069,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC Excess,082,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC Excess,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Total
+WC Excess,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC Excess,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC Excess,302,Medical,04,"Medical, Doctor, etc",Total
+WC Excess,321,Chemist,04,"Medical, Doctor, etc",Total
+WC Excess,322,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC Excess,323,Chiropractor,04,"Medical, Doctor, etc",Total
+WC Excess,328,Acupuncture,04,"Medical, Doctor, etc",Total
+WC Excess,329,Osteopath,04,"Medical, Doctor, etc",Total
+WC Excess,356,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC Excess,357,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC Excess,358,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC Excess,359,Massage,04,"Medical, Doctor, etc",Total
+WC Excess,359,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC Excess,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Total
+WC Excess,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Total
+WC Excess,363,Counseling (Div 11),04,"Medical, Doctor, etc",Total
+WC Excess,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Total
+WC Excess,365,Optometry,04,"Medical, Doctor, etc",Total
+WC Excess,366,Dentistry,04,"Medical, Doctor, etc",Total
+WC Excess,367,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC Excess,368,Podiatry,04,"Medical, Doctor, etc",Total
+WC Excess,369,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC Excess,382,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC Excess,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC Excess,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC Excess,003,Hospital,05,Hospital,Total
+WC Excess,083,Hospital (In-Patient) (Provisional),05,Hospital,Total
+WC Excess,093,Hospital (Out-Patient),05,Hospital,Total
+WC Excess,303,Hospital,05,Hospital,Total
+WC Excess,024,Rehab Services,06,Rehabilitation,Total
+WC Excess,053,Sect 53,06,Rehabilitation,Total
+WC Excess,324,Rehab Services,06,Rehabilitation,Total
+WC Excess,006A,Death Benefits,07,Death Benefits,Total
+WC Excess,006B,Death Benefits,07,Death Benefits,Total
+WC Excess,018,Funeral,07,Death Benefits,Total
+WC Excess,007,Maim Lump Sum,08,Permanent Impairment,Total
+WC Excess,080,Noise Induced Hearing Loss,08,Permanent Impairment,Total
+WC Excess,107,Permanent Impairment (WA),08,Permanent Impairment,Total
+WC Excess,013,Legal - At Comp,09,Legal Costs,Total
+WC Excess,014,Legal - C/Law,09,Legal Costs,Total
+WC Excess,041,Resp Sols Costs,09,Legal Costs,Total
+WC Excess,042,Dept Sols Costs,09,Legal Costs,Total
+WC Excess,043,Legal WC Barris,09,Legal Costs,Total
+WC Excess,044,Legal CL Barris,09,Legal Costs,Total
+WC Excess,050,APT Sols CST WC,09,Legal Costs,Total
+WC Excess,051,PLT Sols CST CL,09,Legal Costs,Total
+WC Excess,095,NT Court Costs,09,Legal Costs,Total
+WC Excess,011,C/Law Verdict,10,Common Law,Total
+WC Excess,047,Legal C/Law,10,Common Law,Total
+WC Excess,361,92(f) deed (Div 11),10,Common Law,Total
+WC Excess,001,Ambulance,12,Other Costs,Total
+WC Excess,004,Artificial Aid,12,Other Costs,Total
+WC Excess,005,Clothing,12,Other Costs,Total
+WC Excess,010,Travelling Reim,12,Other Costs,Total
+WC Excess,012,Invest - Medical,12,Other Costs,Total
+WC Excess,015,Interest,12,Other Costs,Total
+WC Excess,016,Invest - Factual,12,Other Costs,Total
+WC Excess,017,Invest - Observ,12,Other Costs,Total
+WC Excess,019,N.T Set-up cost,12,Other Costs,Total
+WC Excess,025,Home Srv/Mbshp,12,Other Costs,Total
+WC Excess,026,Med Reports etc,12,Other Costs,Total
+WC Excess,027,Interpreter Fee,12,Other Costs,Total
+WC Excess,054,Other Empl Reim,12,Other Costs,Total
+WC Excess,070,Covid Testing,12,Other Costs,Total
+WC Excess,071,TMP - Physical,12,Other Costs,Total
+WC Excess,072,TMP - Psychology,12,Other Costs,Total
+WC Excess,085,Medical Investigation (TAS),12,Other Costs,Total
+WC Excess,091,Home Help (Provisional),12,Other Costs,Total
+WC Excess,301,Ambulance,12,Other Costs,Total
+WC Excess,304,Artificial Aid,12,Other Costs,Total
+WC Excess,305,Clothing,12,Other Costs,Total
+WC Excess,310,Travelling Reim,12,Other Costs,Total
+WC Excess,325,Home Srv/Mbshp,12,Other Costs,Total
+WC Excess,327,Interpreter Fee,12,Other Costs,Total
+WC Excess,391,Home Help (Provisional),12,Other Costs,Total
+WC Excess,700,Migration,,"TBC, not in original extract",Total
+WC Excess,20,Migration,,"TBC, not in original extract",Total
+WC Excess,33,Weekly Pay (SSEAR),,"TBC, not in original extract",Total
+WC Excess,31,Weekly Pay (SSE),,"TBC, not in original extract",Total
+WC Excess,500,Migration,,"TBC, not in original extract",Total
+WC Excess,38,038 - Migration,,"TBC, not in original extract",Total
+WC Excess,32,Weekly Pay (Rehab),,"TBC, not in original extract",Total
+WC Excess,100,Migration,,"TBC, not in original extract",Total
+WC Excess,600,Over Excess,,"TBC, not in original extract",Total
+WC Excess,30,Pain & Suffering,,"TBC, not in original extract",Total
+WC RO,009,Weekly Payment,02,Weekly Benefit,Total
+WC RO,045,Pay - Time Lost,02,Weekly Benefit,Total
+WC RO,046,Pay - No Time Lost,02,Weekly Benefit,Total
+WC RO,048,IME Time Lost,02,Weekly Benefit,Total
+WC RO,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Total
+WC RO,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Total
+WC RO,109,Tax,02,Weekly Benefit,Total
+WC RO,008A,Redemption,03,Redemption,Total
+WC RO,008B,Redemption,03,Redemption,Total
+WC RO,061,92(f) deed (Div 78),03,Redemption,Total
+WC RO,108,Commutation,03,Redemption,Total
+WC RO,002,Medical,04,"Medical, Doctor, etc",Total
+WC RO,021,Chemist,04,"Medical, Doctor, etc",Total
+WC RO,022,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC RO,023,Chiropractor,04,"Medical, Doctor, etc",Total
+WC RO,028,Acupuncture,04,"Medical, Doctor, etc",Total
+WC RO,029,Osteopath,04,"Medical, Doctor, etc",Total
+WC RO,056,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC RO,057,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC RO,058,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC RO,059,Massage,04,"Medical, Doctor, etc",Total
+WC RO,059,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC RO,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Total
+WC RO,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Total
+WC RO,063,Counseling (Div 78),04,"Medical, Doctor, etc",Total
+WC RO,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Total
+WC RO,065,Optometry,04,"Medical, Doctor, etc",Total
+WC RO,066,Dentistry,04,"Medical, Doctor, etc",Total
+WC RO,067,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC RO,068,Podiatry,04,"Medical, Doctor, etc",Total
+WC RO,069,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC RO,082,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC RO,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Total
+WC RO,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC RO,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC RO,302,Medical,04,"Medical, Doctor, etc",Total
+WC RO,321,Chemist,04,"Medical, Doctor, etc",Total
+WC RO,322,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC RO,323,Chiropractor,04,"Medical, Doctor, etc",Total
+WC RO,328,Acupuncture,04,"Medical, Doctor, etc",Total
+WC RO,329,Osteopath,04,"Medical, Doctor, etc",Total
+WC RO,356,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC RO,357,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC RO,358,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC RO,359,Massage,04,"Medical, Doctor, etc",Total
+WC RO,359,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC RO,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Total
+WC RO,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Total
+WC RO,363,Counseling (Div 11),04,"Medical, Doctor, etc",Total
+WC RO,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Total
+WC RO,365,Optometry,04,"Medical, Doctor, etc",Total
+WC RO,366,Dentistry,04,"Medical, Doctor, etc",Total
+WC RO,367,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC RO,368,Podiatry,04,"Medical, Doctor, etc",Total
+WC RO,369,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC RO,382,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC RO,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC RO,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC RO,003,Hospital,05,Hospital,Total
+WC RO,083,Hospital (In-Patient) (Provisional),05,Hospital,Total
+WC RO,093,Hospital (Out-Patient),05,Hospital,Total
+WC RO,303,Hospital,05,Hospital,Total
+WC RO,024,Rehab Services,06,Rehabilitation,Total
+WC RO,053,Sect 53,06,Rehabilitation,Total
+WC RO,324,Rehab Services,06,Rehabilitation,Total
+WC RO,006A,Death Benefits,07,Death Benefits,Total
+WC RO,006B,Death Benefits,07,Death Benefits,Total
+WC RO,018,Funeral,07,Death Benefits,Total
+WC RO,007,Maim Lump Sum,08,Permanent Impairment,Total
+WC RO,080,Noise Induced Hearing Loss,08,Permanent Impairment,Total
+WC RO,107,Permanent Impairment (WA),08,Permanent Impairment,Total
+WC RO,013,Legal - At Comp,09,Legal Costs,Total
+WC RO,014,Legal - C/Law,09,Legal Costs,Total
+WC RO,041,Resp Sols Costs,09,Legal Costs,Total
+WC RO,042,Dept Sols Costs,09,Legal Costs,Total
+WC RO,043,Legal WC Barris,09,Legal Costs,Total
+WC RO,044,Legal CL Barris,09,Legal Costs,Total
+WC RO,050,APT Sols CST WC,09,Legal Costs,Total
+WC RO,051,PLT Sols CST CL,09,Legal Costs,Total
+WC RO,095,NT Court Costs,09,Legal Costs,Total
+WC RO,011,C/Law Verdict,10,Common Law,Total
+WC RO,047,Legal C/Law,10,Common Law,Total
+WC RO,361,92(f) deed (Div 11),10,Common Law,Total
+WC RO,001,Ambulance,12,Other Costs,Total
+WC RO,004,Artificial Aid,12,Other Costs,Total
+WC RO,005,Clothing,12,Other Costs,Total
+WC RO,010,Travelling Reim,12,Other Costs,Total
+WC RO,012,Invest - Medical,12,Other Costs,Total
+WC RO,015,Interest,12,Other Costs,Total
+WC RO,016,Invest - Factual,12,Other Costs,Total
+WC RO,017,Invest - Observ,12,Other Costs,Total
+WC RO,019,N.T Set-up cost,12,Other Costs,Total
+WC RO,025,Home Srv/Mbshp,12,Other Costs,Total
+WC RO,026,Med Reports etc,12,Other Costs,Total
+WC RO,027,Interpreter Fee,12,Other Costs,Total
+WC RO,054,Other Empl Reim,12,Other Costs,Total
+WC RO,070,Covid Testing,12,Other Costs,Total
+WC RO,071,TMP - Physical,12,Other Costs,Total
+WC RO,072,TMP - Psychology,12,Other Costs,Total
+WC RO,085,Medical Investigation (TAS),12,Other Costs,Total
+WC RO,091,Home Help (Provisional),12,Other Costs,Total
+WC RO,301,Ambulance,12,Other Costs,Total
+WC RO,304,Artificial Aid,12,Other Costs,Total
+WC RO,305,Clothing,12,Other Costs,Total
+WC RO,310,Travelling Reim,12,Other Costs,Total
+WC RO,325,Home Srv/Mbshp,12,Other Costs,Total
+WC RO,327,Interpreter Fee,12,Other Costs,Total
+WC RO,391,Home Help (Provisional),12,Other Costs,Total
+WC RO,700,Migration,,"TBC, not in original extract",Total
+WC RO,20,Migration,,"TBC, not in original extract",Total
+WC RO,33,Weekly Pay (SSEAR),,"TBC, not in original extract",Total
+WC RO,31,Weekly Pay (SSE),,"TBC, not in original extract",Total
+WC RO,500,Migration,,"TBC, not in original extract",Total
+WC RO,38,038 - Migration,,"TBC, not in original extract",Total
+WC RO,32,Weekly Pay (Rehab),,"TBC, not in original extract",Total
+WC RO,100,Migration,,"TBC, not in original extract",Total
+WC RO,600,Over Excess,,"TBC, not in original extract",Total
+WC RO,30,Pain & Suffering,,"TBC, not in original extract",Total
+WC Swiss,009,Weekly Payment,02,Weekly Benefit,Total
+WC Swiss,045,Pay - Time Lost,02,Weekly Benefit,Total
+WC Swiss,046,Pay - No Time Lost,02,Weekly Benefit,Total
+WC Swiss,048,IME Time Lost,02,Weekly Benefit,Total
+WC Swiss,098,Weekly Benefits - Total Incapacity (Provisional),02,Weekly Benefit,Total
+WC Swiss,099,Suitable Duties - Make Up Pay - With Time Lost (Provisional),02,Weekly Benefit,Total
+WC Swiss,109,Tax,02,Weekly Benefit,Total
+WC Swiss,008A,Redemption,03,Redemption,Total
+WC Swiss,008B,Redemption,03,Redemption,Total
+WC Swiss,061,92(f) deed (Div 78),03,Redemption,Total
+WC Swiss,108,Commutation,03,Redemption,Total
+WC Swiss,002,Medical,04,"Medical, Doctor, etc",Total
+WC Swiss,021,Chemist,04,"Medical, Doctor, etc",Total
+WC Swiss,022,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC Swiss,023,Chiropractor,04,"Medical, Doctor, etc",Total
+WC Swiss,028,Acupuncture,04,"Medical, Doctor, etc",Total
+WC Swiss,029,Osteopath,04,"Medical, Doctor, etc",Total
+WC Swiss,056,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC Swiss,057,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC Swiss,058,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC Swiss,059,Massage,04,"Medical, Doctor, etc",Total
+WC Swiss,059,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC Swiss,060,Claimant Travel (Div 78),04,"Medical, Doctor, etc",Total
+WC Swiss,062,Psychological Treatment (Div 78),04,"Medical, Doctor, etc",Total
+WC Swiss,063,Counseling (Div 78),04,"Medical, Doctor, etc",Total
+WC Swiss,064,Domestic Assistance (Div 78),04,"Medical, Doctor, etc",Total
+WC Swiss,065,Optometry,04,"Medical, Doctor, etc",Total
+WC Swiss,066,Dentistry,04,"Medical, Doctor, etc",Total
+WC Swiss,067,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC Swiss,068,Podiatry,04,"Medical, Doctor, etc",Total
+WC Swiss,069,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC Swiss,082,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC Swiss,084,Hospital (Out-Patient) (Provisional),04,"Medical, Doctor, etc",Total
+WC Swiss,090,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC Swiss,092,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC Swiss,302,Medical,04,"Medical, Doctor, etc",Total
+WC Swiss,321,Chemist,04,"Medical, Doctor, etc",Total
+WC Swiss,322,Physiotherapist,04,"Medical, Doctor, etc",Total
+WC Swiss,323,Chiropractor,04,"Medical, Doctor, etc",Total
+WC Swiss,328,Acupuncture,04,"Medical, Doctor, etc",Total
+WC Swiss,329,Osteopath,04,"Medical, Doctor, etc",Total
+WC Swiss,356,Diagnostic Inv,04,"Medical, Doctor, etc",Total
+WC Swiss,357,Hydrotherapy,04,"Medical, Doctor, etc",Total
+WC Swiss,358,Exercise Physio,04,"Medical, Doctor, etc",Total
+WC Swiss,359,Massage,04,"Medical, Doctor, etc",Total
+WC Swiss,359,Remedial Massag,04,"Medical, Doctor, etc",Total
+WC Swiss,360,Claimant Travel (Div 11),04,"Medical, Doctor, etc",Total
+WC Swiss,362,Psychological Treatment (Div 11),04,"Medical, Doctor, etc",Total
+WC Swiss,363,Counseling (Div 11),04,"Medical, Doctor, etc",Total
+WC Swiss,364,Domestic Assistance (Div 11),04,"Medical, Doctor, etc",Total
+WC Swiss,365,Optometry,04,"Medical, Doctor, etc",Total
+WC Swiss,366,Dentistry,04,"Medical, Doctor, etc",Total
+WC Swiss,367,Occupational Therapy,04,"Medical, Doctor, etc",Total
+WC Swiss,368,Podiatry,04,"Medical, Doctor, etc",Total
+WC Swiss,369,Speech Pathology,04,"Medical, Doctor, etc",Total
+WC Swiss,382,Medical (Provisional),04,"Medical, Doctor, etc",Total
+WC Swiss,390,Allied Health (Provisional),04,"Medical, Doctor, etc",Total
+WC Swiss,392,Mental Health Social Workers,04,"Medical, Doctor, etc",Total
+WC Swiss,003,Hospital,05,Hospital,Total
+WC Swiss,083,Hospital (In-Patient) (Provisional),05,Hospital,Total
+WC Swiss,093,Hospital (Out-Patient),05,Hospital,Total
+WC Swiss,303,Hospital,05,Hospital,Total
+WC Swiss,024,Rehab Services,06,Rehabilitation,Total
+WC Swiss,053,Sect 53,06,Rehabilitation,Total
+WC Swiss,324,Rehab Services,06,Rehabilitation,Total
+WC Swiss,006A,Death Benefits,07,Death Benefits,Total
+WC Swiss,006B,Death Benefits,07,Death Benefits,Total
+WC Swiss,018,Funeral,07,Death Benefits,Total
+WC Swiss,007,Maim Lump Sum,08,Permanent Impairment,Total
+WC Swiss,080,Noise Induced Hearing Loss,08,Permanent Impairment,Total
+WC Swiss,107,Permanent Impairment (WA),08,Permanent Impairment,Total
+WC Swiss,013,Legal - At Comp,09,Legal Costs,Total
+WC Swiss,014,Legal - C/Law,09,Legal Costs,Total
+WC Swiss,041,Resp Sols Costs,09,Legal Costs,Total
+WC Swiss,042,Dept Sols Costs,09,Legal Costs,Total
+WC Swiss,043,Legal WC Barris,09,Legal Costs,Total
+WC Swiss,044,Legal CL Barris,09,Legal Costs,Total
+WC Swiss,050,APT Sols CST WC,09,Legal Costs,Total
+WC Swiss,051,PLT Sols CST CL,09,Legal Costs,Total
+WC Swiss,095,NT Court Costs,09,Legal Costs,Total
+WC Swiss,011,C/Law Verdict,10,Common Law,Total
+WC Swiss,047,Legal C/Law,10,Common Law,Total
+WC Swiss,361,92(f) deed (Div 11),10,Common Law,Total
+WC Swiss,001,Ambulance,12,Other Costs,Total
+WC Swiss,004,Artificial Aid,12,Other Costs,Total
+WC Swiss,005,Clothing,12,Other Costs,Total
+WC Swiss,010,Travelling Reim,12,Other Costs,Total
+WC Swiss,012,Invest - Medical,12,Other Costs,Total
+WC Swiss,015,Interest,12,Other Costs,Total
+WC Swiss,016,Invest - Factual,12,Other Costs,Total
+WC Swiss,017,Invest - Observ,12,Other Costs,Total
+WC Swiss,019,N.T Set-up cost,12,Other Costs,Total
+WC Swiss,025,Home Srv/Mbshp,12,Other Costs,Total
+WC Swiss,026,Med Reports etc,12,Other Costs,Total
+WC Swiss,027,Interpreter Fee,12,Other Costs,Total
+WC Swiss,054,Other Empl Reim,12,Other Costs,Total
+WC Swiss,070,Covid Testing,12,Other Costs,Total
+WC Swiss,071,TMP - Physical,12,Other Costs,Total
+WC Swiss,072,TMP - Psychology,12,Other Costs,Total
+WC Swiss,085,Medical Investigation (TAS),12,Other Costs,Total
+WC Swiss,091,Home Help (Provisional),12,Other Costs,Total
+WC Swiss,301,Ambulance,12,Other Costs,Total
+WC Swiss,304,Artificial Aid,12,Other Costs,Total
+WC Swiss,305,Clothing,12,Other Costs,Total
+WC Swiss,310,Travelling Reim,12,Other Costs,Total
+WC Swiss,325,Home Srv/Mbshp,12,Other Costs,Total
+WC Swiss,327,Interpreter Fee,12,Other Costs,Total
+WC Swiss,391,Home Help (Provisional),12,Other Costs,Total
+WC Swiss,700,Migration,,"TBC, not in original extract",Total
+WC Swiss,20,Migration,,"TBC, not in original extract",Total
+WC Swiss,33,Weekly Pay (SSEAR),,"TBC, not in original extract",Total
+WC Swiss,31,Weekly Pay (SSE),,"TBC, not in original extract",Total
+WC Swiss,500,Migration,,"TBC, not in original extract",Total
+WC Swiss,38,038 - Migration,,"TBC, not in original extract",Total
+WC Swiss,32,Weekly Pay (Rehab),,"TBC, not in original extract",Total
+WC Swiss,100,Migration,,"TBC, not in original extract",Total
+WC Swiss,600,Over Excess,,"TBC, not in original extract",Total
+WC Swiss,30,Pain & Suffering,,"TBC, not in original extract",Total

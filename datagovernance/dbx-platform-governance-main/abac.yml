@@ -1,0 +1,10 @@
+# Default abac CLI settings (flags override this file; env vars use ABAC_*).
+# Engine: Declarative ABAC @ v0.17.1 (see .github/actions/setup-uc-abac/action.yml)
+# https://github.com/databricks-solutions/uc-declarative-abac.git
+#
+# Do not set tag/privilege/domain scopes here. Each bundle target supplies them
+# as job parameters so a workspace job cannot mutate catalogs it does not own.
+# Governed-tag *definitions* are staged only for the governed-tags target.
+config_dir: ./configs
+# warehouse_id: <sql-warehouse-id>   # required for `abac deploy`
+# profile: DEFAULT                   # optional ~/.databrickscfg profile

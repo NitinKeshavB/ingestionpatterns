@@ -1,0 +1,13 @@
+PROD:
+  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  ssl_certificate: 'dpwsaprd-corp-aal-au-chain.pem'
+  credential_file: 'jceks://hdfs/data/shared/prod/gi/ccm_api.password.jceks'
+  db_pwd: 'dp_key'
+  base_url: 'https://dpwsaprd.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_VERINT_EXT/edh/data-extraction/'
+  header: {'Content-Type': 'application/json', 'Authorization': "Basic {dp_key}"}
+  CONFIG_DIC_FILE_NAME: ''
+  db:
+    p_gi_stg_verint: '/data/prod/gi/staging/retention/stage/p_gi_stg_verint'
+    p_gi_lak_verint: '/data/prod/gi/storage/retention/lake/p_gi_lak_verint'

@@ -1,0 +1,4 @@
+{
+"siteview_billing":["Report_Row_Id string","Claim_Id_360 string","Claim_Id_External string","RFE_Number string","Timestamp string","Event_Type string","User_Id_360 string","User_Id_External string","User_Name string","User_Organisation_Name string","Charge_Type string"],
+"siteview_site_history":["Report_Row_Id string","Claim_Id_360 string","Claim_Id_External string","User_Id_360 string","User_Id_External string","User_Name string","User_Organisation_Name string","Timestamp string","RFE_Id string","Status_Data string","Status_Label string","RFE_Template_Name string","Brand_Name string"]
+}

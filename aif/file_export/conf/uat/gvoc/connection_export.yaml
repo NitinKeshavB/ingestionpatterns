@@ -1,0 +1,6 @@
+UAT:
+  hdfs_source_path: '/data/uat/gi/analytics/gvoc/mart/u_gi_mrt_svy/csv'
+  local_target_path: '/mqfte_share/uat/gvoc/feeds/output/mcx'
+  meta_path: '/data/uat/gi/analytics/gvoc/aud/u_gi_aud_gvoc/aif_meta'
+  not_loaded_path: '/data/uat/gi/analytics/gvoc/aud/u_gi_aud_gvoc/aif_notloaded'
+  lob: 'gvoc'

@@ -1,0 +1,10 @@
+QA:
+  meta_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    q_gi_stg_cam: 'hdfs://nameservice1/data/qa/gi/staging/retention/stage/q_gi_stg_cam'
+    q_gi_lak_cam: 'hdfs://nameservice1/data/qa/gi/storage/retention/lake/q_gi_lak_cam'
+    q_gi_stg_ref: 'hdfs://nameservice1/data/qa/gi/staging/retention/stage/q_gi_stg_ref'
+    q_gi_hub_reference: 'hdfs://nameservice1/data/qa/gi/storage/retention/hub/q_gi_hub_reference'
+    q_gi_hub_claim: 'hdfs://nameservice1/data/qa/gi/storage/retention/hub/q_gi_hub_claim'

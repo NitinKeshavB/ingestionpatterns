@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How access is resolved | Governance guide</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6fa; color: #162c46; font: 16px/1.65 "Segoe UI", Arial, sans-serif; }
+    header { background: linear-gradient(118deg, #102d4d, #07558b); color: white; }
+    .wrap { width: min(1050px, calc(100% - 48px)); margin: auto; }
+    header .wrap { padding: 38px 0 42px; }
+    .eyebrow { color: #b7dcf7; font-size: .73rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 10px 0; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; letter-spacing: -.035em; }
+    header p { margin: 0; color: #d8e9f6; }
+    main { padding: 28px 0 52px; }
+    nav { margin-bottom: 20px; font-size: .88rem; }
+    a { color: #00579f; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #efb33d; outline-offset: 4px; }
+    .panel { margin-bottom: 18px; padding: 24px 28px; border: 1px solid #dce5ee; border-radius: 16px; background: white; box-shadow: 0 14px 40px rgba(21, 47, 76, .05); }
+    h2 { margin: 0 0 12px; font-size: 1.35rem; letter-spacing: -.02em; }
+    h3 { margin: 22px 0 6px; font-size: 1.02rem; }
+    p { margin: 8px 0 14px; }
+    li { margin: 7px 0; }
+    code { padding: .08em .25em; border-radius: 4px; background: #edf3f8; font-size: .9em; overflow-wrap: anywhere; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e1e9f0; text-align: left; vertical-align: top; }
+    th { color: #355a78; background: #f1f7fc; }
+    .gates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .gate { padding: 16px; border: 1px solid #cfe1ef; border-radius: 12px; background: #f5faff; }
+    .gate strong { display: block; color: #005a9e; }
+    .gate p { margin: 6px 0 0; font-size: .9rem; }
+    .note { padding: 14px 18px; border-left: 4px solid #d3a33d; background: #fff5df; border-radius: 4px 10px 10px 4px; }
+    footer { color: #54667c; font-size: .85rem; }
+    @media (max-width: 700px) {
+      .wrap { width: calc(100% - 28px); }
+      .panel { padding: 20px; }
+      .gates { grid-template-columns: 1fr; }
+    }
+    @media print { body { background: white; } header { background: #102d4d; print-color-adjust: exact; -webkit-print-color-adjust: exact; } .panel { box-shadow: none; } nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="eyebrow">Data governance / Access guide</div>
+    <h1>How access is resolved</h1>
+    <p>From catalog access to row filters and column masks.</p>
+  </div></header>
+  <main class="wrap">
+    <nav aria-label="Related guidance"><a href="governance-dependencies.html">&larr; Access journey</a> &nbsp; | &nbsp; <a href="provisioning-order.html">Provisioning prerequisites</a></nav>
+
+    <section class="panel">
+      <h2>Three gates for a table read</h2>
+      <p>This describes a core-catalog read. The same ABAC rules cover IDP tables; their coarse
+        grants remain table-driven. Gates 0 and 1 grant access; gate 2 only narrows it.</p>
+      <div class="gates">
+        <div class="gate"><strong>0 &middot; Catalog traversal</strong><p>Self-service provides
+          <code>USE CATALOG</code> (and <code>BROWSE</code>) to the group.</p></div>
+        <div class="gate"><strong>1 &middot; Coarse grant</strong><p>Grant policies provide
+          <code>USE SCHEMA</code> and the appropriate read, write or create privileges.</p></div>
+        <div class="gate"><strong>2 &middot; ABAC</strong><p>Tag-matched row filters and column
+          masks protect data when it is read, subject to policy exemptions.</p></div>
+      </div>
+      <p class="note">A reader needs <code>USE CATALOG</code>, <code>USE SCHEMA</code> and
+        <code>SELECT</code>. Without the required access, the read is denied. Other grants or
+        ownership can also provide access; an exemption alone cannot.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Resolution pipeline</h2>
+      <ol>
+        <li>A user or service principal belongs to GIAM / Entra ID groups synced to Databricks
+          account groups by <code>dbx-platform-iac</code>.</li>
+        <li><strong>Catalog:</strong> self-service grants catalog traversal. Without it, a schema
+          grant cannot be used.</li>
+        <li><strong>Coarse access:</strong> contributor and silver / gold reader policies match
+          the relevant schema name. Contributors get use, read, write and create; readers get use
+          and read. Tag-driven reader policies also exist but are disabled pending rollout.</li>
+        <li><strong>Protection:</strong> after access is granted, applicable row filters and column
+          masks are evaluated. Environment contributors are exempt from these controls; other
+          exemptions depend on the policy.</li>
+      </ol>
+      <h3>Classification row filters</h3>
+      <ul>
+        <li><code>public</code> / <code>internal</code>: no classification filter.</li>
+        <li><code>confidential</code>: the confidential or strictly confidential viewer entitlement permits rows.</li>
+        <li><code>strictly_confidential</code>: the strictly confidential viewer entitlement permits rows.</li>
+        <li><code>not_defined</code>, or <code>pii_present</code> = <code>not_defined</code> on any
+          table: no rows for non-exempt principals.</li>
+      </ul>
+      <h3>PII column masks</h3>
+      <ul>
+        <li>Basic, contact, financial, health, biometric and special-category PII use the
+          corresponding category viewer entitlement.</li>
+        <li><code>not_defined</code> is masked and has no viewer bypass.</li>
+        <li><code>none</code> or untagged columns are not matched by these PII masks.</li>
+      </ul>
+      <p>The result contains rows that pass the applicable filter, with applicable column masks.
+        Untagged tables do not match classification filters; tag completeness is monitored centrally.</p>
+    </section>
+
+    <section class="panel">
+      <h2>What determines access</h2>
+      <ul>
+        <li><strong>Catalog access is outside this repository.</strong> The intended
+          <code>grants|domain|traverse</code> grant is outside the deployment scope; generated
+          catalog-level permissions are managed by self-service.</li>
+        <li><strong>Schema-based grants:</strong> contributors and silver / gold readers match
+          <code>&lt;domain&gt;_silver</code> or <code>&lt;domain&gt;_gold</code>. A contributor's
+          schema grant is inherited by existing and future tables.</li>
+        <li><strong>Tag-based readers are disabled.</strong> When enabled, they match both
+          <code>aal_quality_tier</code> and <code>aal_business_domain</code> on the object itself;
+          tags are not inherited for matching. A matched table can receive read plus
+          <code>USE SCHEMA</code> on its parent after the next deploy.</li>
+        <li><strong>Policies never grant.</strong> Masks and filters are expanded from the core
+          and IDP catalog templates onto schemas, not attached to catalogs. Schema discovery can
+          include existing undeclared schemas, excluding <code>information_schema</code>.
+          Viewer groups lift the relevant control only for data the member can already select.</li>
+        <li><strong>Policy scope:</strong> policies target account users. There is one effective
+          classification row filter per table and user; classification filters are disjoint by
+          value. <code>pii_present</code> = <code>not_defined</code> fails closed through the
+          <code>not_defined</code> filter; other <code>pii_present</code> values are information-only.</li>
+        <li><strong>Exemptions:</strong> the environment contributor parent and
+          automation-wsadmin groups bypass masks and classification filters across core and IDP.
+          Human users-wsadmin groups bypass classification row filters, not PII masks. Each
+          classified PII mask also exempts its matching category viewer; <code>not_defined</code>
+          has no viewer bypass.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Roles and environments</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Role</th><th>Silver</th><th>Gold</th><th>ABAC</th></tr></thead>
+        <tbody>
+          <tr><td>Contributor</td><td>Use, read, write, create</td><td>Use, read, write, create</td><td>Exempt through environment contributor parent</td></tr>
+          <tr><td>Silver reader</td><td>Use, read</td><td>&mdash;</td><td>Applies</td></tr>
+          <tr><td>Gold reader</td><td>&mdash;</td><td>Use, read</td><td>Applies</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>Read</strong> means <code>SELECT</code>, <code>EXECUTE</code> and
+        <code>READ VOLUME</code>; <strong>write</strong> means <code>MODIFY</code>,
+        <code>REFRESH</code> and <code>WRITE VOLUME</code>; <strong>create</strong> includes
+        creating tables, functions, materialized views, models, model versions and volumes.</p>
+      <p>Platform schemas have separate grants: <code>platform_governance</code> hosts the ABAC
+        UDFs; <code>platform_compute</code> includes the <code>init_scripts</code> volume for
+        dedicated-access clusters. Masks and filters affect matching tables and columns, not volumes.</p>
+      <h3>Contributor membership</h3>
+      <p>Contributor-parent membership gives clear-text visibility wherever the member already has
+        read access in core or IDP. In dev, contributors may include pipeline service principals
+        and developers. In test, UAT and prod, each domain has one pipeline service principal as
+        contributor; humans and consuming service principals use reader and viewer groups instead.
+        Object ownership stays with the service principal.</p>
+      <p>Automation-wsadmin membership also bypasses ABAC; human users-wsadmin membership bypasses
+        classification row filters only. Membership of these groups must be tightly controlled.
+        Humans needing unmasked data in higher environments join the matching viewer group in
+        addition to a reader role.</p>
+      <h3>Not active yet</h3>
+      <ul>
+        <li>The combined silver-and-gold <code>reader</code> group has no attached grant policy.</li>
+        <li>The row-scope filter is defined but commented out while awaiting additive row filters.</li>
+      </ul>
+    </section>
+    <footer>Offline companion to <code>access-resolution.md</code>. Keep both versions in sync.</footer>
+  </main>
+</body>
+</html>

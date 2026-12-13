@@ -1,0 +1,6 @@
+PROD:
+  hdfs_source_path: '/data/prod/gi/analytics/gvoc/mart/p_gi_mrt_svy/csv'
+  local_target_path: '/mqfte_share/prod/gvoc/feeds/output/mcx'
+  meta_path: '/data/prod/gi/analytics/gvoc/aud/p_gi_aud_gvoc/aif_meta'
+  not_loaded_path: '/data/prod/gi/analytics/gvoc/aud/p_gi_aud_gvoc/aif_notloaded'
+  lob: 'gvoc'

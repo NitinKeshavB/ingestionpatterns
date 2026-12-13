@@ -1,0 +1,30 @@
+# Grant-policy quality tier. Used with domain/subdomain tags; grants come later.
+resources:
+  governed_tags:
+    aal_quality_tier:
+      assigners:
+        - OE-AAL-ADPDBX-dev-customer-contributor
+        - OE-AAL-ADPDBX-dev-distribution-contributor
+        - OE-AAL-ADPDBX-dev-product-contributor
+        - OE-AAL-ADPDBX-dev-cntrct-uw-contributor
+        - OE-AAL-ADPDBX-dev-claim-contributor
+        - OE-AAL-ADPDBX-dev-billing-payments-contributor
+        - OE-AAL-ADPDBX-dev-reinsurance-contributor
+        - OE-AAL-ADPDBX-dev-finance-contributor
+        - OE-AAL-ADPDBX-dev-investment-contributor
+        - OE-AAL-ADPDBX-dev-marketing-campaign-contributor
+        - OE-AAL-ADPDBX-dev-other-party-contributor
+        - OE-AAL-ADPDBX-dev-corp-gov-risk-legal-contributor
+        - OE-AAL-ADPDBX-dev-employee-contributor
+        - OE-AAL-ADPDBX-dev-sustainability-contributor
+        - OE-AAL-ADPDBX-dev-shr-ref-geo-contributor
+        - OE-AAL-ADPDBX-dev-technology-security-contributor
+        - OE-AAL-ADPDBX-default-dev-users-wsadmin
+        - Allianz Australia_sp-adp-dbx-aal-dev-platform-iac  # TEMPORARY (app id 6121b922-9136-4e93-a060-fbb5dd232279)
+      description: Data quality tier. Used with business domain/subdomain for coarse grants. Default not_defined if unclassified.
+      allowed_values:
+        - raw
+        - bronze
+        - silver
+        - gold
+        - not_defined

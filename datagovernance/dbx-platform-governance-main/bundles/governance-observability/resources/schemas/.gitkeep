@@ -1,0 +1,4 @@
+Define Unity Catalog schema bundle resources here. Verify the catalog, schema name,
+and grants before deploying; avoid creating a schema that is already managed elsewhere.
+See ../../examples/schemas and the Databricks resource reference:
+https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources#schema

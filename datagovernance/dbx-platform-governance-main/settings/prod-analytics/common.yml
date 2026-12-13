@@ -1,0 +1,6 @@
+# Shared abac runtime settings for every catalog in prod-analytics.
+target_schema: aal2_prod_anlx_default.platform_governance
+exclude_tables: governed_tag_assigners,group_assumers
+warehouse_id: ""
+per_catalog_information_schema: true
+warn_on_nonexistent_securables: true

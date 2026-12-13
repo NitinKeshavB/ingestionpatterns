@@ -1,0 +1,15 @@
+flow_type,lob,subject_area,ingestion_type,load_type,destination_type,source_db,source_table,target_table,target_db,lake_db,work_db,select_columns,lake_max_column,where_condition,lake_partitions,partition_deriving_columns,lake_partition_logic,bucket_columns,no_of_buckets,work_partition,work_rank_columns,work_where_condition,storage_type,lake_storage_type,last_value,dq_options,delimiter,split_column,no_of_mappers,exec_mode,include_loaddate
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,F_TIOCTP_CLAIM,f_tioctp_claim,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_ACCIDENT,d_tioctp_accident,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_MASTER_CLAIM,d_tioctp_master_claim,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_CLAIM_STATUS,d_tioctp_claim_status,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_RISK_PROFILE,d_tioctp_risk_profile,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,F_TIOCTP_LIAB_STATUS_HIST,f_tioctp_liab_status_hist,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_LIABILITY_STATUS,d_tioctp_liability_status,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_RECOVERY_STATUS,d_tioctp_recovery_status,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_ACCIDENT_PARTICIPANT,d_tioctp_accident_participant,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_RECOVERY_CODE,d_tioctp_recovery_code,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_RECOVERY_REASON,d_tioctp_recovery_reason,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,F_TIOCTP_RECOVERY_ACTION,f_tioctp_recovery_action,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,F_TIOCTP_INJURY_SELECTION,f_tioctp_injury_selection,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y
+ssaz_hv,gi,ctp,table-based,full,hive-table,SOR_BSMART,D_TIOCTP_INJURY_CODES,d_tioctp_injury_codes,u_gi_stg_cam,u_gi_lak_cam,,,,,,,,,,,,,parquetfile,parquet,,,,,8,spark,Y

@@ -1,0 +1,158 @@
+{
+    "tables": {
+        "meta_data_dag": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_applicationgroups"
+            }
+        },
+        "meta_data_dtr": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_triggers"
+            }
+        },
+        "meta_data_dcm": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_commands"
+            }
+        },
+        "meta_data_dtc": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_triggercommands"
+            }
+        },
+        "meta_data_daata": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_aggregated_trigger_activity"
+            }
+        },
+        "meta_data_das": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_applications"
+            }
+        },
+        "meta_data_dco": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_computers"
+            }
+        },
+        "meta_data_dawa": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_aggregated_website_activity"
+            }
+        },
+        "meta_data_daaa": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_aggregated_app_activity"
+            }
+        },
+        "meta_data_dtl": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_triggerlog"
+            }
+        },
+        "meta_data_dpcl": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "dpa_pclog"
+            }
+        },
+        "dpa_applicationgroups": {
+            "sel_fields": "id,name,productivity,org_id,description,status,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_applicationgroups' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_triggers": {
+            "sel_fields": "id,name,display_name,status,created_employee_id,updated_employee_id,application_id,window_title,org_id,notes,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_triggers' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_commands": {
+            "sel_fields": "id,internal_command,command_description,org_id,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_commands' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_triggercommands": {
+            "sel_fields": "id,trigger_id,cmd_id,command_sequence,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_triggercommands' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_aggregated_trigger_activity": {
+            "sel_fields": "id,utc_day,local_day,employee_id,application_id,application_name,computer_id,computer_name,trigger_id,trigger_name,num_items,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_aggregated_trigger_activity' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_applications": {
+            "sel_fields": "id,name,app_group_id,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_applications' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_computers": {
+            "sel_fields": "id,name,state,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_computers' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_aggregated_website_activity": {
+            "sel_fields": "id,utc_day,local_day,employee_id,application_id,website,computer_id,minutes_logged,productivity,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_aggregated_website_activity' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_aggregated_app_activity": {
+            "sel_fields": "id,utc_day,local_day,employee_id,application_id,application_name,computer_id,computer_name,duration_min,utc_offset,productivity,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_aggregated_app_activity' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_triggerlog": {
+            "sel_fields": "id,year_week,log_time,local_log_time,employee_id,computer_id,application_id,trigger_id,window_title,trigger_value,trigger_version,captured_id,captured_value,captured_status,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_triggerlog' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "dpa_pclog": {
+            "sel_fields": "id,year_week,log_time,local_log_time,employee_id,computer_id,application_id,duration,url_domain,url,window_title,key_presses,mouse_clicks,web_page,productivity,updated_time",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_dpa where tablename='dpa_pclog' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        }
+    }
+}

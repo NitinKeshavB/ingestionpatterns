@@ -1,0 +1,4 @@
+# Add further prod-analytics team catalogs here (one YAML file per catalog).
+# They are included automatically when this workspace job stages configs/resources/catalogs/prod-analytics/.
+resources:
+  catalogs: {}

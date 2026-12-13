@@ -1,0 +1,7 @@
+# Workspace target: prod-analytics. Tag assignments and policies apply under this catalog subtree.
+# TODO: $ref schema definitions and grant/filter/mask policies.
+resources:
+  catalogs:
+    aal2_prod_anlx_default:
+      name: aal2_prod_anlx_default
+      comment: Placeholder catalog for prod-analytics. Attach schemas and policies later.

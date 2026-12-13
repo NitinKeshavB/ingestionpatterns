@@ -1,0 +1,59 @@
+cat_code,event_desc,event_start,event_end
+E44,"WA, SA, VIC & NSW Weather Event",20220801,20220804
+E43,NSW Severe Weather Event,20220701,20220708
+E42,"SE QLD, ACT & Northern NSW Storms",20220327,20220401
+E41,NSW & QLD Weather Events,20220221,20220314
+E40,Victorian Storms,20220127,20220131
+E39,"VIC, NSW & QLD Storms",20220107,20220110
+E38,Coffs Harbour Storm with Hail,20211020,20211020
+E37,"South East Australia Hail and Storms to include SA, VIC, NSW and TAS",20211028,20211031
+E36,"QLD, NSW and VIC Storms and Hail",20211014,20211015
+E35,VIC Earthquake,20210922,20210922
+E34,VIC Storms & Flooding,20210609,20210614
+E33,WA Cyclone Seroja,20210411,20210412
+E32,Northern & Central NSW Storms & Flooding and SE Queensland,20210316,20210409
+E31,Perth Hills Bushfire,20210201,20210207
+E30,New Zealand - Motueka Hail Event,20201226,20201226
+E29,SE QLD Severe Storms weather event,20201031,20201031
+E28,Capricornia Central QLD Severe weather event,20200419,20200419
+E27,COVID-19 (Coronavirus),20200311,20201231
+E26,Tropical Cyclone Damian,20200207,20200212
+E25,Sth East Coast storms & flood,20200204,20200214
+E24,"Qld, NSW, ACT & Vic Storms",20200117,20200121
+E22,"WA, SA, Vic, NSW, Qld Bushfires",20191108,20200131
+E23,QLD Sunshine Coast Hail Storm,20191117,20191117
+E22,"WA, SA, Vic, NSW, Qld Bushfires",20191108,20200131
+E21,NSW RappvilleLong Gully Rd Bushfires,20191008,20191013
+E20,NSWQLD Bushfires,20190905,20190910
+E19,Sydney Storm,20190314,20190314
+E18,Victorian Bushfires,20190303,20190308
+E17,Far North Queensland Monsoon,20190128,20190209
+E16,Sydney Hailstorm,20181220,20181220
+E15,PNG Earthquake,20180226,20180226
+E14,TAS Storm,20180510,20180511
+E13,NSW & Vic Bushfires,20180317,20180319
+E12,"Darwin Cyclone, Northern Territory",20180316,20180318
+E11,Storm & Flood damage in Regional Northern Queensland,20180307,20180314
+E10,"Storm losses in Darwin, Northern Territory",20180125,20180130
+E09,Storm losses in Victoria,20171219,20171220
+E07,Severe Tropical Cyclone Debbie,20170327,20170407
+E06,NSW Storms,20170217,20170219
+E08,SA & Victorian Storms,20161227,20161231
+E05,NZ Earthquakes,20161114,20161114
+E04,"Storm losses in SA, Vic & NSW",20161111,20161112
+E03,Storm and Flood losses in South Australia,20160928,20161005
+E02,Storm and Floods in Regional New South Wales,20160919,20160927
+E01,"Hailstorm in Alice Springs, Northern Territory",20160617,20160617
+C99,East Coast Storms,20160603,20160613
+C98,WA bushfires,20160106,20160110
+C97,Victorian bushfires,20151224,20151228
+C96,Storm Damage in Sydney,20151216,20151216
+C95,South East Queensland Hailstorm,20151129,20151129
+C94,South Australian Bushfires,20151124,20151128
+C93,"Hailstorm, South-East Queensland",20151107,20151107
+C92,"Chinchilla Hailstorm, Queensland",20151028,20151028
+C91,May East Coast Low Storms,20150501,20150504
+C90,Sydney Hailstorm,20150425,20150425
+C89,NSW Storms,20150419,20150425
+C88,"Cyclone Marcia, Queensland",20150220,20150227
+C87,South Australian Bushfires,20150102,20150109

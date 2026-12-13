@@ -1,0 +1,11 @@
+PROD:
+  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  ssl_certificate: 'dpwsaprd-corp-aal-au-chain.pem'
+  base_url: 'https://dpwsaprd.corp.aal.au:446/MPGA_IIB_INT/services/salesforce/dbquery/'
+  header: {'Content-Type': 'application/json', 'Authorization': 'Basic aWRwX3dzX3ByZF9zdmM6YW4yTGtzMjtuLGItUCozKmFjMUQ=', 'App-Authorization': 'Basic M01WRzlZNmRfQnRwNHhwNE50cEdzb3NJWlI0WFRDVGlxNHRVVk9fNlJrbkxJQ1AwaU93d3NlNl9ISkIyWXQ4dUlzd3djejN3dXFvTGEwV0REdXFpejpBNUE4REQyOUZBRURCQjJCODU5QTI4NzkwQjQ2RUY5OEEzNjQ2QjM5RTRGRTQwMUVCQzJDOUZCMEJDMjVERkY3'}
+  db:
+    p_gi_stg_salesforce: '/data/prod/gi/staging/retention/stage/p_gi_stg_salesforce'
+    p_gi_lak_salesforce: '/data/prod/gi/storage/retention/lake/p_gi_lak_salesforce'
+    p_gi_hub_salesforce: '/data/prod/gi/storage/retention/hub/p_gi_hub_salesforce'

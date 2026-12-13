@@ -1,0 +1,2 @@
+feed_name,azure_container,blob_source_dir,source_blob_subdir,source_suffix,is_control_file,control_container,control_blob_dir,control_file,is_multi_files,is_timestamp_suffix,timestamp_format,pgp_enabled,target_hdfs_path,expected_file_count,fail_on_mismatch,skip_if_empty
+campaign_inc_recipient_delivery_log,onemcampaignuat,uat/campaign_feed/RecipientDeliveryLogReport,azauRecipientDeliveryLogReport,.csv,N,,,,N,N,%Y%m%d,Y,/data/uat/gi/staging/retention/land/u_gi_land_adb/adobe_inbound/RecipientDeliveryLogReport,1,Y,Y

@@ -1,0 +1,4 @@
+Define dashboard bundle resources here. Export a dashboard definition and update the
+example's file path and warehouse before deploying.
+See ../../examples/dashboards and the Databricks resource reference:
+https://learn.microsoft.com/en-gb/azure/databricks/dev-tools/bundles/resources#dashboard

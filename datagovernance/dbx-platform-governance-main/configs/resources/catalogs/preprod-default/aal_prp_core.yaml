@@ -1,0 +1,41 @@
+# Workspace target: preprod-default. Instantiates the reusable core-domain model.
+definitions:
+  principals:
+    automation_admin: Data Platform-ADPDBX-OE-AAL2-prp-test-automation-wsadmin
+    users_admin: OE-AAL-ADPDBX-default-prp-users-wsadmin
+    schema_managers:
+      - Data Platform-ADPDBX-OE-AAL2-prp-test-automation-wsadmin
+      - OE-AAL-ADPDBX-default-prp-users-wsadmin
+    source_ingress:
+      - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prp-platform-ingress"
+  policy_functions:
+    pii_mask: aal_prp_core.platform_governance.pii_mask
+    classification_filter: aal_prp_core.platform_governance.classification_filter
+resources:
+  catalogs:
+    aal_prp_core:
+      $ref: $defs/catalogs/core|with_source_systems
+      $vars:
+        env: prp
+      name: aal_prp_core
+      policies:
+        - $ref: $defs/policies/grants|platform|compute_traverse
+          $vars: {env: prp}
+          to: &compute_users
+            - OE-AAL-ADPDBX-prp-ingress
+            - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prp-platform-ingress" # TODO: check without the trailing space
+      schemas:
+        - $ref: $defs/schemas/core|platform_compute
+          $vars: {env: prp}
+          policies:
+            - $ref: $defs/policies/grants|platform|compute_users
+              $vars: {env: prp}
+              to: *compute_users
+            - $ref: $defs/policies/grants|platform|compute_volume_reader
+              $vars: {env: prp}
+              to: *compute_users
+            - $ref: $defs/policies/grants|platform|compute_wsadmin
+              $vars: {env: prp}
+              to:
+                - OE-AAL-ADPDBX-default-prp-users-wsadmin
+                - Data Platform-ADPDBX-OE-AAL2-prp-test-automation-wsadmin

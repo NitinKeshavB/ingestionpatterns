@@ -1,0 +1,12 @@
+# Deployer principals are supplied by each environment's core catalog resource.
+definitions:
+  policies:
+    grants|platform|governance_deployer:
+      $vars:
+        env:
+      name: grant_${env}_platform_governance_deployer
+      comment: ALL PRIVILEGES on platform_governance for the deployer in ${env}.
+      type: grant
+      privileges:
+        - all_privileges
+      to: []

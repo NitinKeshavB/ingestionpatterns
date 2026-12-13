@@ -1,0 +1,3 @@
+{
+"dac_product_group":["sls_ofr_shrt_nm string", "insr_prod_shrt_nm string", "sls_ofr_shrt_nm_desc string", "product_name string", "distribution_channel string", "distribution_channel_detail string", "vehicle_sum_insured_basis string", "dac_source string"]
+}

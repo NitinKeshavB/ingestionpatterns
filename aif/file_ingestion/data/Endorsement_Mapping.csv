@@ -1,0 +1,43 @@
+Company,ENDORSEMENT_CODE,ENDT_CODE_DESC
+1,C76,Car Rental Option
+1,M13,Windscreen Protection
+1,S18,Tools of Trade Cover
+1,M76,Named Driver Option 
+1,M74,Theft of vehicle excess (commonly $2000)
+1,M75,Under 25 driver exclusion (no cover for drivers under the age of 25)
+1,FUS,Fusion Cover (Caravan only)
+1,A10,Removal of Choice of Repairer and Genuine Parts Guarantee (Alphera policies only)
+1,TRI,Removal of Excess for Tyre Claims
+1,HAD,Hail Damage Exclusion
+1,RDC,Rent Default Claim Endorsement Code *for Landlord claims only
+1,BRG,Theft and Burglary Excess (commonly $500)
+1,MC7,Removal of Basic Excess for Headlight Claims
+1,MC3,Unamed Rider Option
+1,MC1,Car Rental Following an Accident
+1,MC4,Riding Gear Coverage $1000
+1,MC5,Riding Gear Coverage $2500
+1,MC6,Riding Gear Coverage $5000
+1,M74,Theft of motorcycle excess (commonly $2000)
+1,M75,Under 25 rider exclusion (no cover for riders under the age of 25)
+1,L86,Maximum NCB for life of policy.
+1,N84,Removal of basic excess for all claims.
+1,EH9,Emergency Home Assist
+6,C76,Car Rental Option
+6,W14,Windscreen Protection
+6,S18,Tools of Trade Cover
+6,P57,Star Rating Protection
+6,P50,Free Star Rating Protection (CRS 1 or 2 only)
+6,M76,Named Driver Option
+6,M75,Under 25 driver exclusion (no cover for drivers under the age of 25)
+6,M74,Theft of vehicle excess (commonly $2000)
+6,FUS,Fusion Cover Included (Caravan only)
+6,P51,Strata Title Mortgage Protection
+6,BRG,Theft & Burglary Excess
+6,R77,Restricted Driver Option
+6,S82,Safe driver discount has been granted
+6,N84,Removal of basic excess for all claims
+6,L86,Maximum NCB for life of policy
+6,S82,Safe driver discount has been granted
+6,RS9,Allianz Roadside Assistance (for the life of the policy *Can only be added if a retention offer is available in OMNIA.
+6,RDC,Rent Default Claim Endorsement Code *for Landlord claims only
+6,HLT,Heritage Listed Property*added by Safire but not relevant to cover (can remove)

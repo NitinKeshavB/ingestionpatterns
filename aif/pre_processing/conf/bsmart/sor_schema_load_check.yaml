@@ -1,0 +1,45 @@
+# Configuration for SOR Schema Load Check
+# Checks PROCESSING_FLAG in CTL_JOB_RUN for a given CTL_DESC source
+
+# Database connection settings per environment
+database:
+  dev:
+    db_host: 'AALSQUPDC030A.corp.aal.au'
+    db_port: 51001
+    db_name: 'Assurance_Zone'
+    db_user: 'svc_wclake'
+    driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+    conn_parameters: 'integratedSecurity=true;domain=corp.aal.au;authenticationScheme=NTLM;trustServerCertificate=true;'
+    credential_file: 'jceks://hdfs/data/shared/dev/wc/wc_dl_db.password.jceks'
+    db_pwd: 'wc_dl_db.password.alias'
+  qa:
+    db_host: 'AALSQUPDC030A.corp.aal.au'
+    db_port: 51001
+    db_name: 'Assurance_Zone'
+    db_user: 'svc_wclake'
+    driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+    conn_parameters: 'integratedSecurity=true;domain=corp.aal.au;authenticationScheme=NTLM;trustServerCertificate=true;'
+    credential_file: 'jceks://hdfs/data/shared/qa/wc/wc_dl_db.password.jceks'
+    db_pwd: 'wc_dl_db.password.alias'
+  uat:
+    db_host: 'AALSQUPDC030A.corp.aal.au'
+    db_port: 51001
+    db_name: 'Assurance_Zone'
+    db_user: 'svc_wclake'
+    driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+    conn_parameters: 'integratedSecurity=true;domain=corp.aal.au;authenticationScheme=NTLM;trustServerCertificate=true;'
+    credential_file: 'jceks://hdfs/data/shared/uat/wc/wc_dl_db.password.jceks'
+    db_pwd: 'wc_dl_db.password.alias'
+  prod:
+    db_host: 'AALSQPPDC030A.corp.aal.au'
+    db_port: 51001
+    db_name: 'Assurance_Zone'
+    db_user: 'svc_wclake'
+    driver: 'com.microsoft.sqlserver.jdbc.SQLServerDriver'
+    conn_parameters: 'integratedSecurity=true;domain=corp.aal.au;authenticationScheme=NTLM;trustServerCertificate=true;'
+    credential_file: 'jceks://abfs@storagefs@idpdlprod1.dfs.core.windows.net/data/shared/prod/wc/wc_dl_db.password.jceks'
+    db_pwd: 'wc_dl_db.password.alias'
+
+# Suffix appended to the source argument to form CTL_DESC value
+# e.g., source=PICS => CTL_DESC=PICS_PUB
+ctl_desc_suffix: '_PUB'

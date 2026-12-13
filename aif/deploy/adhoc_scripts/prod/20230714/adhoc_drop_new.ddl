@@ -1,0 +1,12 @@
+DROP TABLE IF exists  %(STG_DWH_DB_NAME)s.dbadm_potmtrn05_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.dbadm_potmtrn05_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.dbadm_potmtrn05_20230318;
+DROP TABLE IF exists  %(STG_DWH_DB_NAME)s.dbadm_potmtrn25_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.dbadm_potmtrn25_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.dbadm_potmtrn25_20230318;
+DROP TABLE IF exists  %(STG_DWH_DB_NAME)s.direct_potmtrn05_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.direct_potmtrn05_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.direct_potmtrn05_20230318;
+DROP TABLE IF exists  %(STG_DWH_DB_NAME)s.direct_potmtrn25_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.direct_potmtrn25_new;
+DROP TABLE IF exists  %(LAK_DWH_DB_NAME)s.direct_potmtrn25_20230318;

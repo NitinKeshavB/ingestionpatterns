@@ -1,0 +1,2 @@
+Create tests/unit and add pytest unit tests named test_*.py there.
+See the pytest documentation: https://docs.pytest.org/

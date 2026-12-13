@@ -1,0 +1,15 @@
+QA:
+  db_user: 'hdpaifwd'
+  credential_file: 'jceks://hdfs/data/shared/qa/gi/cdp_dl_db2.password.jceks'
+  db_pwd: 'cdp_dl_db2.password.alias'
+  driver: 'com.ibm.db2.jcc.DB2Driver'
+  db_host: 'aaldbupdc040'
+  port: '50301'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    q_gi_stg_acms: '/data/qa/gi/staging/retention/stage/q_gi_stg_acms'
+    q_gi_lak_acms: '/data/qa/gi/storage/retention/lake/q_gi_stg_acms'

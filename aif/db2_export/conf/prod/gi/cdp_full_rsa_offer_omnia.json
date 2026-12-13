@@ -1,0 +1,9 @@
+{
+	"abs_policy_offers": {
+				"primary_key" : "POLICY_NUMBER",
+				"access_groups": ["APPAAL","APPAALP","DB2LAAL","DB2LAALP","DB2LTCS","DWHUSER","PPI202"],
+				"index_cols" : [],
+				"not_null_cols" : ["POLICY_NUMBER"],
+				"columns_list" : ["POLICY_NUMBER VARCHAR(255)", "OFFER_STATUS VARCHAR(255)"]
+		}
+}

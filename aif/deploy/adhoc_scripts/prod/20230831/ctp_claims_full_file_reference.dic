@@ -1,0 +1,4 @@
+{
+"pi_ctp_sa_org_hierarchy.":["scheme string","active_flg string","first_name string","last_name string","full_name string","cc_code string","lan_id string","polisy_id string","role_title string","desk_phone_no string","mobile_no string","availability_note string","team_id string","team_name string","leader_name string","leader_lan_id string"],
+"pi_ctp_qld_org_hierarchy.":["scheme string","active_flg string","first_name string","last_name string","full_name string","cc_code string","lan_id string","polisy_id string","role_title string","desk_phone_no string","mobile_no string","availability_note string","team_id string","team_name string","leader_name string","leader_lan_id string"]
+}

@@ -1,0 +1,74 @@
+name: Deploy governance bundle
+
+run-name: Deploy governance bundle to ${{ inputs.target_environment }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_environment:
+        description: Target GitHub environment
+        required: true
+        type: choice
+        options:
+          - dev
+          - test-default
+          - uat-default
+          - preprod-default
+          - prod-default
+          # - prod-analytics # TODO: add once the bundle target is available.
+        default: dev
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: deploy-governance-bundle-${{ inputs.target_environment }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy governance bundle (${{ inputs.target_environment }})
+    runs-on: adp-runner-small
+    environment: ${{ inputs.target_environment }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: bundles/governance-observability
+    env:
+      DATABRICKS_AUTH_TYPE: github-oidc-azure
+      DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
+      ARM_CLIENT_ID: ${{ secrets.ARM_CLIENT_ID }}
+      ARM_TENANT_ID: ${{ secrets.ARM_TENANT_ID }}
+      TARGET_ENVIRONMENT: ${{ inputs.target_environment }}
+      BUNDLE_TARGET: ${{ fromJSON('{"dev":"dev","test-default":"test","uat-default":"uat","preprod-default":"preprod","prod-default":"prod"}')[inputs.target_environment] }}
+    steps:
+      - name: Check out governance bundle
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Databricks CLI
+        uses: databricks/setup-cli@main
+        with:
+          version: 1.26.0
+
+      - name: Check environment settings
+        run: |
+          for name in DATABRICKS_HOST ARM_CLIENT_ID ARM_TENANT_ID; do
+            if [[ -z "${!name}" ]]; then
+              echo "::error::Configure DATABRICKS_HOST as a variable, and ARM_CLIENT_ID and ARM_TENANT_ID as secrets in the $TARGET_ENVIRONMENT GitHub environment."
+              exit 1
+            fi
+          done
+          if [[ -z "$BUNDLE_TARGET" ]]; then
+            echo "::error::No bundle target configured for '$TARGET_ENVIRONMENT'."
+            exit 1
+          fi
+
+      - name: Validate governance bundle
+        run: databricks bundle validate --strict -t "$BUNDLE_TARGET"
+
+      - name: Deploy governance bundle
+        run: databricks bundle deploy -t "$BUNDLE_TARGET" --auto-approve

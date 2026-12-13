@@ -1,0 +1,44 @@
+# Tier schema templates. Each extends core|domain_layer (name, aal_quality_tier
+# tag) and stacks the schema-driven role grants on top.
+# The tag-driven readers (catalog level, aal_core.yml) match aal_quality_tier + aal_business_domain.
+#
+#   template              roles granted on the schema (schema name, no tag match)
+#   core|domain_silver    contributor-write, silver-reader
+#   core|domain_gold      contributor-write, gold-reader
+#
+# Instantiated per business domain by definitions/catalogs/aal_core.yml
+# (generated) with env / domain_slug / domain_grp_slug / domain_name / schema_comment. quality_tier is
+# fixed per template and forwarded to the base and to the grant policies.
+definitions:
+  schemas:
+    core|domain_silver:
+      $ref: $defs/schemas/core|domain_layer
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_value:
+        domain_name:
+        schema_comment:
+        quality_tier: silver
+      policies:
+        - $ref: $defs/policies/grants|domain|contributor-write
+          $vars: {env: '${env}', domain_slug: '${domain_slug}', domain_grp_slug: '${domain_grp_slug}', quality_tier: '${quality_tier}'}
+        - $ref: $defs/policies/grants|domain|reader
+          $vars: {env: '${env}', domain_slug: '${domain_slug}', domain_grp_slug: '${domain_grp_slug}', domain_name: '${domain_name}', quality_tier: '${quality_tier}'}
+
+    core|domain_gold:
+      $ref: $defs/schemas/core|domain_layer
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_value:
+        domain_name:
+        schema_comment:
+        quality_tier: gold
+      policies:
+        - $ref: $defs/policies/grants|domain|contributor-write
+          $vars: {env: '${env}', domain_slug: '${domain_slug}', domain_grp_slug: '${domain_grp_slug}', quality_tier: '${quality_tier}'}
+        - $ref: $defs/policies/grants|domain|reader
+          $vars: {env: '${env}', domain_slug: '${domain_slug}', domain_grp_slug: '${domain_grp_slug}', domain_name: '${domain_name}', quality_tier: '${quality_tier}'}

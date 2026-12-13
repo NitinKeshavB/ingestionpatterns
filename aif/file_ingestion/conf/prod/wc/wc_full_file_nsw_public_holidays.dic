@@ -1,0 +1,6 @@
+{
+"nsw_public_holidays.csv": [
+	"holiday_date STRING",
+	"holiday_name STRING"
+  ]
+}

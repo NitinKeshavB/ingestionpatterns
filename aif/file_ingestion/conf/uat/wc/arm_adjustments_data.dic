@@ -1,0 +1,3 @@
+{
+"wc_triangles_adjustments_": ["reporting_date DATE","accident_period STRING","development_period STRING","sum_metric DECIMAL(38|5)","triangle_table STRING","triangle_period STRING","valuation_subclass STRING","modelling_segment STRING"]
+}

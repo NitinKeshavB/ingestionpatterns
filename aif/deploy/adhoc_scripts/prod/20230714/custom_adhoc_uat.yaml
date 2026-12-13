@@ -1,0 +1,16 @@
+POTMTRN05_ADHOC:
+    UAT:
+        CONFIG_FILE: 'custom_cdc.dic'
+        SOURCE_DB_LAK_DWH: 'u_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'u_gi_lak_dwh'
+        TARGET_TBL: 'potmtrn05'
+POTMTRN25_ADHOC:
+    UAT:
+        CONFIG_FILE: 'custom_cdc.dic'
+        SOURCE_DB_LAK_DWH: 'u_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'u_gi_lak_dwh'
+        TARGET_TBL: 'potmtrn25'

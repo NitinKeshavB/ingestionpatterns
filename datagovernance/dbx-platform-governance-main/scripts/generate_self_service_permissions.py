@@ -1,0 +1,207 @@
+"""Generate catalog-level permission files for the self-service repository.
+
+These files are NOT consumed by uc-declarative-abac. They list, per catalog,
+every principal that this repo's grant policies give access to somewhere in
+that catalog, and grant each of them USE_CATALOG + BROWSE at catalog level, in
+the self-service repository format:
+
+    self_service:
+      permissions:
+        <catalog>:
+          object_type: catalog
+          object_name: <catalog>
+          grants:
+            - principal: <principal>
+              privileges: [USE_CATALOG, BROWSE]
+
+Principals come from compiling each workspace's grant policies exactly as a
+deploy would. While a policy is still disabled (`to: []`), the intended GIAM
+groups documented in its commented `# to:` block are used instead and marked
+`# pending` in the output. Mask/filter principals are ignored: they do not
+confer access, and `account users` must not receive catalog BROWSE.
+
+Output layout (one file per catalog):
+    self-service/aal2/100-permissions-catalog-<catalog>.yaml  (test-uat, prod-analytics)
+    self-service/aal/100-permissions-catalog-<catalog>.yaml   (all other workspaces)
+
+Usage:
+    python scripts/generate_self_service_permissions.py          # write files
+    python scripts/generate_self_service_permissions.py --check  # fail if stale
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+import tempfile
+from collections import defaultdict
+from pathlib import Path
+
+import yaml
+
+from uc_abac_config import stage_workspace_config
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+CONFIGS_ROOT = REPO_ROOT / "configs"
+GRANTS_DIR = CONFIGS_ROOT / "definitions" / "policies" / "grants"
+OUTPUT_ROOT = REPO_ROOT / "self-service"
+FILE_PREFIX = "100-permissions-catalog-"
+PRIVILEGES = ("USE_CATALOG", "BROWSE")
+
+AAL2_WORKSPACES = {"test-uat", "prod-analytics"}
+SKIPPED_WORKSPACES = {"governed-tags"}
+
+_POLICY_KEY = re.compile(r"^    (grants\|[^:\s]+):\s*$")
+_COMMENTED_TO = re.compile(r"^\s*# to:\s*$")
+_COMMENTED_PRINCIPAL = re.compile(r"^\s*#\s+- (.+?)\s*$")
+
+
+def pending_principals() -> dict[str, list[str]]:
+    """Map grant policy key -> principals listed in its commented `# to:` block."""
+    pending: dict[str, list[str]] = {}
+    for path in sorted(GRANTS_DIR.glob("*.y*ml")):
+        key = None
+        lines = path.read_text(encoding="utf-8").splitlines()
+        for index, line in enumerate(lines):
+            if match := _POLICY_KEY.match(line):
+                key = match.group(1)
+            elif key and _COMMENTED_TO.match(line):
+                principals = []
+                for follow in lines[index + 1 :]:
+                    principal = _COMMENTED_PRINCIPAL.match(follow)
+                    if not principal:
+                        break
+                    principals.append(principal.group(1))
+                if principals:
+                    pending[key] = principals
+    return pending
+
+
+def catalog_principals(
+    workspace_key: str, pending: dict[str, list[str]]
+) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
+    """Return (all principals, active principals) per catalog for a workspace.
+
+    Active principals come from the configs as-is; the full set also includes
+    pending principals injected into disabled grant policies.
+    """
+    config = stage_workspace_config(workspace_key)
+    active = _compile_principals(config)
+
+    for key, policy in (config.get("definitions", {}).get("policies") or {}).items():
+        if key in pending and not policy.get("to"):
+            policy["to"] = list(pending[key])
+    return _compile_principals(config), active
+
+
+def _compile_principals(config: dict) -> dict[str, set[str]]:
+    from abac.logger import ChangeLogger
+    from abac.validator.loader import load_config
+    from abac.resources.privileges.compiler import compile_desired_privileges
+    from abac.resources.tags.compiler import compile_desired_tags
+
+    config_dir = Path(tempfile.mkdtemp(prefix="self-service-"))
+    (config_dir / "workspace.yaml").write_text(
+        yaml.safe_dump(config, sort_keys=False), encoding="utf-8"
+    )
+    resources = load_config(config_dir)
+    change_logger = ChangeLogger(dry_run=True)
+    tags = compile_desired_tags(resources, set(), change_logger)
+    privileges = compile_desired_privileges(
+        resources, tags, {tag.tag_name for tag in tags}, change_logger
+    )
+
+    principals: dict[str, set[str]] = {name: set() for name in resources.catalogs}
+    for privilege in privileges:
+        catalog = privilege.securable_full_name.split(".", 1)[0]
+        principals.setdefault(catalog, set()).add(privilege.principal.name)
+    return principals
+
+
+def _scalar(value: str) -> str:
+    return yaml.safe_dump(value, default_flow_style=True).strip().removesuffix("...").strip()
+
+
+def render(catalog: str, workspace_key: str, principals: set[str], active: set[str]) -> str:
+    lines = [
+        "# Generated by scripts/generate_self_service_permissions.py — do not edit.",
+        f"# Source workspace: {workspace_key}. Catalog-level USE_CATALOG + BROWSE for",
+        "# every principal granted access inside this catalog by the governance configs.",
+        "# `# pending` = GIAM group not yet enabled in the configs (`to: []`).",
+        "self_service:",
+        "  permissions:",
+        f"    {catalog}:",
+        "      object_type: catalog",
+        f"      object_name: {catalog}",
+    ]
+    if not principals:
+        lines.append("      grants: []")
+        return "\n".join(lines) + "\n"
+    lines.append("      grants:")
+    for principal in sorted(principals, key=str.lower):
+        suffix = "" if principal in active else "  # pending"
+        lines.append(f"        - principal: {_scalar(principal)}{suffix}")
+        lines.append("          privileges:")
+        lines.extend(f"            - {privilege}" for privilege in PRIVILEGES)
+    return "\n".join(lines) + "\n"
+
+
+def build() -> dict[Path, str]:
+    pending = pending_principals()
+    outputs: dict[Path, str] = {}
+    workspaces = sorted(
+        path.name
+        for path in (CONFIGS_ROOT / "resources" / "catalogs").iterdir()
+        if path.is_dir() and path.name not in SKIPPED_WORKSPACES
+    )
+    owners: dict[str, str] = {}
+    for workspace_key in workspaces:
+        group = "aal2" if workspace_key in AAL2_WORKSPACES else "aal"
+        principals, active = catalog_principals(workspace_key, pending)
+        for catalog in sorted(principals):
+            if catalog in owners:
+                raise SystemExit(
+                    f"Catalog {catalog} is defined by both {owners[catalog]} and {workspace_key}"
+                )
+            owners[catalog] = workspace_key
+            path = OUTPUT_ROOT / group / f"{FILE_PREFIX}{catalog}.yaml"
+            outputs[path] = render(
+                catalog, workspace_key, principals[catalog], active.get(catalog, set())
+            )
+    return outputs
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--check", action="store_true", help="Exit non-zero if generated files are stale."
+    )
+    args = parser.parse_args()
+
+    outputs = build()
+    existing = set(OUTPUT_ROOT.glob(f"*/{FILE_PREFIX}*.yaml"))
+    stale = sorted(existing - set(outputs))
+    changed = sorted(
+        path
+        for path, content in outputs.items()
+        if not path.exists() or path.read_text(encoding="utf-8") != content
+    )
+
+    if args.check:
+        for path in changed + stale:
+            print(f"out of date: {path.relative_to(REPO_ROOT)}")
+        raise SystemExit(1 if changed or stale else 0)
+
+    for path in stale:
+        path.unlink()
+        print(f"removed {path.relative_to(REPO_ROOT)}")
+    for path in changed:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(outputs[path], encoding="utf-8")
+        print(f"wrote   {path.relative_to(REPO_ROOT)}")
+    print(f"{len(outputs)} catalog permission files ({len(changed)} updated, {len(stale)} removed)")
+
+
+if __name__ == "__main__":
+    main()

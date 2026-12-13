@@ -1,0 +1,669 @@
+lan_id,name,team_leader,role,fte,primary_skill,site,period,emp_id,polisy_id,start_date,avaya_login_id,consultant_primary_skill_group,team_name,team_nature,tl_site,tl_name,tl_emp,wfp_map,nr_group,global_id,termination_flag
+DDDD,New Recruits 4,Sukumaran,TL,1.0,DirectTL,Trivandrum,2301,44444,DDDD,2023-01-01,4444444,Team Leader,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,,,44444444,N
+G300,Joffy Johnson,Balan,CSS,1.0,Direct,Trivandrum,2301,76715,JJIJ,2021-10-11,4416198,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+IAAF,Amanda Fischle,Hogan,CSS,1.0,SAS,Work From Home - QLD,2301,71409,Y102,2019-03-18,4411945,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10804981,N
+IADE,Antonio Echeverria Eljach,Botelho,CSS,1.0,Westpac,Office Westpac,2301,76952,AA31,2021-11-29,4419120,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15042812,N
+IADJ,Amy Johnston,Mansfield,CSS,0.87,WCTP,Work From Home - QLD,2301,72012,M561,2019-07-29,4411991,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,15009447,N
+IAGF,Amanda Forbes,Sherrington,CSS,1.0,FI & Dealer,Adelaide,2301,58843,T620,2018-03-15,4412946,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,10803974,N
+IAOO,Adam Olivari,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - SA,2301,58130,L730,2017-08-28,4412923,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10803701,N
+IAOU,Abhay Unnikrishnan,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,80035,AV13,2022-11-14,4417368,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+IAQS,Ashim Sinha,Watkins,CSS,1.0,RM - Green,Work From Home - QLD,2301,54368,A741,2015-05-18,4411596,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10801557,N
+IARU,Abu Sadat Mohammad I Uddin,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79240,AQ16,2022-08-08,4419235,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+IASO,Abhi Ohri,Miners,CSS,1.0,Direct,Adelaide,2301,56802,W924,2016-10-10,4412848,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,10801587,N
+IASU,Ajay Uppal,Woods,CSS,1.0,DirectNR,Adelaide,2301,78682,AN60,2022-06-20,4414246,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+IBAG,Bohdana Gibson,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79783,AT26,2022-11-07,4419262,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,Y
+IBEP,Benitta Paul,Philip,CSS,1.0,Direct,Trivandrum,2301,77393,AD93,2022-01-17,4417226,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+IBHD,Benjamin Dawes,Douglas,CSS,1.0,WebSupport,Adelaide,2301,73999,M917,2020-08-31,4414081,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,15023448,N
+IBKH,Banchy Howells,Pickering,CSS,1.0,FI Sales & Service,Queen St,2301,74165,J961,2020-10-12,4413094,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,15025007,N
+IBLG,Bianca Gaul,Kalliontzis,CSS,1.0,RPT S&R,Work From Home - QLD,2301,71659,M513,2019-05-20,4411972,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,PB200519,15007421,N
+IBLK,Brie Keir,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,75091,G100,2021-03-15,4413129,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,PB150321,15030275,N
+IBMH,Brooke Hunt,Pickering,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,73153,J766,2020-03-09,4413013,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PB090320,15017088,N
+IBNC,Bianca Crabb,Andrews,TL,1.0,Allianz Partner AcademyTL,Work From Home - SA,2301,56449,W819,2016-08-01,4412822,Team Leader,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,,,10801524,N
+IBTY,Beema Yoosuf,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79918,AU05,2022-11-14,4417325,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+IBUE,Belinda Evans,Douglas,CSS,1.0,WebSupport,Queen St,2301,74641,Q028,2021-01-18,4413108,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,PB180121,15028305,N
+IBXZ,Beth Zinnack,O'Reilly,CSS,0.67,FI Sales & Service,Work From Home - QLD,2301,54223,A655,2015-04-20,4411582,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10801282,N
+ICBA,Craig Askin,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79211,AQ11,2022-08-08,4419239,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+ICBF,Chelsea Finlayson,Mansfield,CSS,1.0,WCTPNR,Adelaide,2301,78917,AO35,2022-07-11,4414266,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+ICCA,Connor Arthur,Ney,CSS,1.0,FI & DealerNR,Queen St,2301,79177,AP91,2022-08-08,4413292,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,0,N
+ICGJ,Cole Jefferson-Reynolds,Ferris,CSS,1.0,ABS Direct,Work From Home - QLD,2301,72973,J739,2020-02-10,4412055,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,OB100220,15015961,N
+ICHH,Crystal Holliday,Hogan,CSS,1.0,SAS,Work From Home - SA,2301,56982,T290,2016-11-21,4412867,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10803359,N
+ICJA,Courteney Ashton,Stevens,CSS,1.0,Life,Queen St,2301,76628,Y968,2021-10-18,4413165,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,DB181021,0,N
+ICJO,Charles Oliver,Collins,CSS,1.0,Westpac,Office Westpac,2301,75690,Y629,2021-07-01,4419056,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10841057,N
+ICKG,Charmaine Garcia,Copeland,CSS,1.0,SBD Sales,Work From Home - QLD,2301,59376,L942,2018-07-16,4411892,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10804231,N
+ICKT,Conrad Tran,O'Reilly,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,58729,T601,2018-02-12,4411845,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10803925,N
+ICLB,Chris Berryman,Copeland,CSS,1.0,SBD Sales,Work From Home - QLD,2301,56971,W988,2016-11-21,4411749,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10802834,N
+ICMW,Cathie Woods,Reid,TL,0.8,DirectTL,Adelaide,2301,57345,J108,2017-07-20,4412897,Team Leader,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,,,0,Y
+ICQB,Christian Bandick,Rowse,CSS,1.0,RPT S&R,Adelaide,2301,55380,H182,2015-11-23,4412764,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10803317,N
+ICRP,Cameron Pickering,Andrews,TL,1.0,FI Sales & ServiceTL,Queen St,2301,57076,J028,2017-02-27,4411786,Team Leader,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,,,10802339,N
+ICRW,Cameron Wilde-McInnes,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,56482,H637,2016-08-15,4412832,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10802857,N
+ICST,Tino Calabrese,Woods,CSS,1.0,Direct,Adelaide,2301,55435,T027,2015-11-23,4412770,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,10801059,N
+ICTW,Catherine Wright,Poulton,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,55213,H076,2015-10-19,4412750,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,10802685,N
+ICVY,Christie Yohannan,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,74596,Q018,2021-01-04,4416136,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+IDBK,Deepak Krishnan,Thomas,CSS,1.0,eSupport,Trivandrum,2301,74652,Q034,2021-01-04,4416149,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+IDBS,Dan Stanford,O'Reilly,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,58844,T621,2018-03-19,4412955,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10803973,N
+IDEH,Danielle Hogan,Zammit,TL,1.0,SASTL,Adelaide,2301,71697,Y168,2019-05-27,4414004,Team Leader,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,,DA270519,15007749,N
+IDEW,Dylan Williams,Greatbanks,CSS,1.0,ABS Direct,Work From Home - SA,2301,71707,Y171,2019-05-27,4414001,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,DA270519,15007751,N
+IDJG,Dannie George,Sathianandan,TL,1.0,ABS DirectTL,Trivandrum,2301,59215,M239,2018-05-30,4416091,Team Leader,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,,,0,N
+IDJH,Dylan Hogben,Poulton,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,58861,L887,2018-03-19,4412954,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,10803984,Y
+IDKT,Donny Trench,Mansfield,CSS,1.0,WCTP,Queen St,2301,76762,Y980,2021-11-15,4413176,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,15041677,N
+IDMN,Deepthi Narayan,Woods,CSS,0.6,Direct,Work From Home - SA,2301,74668,Q038,2021-01-04,4414120,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,DA040121,15028108,N
+IDUS,Debbie Stevens,Greenwood,TL,1.0,LifeTL,Queen St,2301,54726,A858,2019-10-14,4412014,Team Leader,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,,,10803398,N
+IEAL,Elaine Lancaster,Mulraney,CSS,0.6,FI & Dealer,Work From Home - SA,2301,55098,V237,2015-09-14,4412422,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,10800410,N
+IEAQ,Emily Quinn,Botelho,CSS,1.0,Westpac,Office Westpac,2301,75696,N224,2021-07-01,4419050,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,10841099,N
+IEBL,Emily Leach,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79181,AQ04,2022-08-08,4419243,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+IEFG,Erin Gratzis,Woods,CSS,1.0,Direct,Adelaide,2301,77330,AD48,2022-01-17,4414223,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+IEGW,Emma Wilson,Kalliontzis,CSS,1.0,RPT S&R,Work From Home - QLD,2301,73162,T986,2020-03-09,4413011,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,PB090320,15017024,N
+IELD,Ebonee Deakes,Mansfield,CSS,1.0,WCTP,Queen St,2301,71574,J549,2019-05-01,4411957,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,DB010519,15006947,N
+IEMP,Emil Philip,Sukumaran,TL,1.0,DirectTL,Trivandrum,2301,72890,M698,2019-12-01,4416129,Team Leader,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,,,0,N
+IENT,Ana Tau'a'alo,Miners,CSS,1.0,DirectNR,Queen St,2301,59731,L977,2022-08-27,4410061,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,10804414,N
+IEQJ,Eapen John,S,CSS,1.0,DirectNR,Trivandrum,2301,79428,AR58,2022-08-26,4417315,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+IESD,Ebony Dayman,Mulraney,CSS,0.6,FI & Dealer,Work From Home - SA,2301,56884,W957,2016-11-07,4412861,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,10802157,N
+IETE,Eric Edwards,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80184,AW03,2022-12-12,4417380,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+IETT,Emma Tojnar,Stevens,CSS,1.0,Life,Work From Home - WA,2301,55555,H263,2020-12-01,4411670,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,,10801240,N
+IEXX,Elizabeth Xavier,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,57539,H831,2017-05-15,4416012,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+IEZT,Elli Telford,Poulton,CSS,0.55,FI Sales & Service,Work From Home - SA,2301,53916,L474,2015-02-23,4412692,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,10800834,N
+IFRS,Francis Sunil,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79468,AR67,2022-08-26,4417317,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+IFTR,Francis RS,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79373,AR36,2022-08-26,4417304,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+IFYJ,Fathima Jahfar,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,74599,Q020,2021-01-04,4416139,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+IGAK,Gourish Krishnan,Sathianandan,TL,1.0,DirectTL,Trivandrum,2301,57545,T427,2017-05-15,4416002,Team Leader,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,,,0,N
+IGCP,Ganesh Prakash,Sukumaran,TL,1.0,ABS DirectTL,Trivandrum,2301,78822,AN76,2022-07-11,4417271,Team Leader,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,,,0,N
+IGFP,Gananath Pillai,Thomas,CSS,1.0,eSupport,Trivandrum,2301,77346,AD60,2022-01-05,4416213,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+IGFR,Gil Rivera,Homann,CSS,1.0,FI & Dealer,Queen St,2301,77742,AG17,2022-03-07,4413227,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+IGFT,Gina Thomas,Balan,CSS,1.0,Direct,Trivandrum,2301,77746,AG22,2022-03-07,4417239,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+IGGL,Kevin Li,Woods,CSS,1.0,Direct,Adelaide,2301,78281,AK63,2022-05-09,4413262,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+IGIP,Giuseppe Pitasi,Woods,CSS,1.0,Direct,Adelaide,2301,73985,Y485,2020-08-31,4414079,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,15023490,N
+IGJL,Gaylene Lloyd,Bowcock,CSS,1.0,Westpac,Office Westpac,2301,77529,AE70,2022-02-21,4419160,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+IGQM,Gene Molineux,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,55400,H191,2015-11-23,4412767,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10800783,N
+IGRO,Garrett O'Reilly,Andrews,TL,1.0,FI Sales & ServiceTL,Adelaide,2301,76531,G285,2021-09-27,4414177,Team Leader,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,,PA270921,15038973,N
+IGUV,Geetha Vijayakumari,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,73027,M706,2020-01-13,4416132,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+IGXN,Gemma Nelson,Wratten,CSS,0.8,ABS Direct,Work From Home - QLD,2301,55707,J435,2021-10-08,4411905,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,,10800475,N
+IGYW,Gail Wilkie,O'Reilly,CSS,0.8,FI Sales & Service,Work From Home - QLD,2301,55201,H063,2015-10-12,4411633,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10800748,N
+IGZJ,George Jacob,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,57540,H832,2017-05-15,4416003,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+IHBP,Heleena Prakash,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,59750,M387,2018-10-29,4416104,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+IHHB,Hitesh Bhalla,Collins,CSS,1.0,WestpacNR,Contracting Agency Westpac,2301,78745,AN45,2022-06-20,4419215,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,0,N
+IHHP,Manie Patel,Pickering,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,74962,Q078,2021-02-15,4413121,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,15029221,N
+IHJK,Harpreet Kaur,Botelho,CSS,1.0,Westpac,Office Westpac,2301,76989,AA50,2021-11-29,4419126,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15042883,N
+IHJP,Hasnain Nazimhusein Patel,Poulton,CSS,1.0,FI Sales & Service,Adelaide,2301,73885,Y457,2020-08-10,4414066,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,PB100820,15022695,N
+IHMJ,Hari Jaya,George,CSS,1.0,ABS Direct,Trivandrum,2301,74601,Q022,2021-01-04,4416141,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+IHNB,Harikrishnan BS,George,CSS,1.0,ABS Direct,Trivandrum,2301,75513,G164,2021-05-03,4416186,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+IHOL,Helena Law,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,77542,AF18,2022-02-28,4413218,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+IHRW,Helen Walker,Greatbanks,CSS,1.0,ABS Direct,Adelaide,2301,71073,J470,2019-01-14,4412989,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,10804779,N
+IHZQ,Huma Qaiyum,Bates,CSS,1.0,RPT S&R,Office Westpac,2301,74725,G046,2021-01-18,4414135,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,DA180121 - Night Group,15028427,N
+IILM,Immanuel Morais,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79924,AU36,2022-11-14,4417330,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+IIQM,Irfan Moidu,Sukumaran,TL,1.0,ABS DirectTL,Trivandrum,2301,74763,ODEF,2021-01-04,4416153,Team Leader,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,,,0,N
+IIRR,Ivana Radmanovic,Miners,CSS,0.8,DirectNR,Queen St,2301,78698,AN10,2022-06-20,4414247,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,15057688,N
+IITH,Ifrah Hasan,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79586,AS24,2022-09-19,4419248,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+IIZN,Bella Newman,Homann,CSS,1.0,FI & Dealer,Queen St,2301,77850,AH45,2022-03-28,4413236,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+IJAK,Julie Kershaw,Miners,CSS,0.6,Direct,Work From Home - SA,2301,71692,J573,2019-05-27,4414007,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,DA270519,15007743,N
+IJER,Jessica Rappard,Miners,CSS,1.0,Direct,Work From Home - QLD,2301,72427,Y257,2019-10-14,4412012,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,DB141019,15012375,N
+IJHA,Jenny Archer,Watkins,CSS,1.0,RM - Green,Work From Home - QLD,2301,58723,L856,2018-02-12,4411848,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10803921,N
+IJHC,Jaysen Carr,Hogan,CSS,1.0,SAS,Work From Home - SA,2301,56192,H504,2016-06-06,4411709,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10800512,N
+IJJZ,Jennyfer Zareena,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79955,AU52,2022-11-14,4417352,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+IJRZ,Joseph Zacate,Keleher,CSS,1.0,Westpac,Office Westpac,2301,74415,M973,2020-11-16,4414104,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,DA161120,15026661,N
+IJSF,Julie Fox,Bates,CSS,0.76,RPT S&R,Work From Home - QLD,2301,55196,H057,2015-10-19,4412748,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,10801620,N
+IKAR,Komala Ravinathan,Collins,CSS,1.0,Westpac,Office Westpac,2301,77308,AD42,2022-01-10,4419129,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,15044894,N
+IKBJ,Krishnapriya JR,Balan,CSS,1.0,Direct,Trivandrum,2301,77302,AD25,2022-01-05,4416204,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+IKBS,Kirsty Toole,Miners,CSS,1.0,Direct,Work From Home - SA,2301,58012,T539,2017-07-24,4412911,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,10803655,N
+IKDJ,Khush Judge,Pickering,CSS,1.0,FI Sales & Service,Queen St,2301,75639,Q162,2021-05-24,4413155,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PB240521,0,N
+IKKA,Kara Appleton,Claughton,CSS,1.0,Customer Solutions Team,Queen St,2301,73909,N048,2020-08-17,4413050,Customer Solutions Team,Team 38,Michelle Claughton - Customer Solutions TeamTL,Work From Home - SA,Michelle Claughton,46699,Customer Solutions Team,DB170820,15023018,N
+IKYJ,Kim Johansson,Mansfield,CSS,1.0,WCTP,Queen St,2301,56871,W947,2016-11-07,4411744,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,10800461,N
+ILBG,Leilani Griffin,Mansfield,CSS,1.0,WCTP,Queen St,2301,76868,D061,2021-11-15,4413174,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,15042040,N
+ILCN,Simba Nunda,Miners,CSS,1.0,DirectNR,Queen St,2301,78944,AO46,2022-07-11,4411966,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,0,N
+ILDG,Luke Geros,Stevens,CSS,1.0,Life,Queen St,2301,76636,D019,2021-10-18,4413168,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,DB181021,0,N
+ILDP,Liz Polisi,Bates,CSS,1.0,RPT S&R,Queen St,2301,74206,M949,2020-10-12,4413085,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,PB121020,15025223,N
+ILHK,Laithen Kennaway,Sharp,CSS,1.0,FI & DealerNR,Queen St,2301,79645,AS52,2022-10-04,4413306,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+ILHN,Laha Ntizorenganya,Woods,CSS,1.0,Direct,Adelaide,2301,77078,AB75,2022-01-17,4414211,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+ILJC,Lynette Chakiris,Homann,CSS,1.0,FI & Dealer,Adelaide,2301,58654,M089,2018-02-05,4412933,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,10803884,N
+ILOG,Lana Greatbanks,Hale,TL,1.0,ABS DirectTL,Adelaide,2301,73354,M755,2020-03-30,4414044,Team Leader,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,,DA300320,15018221,N
+ILOK,Lisa Keleher,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,75649,Y612,2021-07-01,4419091,Team Leader,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,,,10840953,N
+ILTI,Lucia Irera,Bowcock,CSS,0.6,Westpac,Office Westpac,2301,77818,AH24,2022-03-15,4419177,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+ILVR,Liz Rosas,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,55138,A984,2015-09-14,4412737,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10800463,N
+ILWT,Luke Tranter,Wratten,CSS,0.88,ABS Direct,Work From Home - QLD,2301,54384,A751,2015-05-18,4411594,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,,10800069,N
+IMCC,Marie Caddies,Hale,TL,1.0,WCTPTL,Adelaide,2301,56807,W925,2016-10-10,4412853,Team Leader,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,,,10800684,N
+IMFH,Michaela Hague,Mulraney,CSS,0.6,FI & Dealer,Work From Home - SA,2301,58011,T538,2017-07-24,4412912,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,10803658,N
+IMMH,Matt Hughes,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,56477,H633,2016-08-15,4412828,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10800094,N
+IMNT,Monique Temby,Mulraney,CSS,1.0,FI & Dealer,Work From Home - SA,2301,56804,T228,2016-10-10,4412854,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,10801893,N
+IMQO,Mustafa Osman,Bates,CSS,1.0,RPT S&R,Queen St,2301,59274,M266,2018-06-25,4411875,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,10804178,N
+IMRL,Michael Latham,Miners,CSS,0.8,Direct,Work From Home - QLD,2301,54983,A928,2015-08-17,4411613,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,10802049,N
+INBH,Nathan Harvey,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,78444,AL42,2022-05-30,4413274,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+INBR,Nicole Reeves,Woods,CSS,1.0,DirectNR,Adelaide,2301,78716,AN21,2022-06-20,4414249,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,15057596,N
+INBW,Nathan Whyte,Keleher,CSS,1.0,Westpac,Office Westpac,2301,76770,Y983,2021-10-25,4419116,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,15041140,N
+INCC,Nathan Caddies,Woods,CSS,1.0,Direct,Adelaide,2301,77086,AB72,2022-01-17,4414214,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+INCG,Neelima GP,George,CSS,1.0,ABS Direct,Trivandrum,2301,75302,N178,2021-04-06,4416164,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+INDD,Naz Dogulu,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79893,AT67,2022-11-07,4414270,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+INDP,Nikki Pritchard,Dale,CSS,0.6,Westpac,Office Westpac,2301,75703,N221,2021-07-01,4419043,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,10841114,N
+INFR,Neelia Rozairo,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,75431,G263,2021-07-01,4419109,Team Leader,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,,,10841013,N
+INGD,Nathalie Donohoe,Ney,CSS,1.0,FI & DealerNR,Queen St,2301,78938,AO42,2022-07-11,4411965,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,0,N
+INHC,Nazareth Chisholm,Anagnou,CSS,1.0,Westpac,Office Westpac,2301,75647,Y609,2021-07-01,4419093,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10840947,N
+INHR,Namitha Raghavan,Sudevan,CSS,1.0,Direct,Trivandrum,2301,74759,Q065,2021-01-12,4416150,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+ININ,Nikitha Nandagiri,Moss,CSS,1.0,Westpac,Office Westpac,2301,78100,AJ35,2022-04-11,4419196,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+INIS,Noel Jose Skariah,Philip,CSS,1.0,Direct,Trivandrum,2301,57609,H849,2017-05-15,4416006,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,Y
+INKS,Naveen Subran,Sudevan,CSS,1.0,Direct,Trivandrum,2301,57606,T436,2017-05-15,4416025,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+INLS,Nidhin Sudharmani,Thomas,CSS,1.0,eSupport,Trivandrum,2301,57561,H836,2017-05-15,4416034,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+INUD,Nina Devan,Thomas,CSS,1.0,eSupport,Trivandrum,2301,57703,H879,2017-05-15,4416000,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+INVH,Neve Herrigan,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,56969,W987,2016-11-21,4411757,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10801985,Y
+INVN,Nithin Narayan,Balan,CSS,1.0,Direct,Trivandrum,2301,57608,T443,2017-05-15,4416020,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+INXX,Nikhila Xavier,George,CSS,1.0,ABS DirectNR,Trivandrum,2301,78824,AN77,2022-07-11,4417291,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+IOYD,Orion Dias,Ney,CSS,1.0,FI & Dealer,Work From Home - QLD,2301,55586,H273,2016-01-11,4411672,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,10800098,N
+IOYG,Olly Gaskell-Curry,Mansfield,CSS,1.0,WCTPNR,Adelaide,2301,78936,AO40,2022-07-11,4414260,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+IPCR,Peter Rowe,Anagnou,CSS,1.0,Westpac,Office Westpac,2301,75705,Q173,2021-07-01,4419041,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10841115,N
+IPEP,Pearl Pijo,Collins,CSS,1.0,Westpac,Office Westpac,2301,75029,Q094,2021-02-22,4414159,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,DA220221,15029638,N
+IPER,Panchami Raj,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78826,AO14,2022-07-11,4417275,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+IPET,Puneet Kumar Tripathi,Rozairo,CSS,1.0,Westpac,Office Westpac,2301,77367,AD86,2022-01-18,4419155,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+IPFD,Praveen Durai,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,74602,Q023,2021-01-04,4416142,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+IPGP,Praveena Prathapan,Balan,CSS,1.0,Direct,Trivandrum,2301,74649,Q033,2021-01-04,4416147,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+IPIJ,P Archana Jegan,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78825,AO13,2022-07-11,4417274,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+IPJK,Prasanth Koshy,Thomas,CSS,1.0,eSupport,Trivandrum,2301,59901,Y035,2018-10-17,4440900,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+IPKN,Premraj Nair,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,59294,M279,2018-07-09,4416096,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+IPLL,Peter Lalor,Ney,CSS,1.0,FI & DealerNR,Queen St,2301,79207,AQ15,2022-08-08,4413290,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,0,N
+IPNB,Preethi Balan,Sukumaran,TL,1.0,DirectTL,Trivandrum,2301,59491,M324,2018-08-06,4417229,Team Leader,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,,,0,N
+IPRC,Peter Conlon,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - QLD,2301,57243,J068,2017-01-30,4411771,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10800405,N
+IPSW,Patrick Watkins,Bradbrook,TL,1.0,RMTL,Queen St,2301,71486,Y117,2019-04-01,4411954,Team Leader,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,,,10805012,N
+IPTR,Praveen Raj,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,71414,T758,2019-03-07,4416108,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+IQXJ,Qasim Jalal,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79899,AT70,2022-11-07,4414273,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+IRBV,Roshan.S VR,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80194,AW30,2022-12-12,4417387,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+IREV,Rochelle Vidler,Stevens,CSS,1.0,Life,Queen St,2301,76623,Y962,2021-10-18,4413169,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,DB181021,0,N
+IRHC,Richard Crombie,Mulraney,CSS,1.0,FI & Dealer,Adelaide,2301,56983,T291,2016-11-21,4412866,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,10800554,N
+IRIF,Rodney Ferris,Hale,TL,1.0,ABS DirectTL,Queen St,2301,79300,AR31,2022-09-05,4411748,Team Leader,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,,,0,N
+IRJJ,Reuben Jacob,Sudevan,CSS,1.0,Direct,Trivandrum,2301,71034,M438,2021-01-04,4416155,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+IRJR,Rozy Ram,Copeland,CSS,0.6,SBD Sales,Work From Home - QLD,2301,59275,M267,2018-06-25,4411876,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10804177,N
+IRQJ,Radica Jeftimoska,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,77731,AG18,2022-03-07,4413220,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+IRSM,Rachel Magnusson,Hogan,CSS,0.75,SAS,Adelaide,2301,55558,T045,2016-01-11,4412777,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10803353,N
+ISBA,Scott Albion,Claughton,CSS,1.0,Customer Solutions Team,Work From Home - QLD,2301,59843,T706,2018-11-05,4411924,Customer Solutions Team,Team 38,Michelle Claughton - Customer Solutions TeamTL,Work From Home - SA,Michelle Claughton,46699,Customer Solutions Team,,10804510,N
+ISDE,SugaPriya Elanselian,Sudevan,CSS,1.0,Direct,Trivandrum,2301,77740,AG11,2022-03-07,4417241,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+ISDO,Sonida Orm,Botelho,CSS,1.0,Westpac,Office Westpac,2301,75682,Y624,2021-07-01,4419062,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,10841049,N
+ISFC,Saket Chugh,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,56286,T131,2016-06-22,4412811,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10802907,N
+ISTC,Steph Cannavo,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,54052,A609,2015-03-10,4412705,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10800406,N
+ITAL,Tamari Lutu,Caddies,CSS,1.0,WCTP,Office Sydney,2301,73070,J848,2022-02-21,4414225,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+ITAR,Tracy Rosenzweig,Watkins,CSS,1.0,RM - Amber,Work From Home - SA,2301,55097,L652,2015-09-14,4412731,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10801861,N
+ITCH,Tom Howard,Collins,CSS,0.8,Westpac,Office Westpac,2301,75692,N213,2021-07-01,4419054,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10841066,N
+ITDR,Tommy Rose,Stevens,CSS,1.0,Life,Queen St,2301,75582,Y604,2021-05-24,4413156,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,PB240521,0,N
+ITEA,Theo Antoniou,Mansfield,CSS,1.0,WCTP,Adelaide,2301,74991,Q088,2021-02-22,4414151,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,DA220221,15029407,N
+ITEM,Tarlia Martin,Hogan,CSS,1.0,SAS,Work From Home - QLD,2301,71576,J551,2019-05-01,4411959,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,DB010519,15006886,N
+ITHN,Tessa Ney,West,TL,1.0,FI & DealerTL,Queen St,2301,73864,J938,2020-08-17,4413056,Team Leader,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,,DB170820,15022998,N
+ITJT,Tammara Tchorz,Caddies,CSS,1.0,WCTP,Adelaide,2301,58263,L768,2017-10-03,4412929,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10803755,N
+ITNW,Tristan Wratten,Reid,TL,1.0,ABS DirectTL,Queen St,2301,57333,T377,2017-02-27,4411787,Team Leader,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,,,10803418,N
+ITPE,Taylor Ellis,Poulton,CSS,1.0,FI Sales & Service,Adelaide,2301,76871,D062,2021-11-08,4414190,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,PA081121,0,N
+IUNN,Unnikrishnan Nair,Thomas,CSS,1.0,eSupport,Trivandrum,2301,72690,M655,2019-10-03,4416058,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+IUXC,Usman Chaudhry,Keleher,CSS,1.0,Westpac,Office Westpac,2301,75651,Y614,2021-07-01,4419089,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,10840961,N
+IVAM,Vishnu Mohan,George,CSS,1.0,ABS DirectNR,Trivandrum,2301,78855,AN84,2022-07-11,4417284,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+IVBC,Veena Chandran,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79958,AU53,2022-11-14,4417353,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+IVDC,Vishnu C V,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79361,AR21,2022-08-26,4417297,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+IVEB,Vineeth Balakrishnan,Sukumaran,TL,1.0,FI & DealerTL,Trivandrum,2301,79868,AT64,2022-11-01,4417320,Team Leader,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,,,0,N
+IVEM,Vishnu MJ,Philip,CSS,1.0,Direct,Trivandrum,2301,77741,AG12,2022-03-07,4417240,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+IVFS,Vanessa Standring,Douglas,CSS,1.0,WebSupport,Queen St,2301,73919,Y466,2020-08-17,4413057,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,DB170820,15023002,N
+IVIB,Vishak Balagopal,Philip,CSS,1.0,Direct,Trivandrum,2301,77397,AD96,2022-01-17,4417223,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+IVJV,Vinaya Vijayan,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79959,AU59,2022-11-14,4417354,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+IVKD,Vicki De Leiuen,Woods,CSS,1.0,DirectNR,Adelaide,2301,78733,AN34,2022-06-20,4414250,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,15057604,N
+IVKV,Vrinda Vineeth,S,CSS,1.0,DirectNR,Trivandrum,2301,79467,AR66,2022-08-26,4417316,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+IVLA,Vivek Aggarwal,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79562,AS14,2022-09-19,4419252,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+IVLP,Vijesh Poovancheri,Balan,CSS,1.0,Direct,Trivandrum,2301,76719,Q300,2021-10-11,4416194,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+IVML,Vyshnavi L R,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79363,AR25,2022-08-26,4417301,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+IVMV,Vishal Vijay VJ,George,CSS,1.0,ABS DirectNR,Trivandrum,2301,78854,AN83,2022-07-11,4417282,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+IVNV,Vasu Vasdev,Ferris,CSS,1.0,ABS DirectNR,Adelaide,2301,78726,AN26,2022-06-20,4414243,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,,0,N
+IVOV,Vineetha V,Sudevan,CSS,1.0,Direct,Trivandrum,2301,77477,AG71,2022-01-19,4417234,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+IVPV,Valenitina Vakauku,Bowcock,CSS,1.0,Westpac,Office Westpac,2301,76404,Y901,2021-09-06,4419114,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,15037197,N
+IVQG,Varsha Anilkumar,Philip,CSS,1.0,Direct,Trivandrum,2301,71775,T807,2019-06-17,4416117,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+IVRJ,Vishak Joseph,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79430,AR60,2022-08-26,4417313,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+IVTN,Skylar Andrews,Stevens,CSS,1.0,Life,Queen St,2301,74075,Y500,2020-09-21,4413083,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,PB210920,0,Y
+IVWJ,Viji James,Sudevan,CSS,1.0,Direct,Trivandrum,2301,57614,T438,2017-05-15,4416013,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+IVXU,Vanessa Udoinyang,Mansfield,CSS,1.0,WCTPNR,Queen St,2301,79613,AS36,2022-10-04,4413304,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+IWSM,Wil Mason,Rowse,CSS,1.0,RPT S&R,Office Westpac,2301,76033,N250,2021-07-01,4419030,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10841178,N
+IWWR,Wasu Rathnayake,Caddies,CSS,1.0,WCTP,Adelaide,2301,77622,AF41,2022-02-21,4414230,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+IXYL,Becky Lu,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79842,AT44,2022-11-07,4414274,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+IYVN,Yugesh Nair,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80176,AW11,2022-12-12,4417376,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+IYWK,Yvette Kretschmer,Douglas,CSS,1.0,Westpac,Office Westpac,2301,75419,Y895,2021-07-01,4419111,Westpac,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,Westpac,,0,N
+IYWL,Tamyra Lin,Kalliontzis,CSS,1.0,RPT S&R,Adelaide,2301,74667,Q037,2021-01-04,4414119,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,DA040121,15028107,N
+IYXC,Yingshi Chen,Watkins,CSS,1.0,RM - Mandarin,Work From Home - QLD,2301,59276,M268,2018-06-25,4411877,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10804176,N
+IZXJ,Zena Jawhari,Caddies,CSS,1.0,WCTP,Adelaide,2301,74223,J974,2020-10-12,4414088,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,15025292,N
+IZZW,Krystal Wu,Bowcock,CSS,1.0,Westpac,Office Westpac,2301,77306,AD32,2022-01-10,4419132,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+JAAJ,Aquin Joseph,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77298,AD39,2022-01-05,4416208,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JAAV,Anil VU,Balan,CSS,1.0,DirectNR,Trivandrum,2301,78600,AM44,2022-06-06,4417249,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+JABJ,Aasha Jacob,Sudevan,CSS,1.0,Direct,Trivandrum,2301,77295,AD36,2022-01-05,4440136,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,Y
+JADG,Arathi Girija,George,CSS,1.0,ABS Direct,Trivandrum,2301,72263,Y232,2019-10-01,4416121,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+JAGA,Amber Mamo,Douglas,CSS,1.0,WebSupport,Adelaide,2301,71055,M465,2019-01-14,4412984,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10804764,N
+JAIC,Akhil Chandran,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,58114,L725,2017-07-31,4416045,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+JAIN,Abhilash Nair,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,77296,AD37,2022-01-05,4416210,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+JAJK,Anantha Krishnan,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,58910,L893,2018-04-09,4416065,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+JAKC,Aron Clampin,Pickering,CSS,0.8,FI Sales & Service,Work From Home - QLD,2301,57521,J152,2017-04-03,4411794,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,10803486,N
+JAKD,Aiden Dsilva,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,59924,M302,2018-07-09,4416094,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+JAKT,Arun Thomas,Sathianandan,TL,1.0,eSupportTL,Trivandrum,2301,71413,T757,2019-03-07,4416109,Team Leader,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,,,0,N
+JANA,Arun Anil,George,CSS,1.0,ABS Direct,Trivandrum,2301,59325,M303,2018-07-09,4416093,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+JAQA,Alice Alex,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,58773,L867,2018-04-09,4416060,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+JAST,Anandakumar T,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,59073,M204,2018-05-04,4416085,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JATC,Aaron Collins,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,56478,H634,2016-08-15,4412829,Team Leader,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,,,10801119,N
+JATV,Akshay Vinod,George,CSS,1.0,ABS Direct,Trivandrum,2301,74646,Q031,2021-01-04,4416145,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+JBCM,Brendan Mooney,Botelho,CSS,0.68,Westpac,Office Westpac,2301,75668,N211,2021-07-01,4419073,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,10841001,N
+JBDS,Bazma Shaji,Sudevan,CSS,1.0,Direct,Trivandrum,2301,77300,AD23,2022-01-05,4416206,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+JBRB,Ben Brimblecombe,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,78562,AN17,2022-05-30,4413284,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+JCAH,Candice Hagendijk,Mansfield,CSS,1.0,WCTP,Queen St,2301,77440,AE14,2022-02-21,4414226,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+JCAP,Chaitanya Pathare,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79587,AS25,2022-09-19,4419249,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+JCBH,Candy Huynh,Rozairo,CSS,0.6,Westpac,Office Westpac,2301,77335,AD49,2022-01-18,4419153,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,15045508,Y
+JCCP,Cooper Philipson,Homann,CSS,1.0,FI & DealerNR,Queen St,2301,79173,AP98,2022-08-08,4413293,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+JCEH,Christy Howe,Homann,CSS,1.0,FI & Dealer,Adelaide,2301,76840,Y997,2021-11-08,4414194,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,PA081121,0,N
+JCFS,Carli Sherrington,West,TL,1.0,FI & DealerTL,Work From Home - QLD,2301,73180,J774,2020-03-09,4413012,Team Leader,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,,PB090320,15017026,N
+JCJP,Courtney Press,Pickering,CSS,1.0,FI Sales & Service,Adelaide,2301,76848,Y999,2021-11-08,4414195,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PA081121,0,N
+JCLT,Charit Tissera,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79599,AS28,2022-09-19,4419251,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+JCMP,Carmela Pullan,Copeland,CSS,1.0,SBD Sales,Queen St,2301,75679,Y620,2021-05-24,4413159,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,PB240521,0,N
+JCPP,Christine Powell,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,75093,G101,2021-03-15,4413128,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,PB150321,15030474,N
+JCQG,Cindy Gerhardt,Miners,CSS,1.0,Direct,Queen St,2301,78283,AK67,2022-05-09,4413256,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,0,N
+JCZD,Chris Dawes,Douglas,CSS,1.0,SoMe,Work From Home - QLD,2301,46022,9147,2008-01-29,4411108,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802840,N
+JDAS,Domenique Spadavecchia,Douglas,CSS,0.8,Westpac,Office Westpac,2301,75644,Y606,2021-07-01,4419096,Westpac,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,Westpac,,10840940,N
+JDBB,David Buettel,Ferris,CSS,1.0,ABS Direct,Queen St,2301,73650,Y415,2020-06-29,4413039,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,DB290620,15020916,N
+JDCS,Daniel Stringer,Wratten,CSS,1.0,ABS Direct,Adelaide,2301,74989,Q087,2021-02-22,4414150,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,DA220221,15029359,N
+JDEC,Declan Champion,Ney,CSS,1.0,FI & Dealer,Queen St,2301,77879,AI01,2022-03-28,4413241,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,0,Y
+JDGP,Dilshan Perera,Homann,CSS,1.0,FI & Dealer,Queen St,2301,77744,AG21,2022-03-07,4413229,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+JDHL,Dhilip Lean,Sudevan,CSS,1.0,DirectNR,Trivandrum,2301,78607,AM50,2022-06-06,4417258,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+JDMP,Daniel Plews,Collins,CSS,1.0,Westpac,Office Westpac,2301,75369,Q234,2021-07-01,4419015,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10840957,N
+JDPM,David Macmichael,Caddies,CSS,1.0,WCTP,Adelaide,2301,58670,J311,2018-02-05,4412938,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10803892,N
+JDQK,Dhanush Krishna.P,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79919,AU06,2022-11-14,4417323,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+JDQL,David Law,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,75507,Q151,2021-05-24,4413152,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,PB240521,0,N
+JDSA,Deahne Alekna,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79260,AQ82,2022-08-08,4419245,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+JDSH,David Huggins,Anagnou,CSS,1.0,Westpac,Office Westpac,2301,75669,N212,2021-07-01,4419072,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10841008,N
+JDTH,Daniel Henderson,O'Reilly,CSS,1.0,FI Sales & Service,Queen St,2301,75202,Q111,2021-04-19,4413143,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,PB190421,0,N
+JDUH,Drew Hoggarth,Ney,CSS,1.0,FI & Dealer,Queen St,2301,74976,G078,2021-02-15,4413117,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,15029270,N
+JDVB,Dione Baker,Stevens,CSS,1.0,Life,Adelaide,2301,58653,M088,2018-02-05,4412945,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,,10803885,N
+JDVK,Devu Krishna,Philip,CSS,1.0,Direct,Trivandrum,2301,77343,AD57,2022-01-05,4416216,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JDYF,Danni Fulcher,Rozairo,CSS,1.0,WestpacNR,Office Westpac,2301,78812,AN91,2022-07-04,4419230,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+JEJM,Ebony Mango,Woods,CSS,1.0,DirectNR,Adelaide,2301,78945,AO47,2022-07-11,4414070,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+JEPB,Ernest Bantigue,Keleher,CSS,1.0,Westpac,Office Westpac,2301,77144,AC16,2022-01-18,4419148,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,15043957,N
+JEQB,Ellouise Bordignon,Keleher,CSS,1.0,Westpac,Office Westpac,2301,77140,AD63,2022-01-18,4419147,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,0,N
+JESD,Emily Dennis,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79880,AT57,2022-11-07,4419258,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+JEVW,Edwin Watson,Keleher,CSS,1.0,Westpac,Office Westpac,2301,77798,AH37,2022-03-15,4419188,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,0,N
+JEWD,Elliot Douglas,Greenwood,TL,1.0,WebsupportTL,Queen St,2301,76669,Y976,2021-10-18,4413171,Team Leader,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,,DB181021,0,N
+JEWP,Elizabeth Paulson,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79922,AU07,2022-11-14,4417329,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+JGVB,Georgia Bolton,Bowcock,CSS,1.0,WestpacNR,Office Westpac,2301,79883,AT58,2022-11-07,4419257,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+JGVP,Gouri P,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79923,AU08,2022-11-14,4417326,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+JGWM,Godsee Miranda,Philip,CSS,1.0,Direct,Trivandrum,2301,77301,AD24,2022-01-05,4416205,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JGWP,Grace Plowman,Mansfield,CSS,1.0,WCTPNR,Queen St,2301,79620,AS39,2022-10-01,4413303,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+JHYM,Hina Mazhar,Collins,CSS,1.0,Westpac,Office Westpac,2301,75661,N205,2021-07-01,4419079,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10840984,N
+JJBJ,Joel Joseph,Sudevan,CSS,1.0,DirectNR,Trivandrum,2301,78608,AM51,2022-06-06,4417262,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+JJFS,Justin Stewart,Kalliontzis,CSS,1.0,RPT S&R,Work From Home - SA,2301,57132,H711,2017-01-09,4412885,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,,10801175,N
+JJFW,Jamie Willmott,Miners,CSS,1.0,Direct,Work From Home - SA,2301,72510,M620,2019-11-04,4414020,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,PA041119,15012842,N
+JJHJ,Jino Jacob,Miners,CSS,1.0,Direct,Office Darwin,2301,76885,D069,2021-11-15,4418014,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,0,N
+JJKF,Jessica Fielder,Anagnou,CSS,1.0,Westpac,Office Westpac,2301,75653,Y615,2021-07-01,4419087,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10840967,N
+JJMM,Jo Mansfield,Hale,TL,1.0,WCTPTL,Queen St,2301,56873,W949,2016-11-07,4411740,Team Leader,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,,,10803105,N
+JJOK,Jayde Kellaway,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,73989,M913,2020-08-31,4414077,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,15023555,N
+JJPD,Jermane Dale,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,58685,M094,2018-02-05,4412935,Team Leader,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,,,10803905,N
+JJTG,Jennie Greenacre,Pickering,CSS,0.8,FI Sales & Service,Work From Home - QLD,2301,71197,M483,2019-01-21,4411940,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,10804848,N
+JJVA,Joseph Adam,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,71706,Y170,2019-05-27,4414002,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,DA270519,15007736,N
+JJVR,James Ricketts,Douglas,CSS,1.0,CMC,Work From Home - QLD,2301,54159,A647,2015-03-30,4411579,CMC,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,CMC,,10802335,N
+JKCW,Kayla Waugh,Stevens,CSS,1.0,Life,Adelaide,2301,77196,AC56,2022-01-17,4414217,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,,0,N
+JKDH,Kris Homann,West,TL,1.0,FI & DealerTL,Queen St,2301,73637,J894,2020-06-29,4413035,Team Leader,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,,DB290620,15020934,N
+JKDK,Kajal Kumari,Miners,CSS,1.0,Direct,Queen St,2301,78286,AK69,2022-05-09,4413257,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,0,N
+JKIK,KC Kiran,Philip,CSS,1.0,Direct,Trivandrum,2301,77395,AD94,2022-01-17,4417225,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JKOW,Kevin Wong,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,73148,T982,2020-03-09,4413007,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,PB090320,15017087,N
+JKPR,Kaviya R,S,CSS,1.0,DirectNR,Trivandrum,2301,79374,AR37,2022-08-26,4417307,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+JKQD,Krishnakumar Dhahan,Balan,CSS,1.0,Direct,Trivandrum,2301,75515,G166,2021-05-03,4416184,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+JKRC,Kim Comino,Kalliontzis,CSS,1.0,RPT S&R,Queen St,2301,71977,T838,2019-07-29,4411985,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,PB290719,15009138,N
+JKUJ,Kripa Jiji,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,80041,AV16,2022-11-14,4417367,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+JKVJ,Kristijan Jeftimoski,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79771,AT25,2022-11-07,4419263,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+JKVR,Kristom Robert,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77747,AG23,2022-03-07,4417236,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JKWL,Kira Ladhams,Poulton,CSS,1.0,FI Sales & Service,Queen St,2301,75024,N114,2021-02-22,4414156,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,PA150321,15029633,N
+JKZJ,Kiran JS,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77396,AD95,2022-01-17,4417224,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JLAC,Lily-Ann Connaughton,Mulraney,CSS,1.0,FI & DealerNR,Queen St,2301,79176,AP99,2022-08-08,4413296,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+JLES,Liam Smith,Anagnou,CSS,0.6,Westpac,Office Westpac,2301,75698,N217,2021-07-01,4419048,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10841102,N
+JLGH,Lachlan Hoy,Woods,CSS,1.0,Direct,Adelaide,2301,77080,AB76,2022-01-17,4414212,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+JLIC,Lav Choudhary,O'Reilly,CSS,1.0,FI Sales & Service,Adelaide,2301,75544,Q155,2021-05-17,4414175,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,PA170521,15032723,N
+JLJB,Lekshmy Boban,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,75300,Q141,2021-04-06,4416166,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JLJW,Lauren-Rachel Wilson,Sherrington,CSS,1.0,FI & DealerNR,Queen St,2301,79638,AS42,2022-10-04,4413307,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+JLKW,Lu Wallis,Mansfield,CSS,1.0,WCTPNR,Queen St,2301,79621,AS53,2022-10-01,4413302,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+JLNW,Liam Weaver,Sagar,CSS,1.0,Customer Solutions Team,Queen St,2301,77895,AI11,2022-03-28,4413242,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,0,N
+JLQH,Lisa Hooper,Sagar,CSS,1.0,Customer Solutions Team,Queen St,2301,75469,G157,2021-05-24,4413151,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,PB240521,0,N
+JLWA,Lee Arnold,Botelho,CSS,1.0,Westpac,Office Westpac,2301,76402,Y899,2021-09-06,4419113,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15037206,N
+JLWH,Lewis Herbert,Kalliontzis,CSS,1.0,RPT S&R,Queen St,2301,74217,Y513,2020-10-12,4413090,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,PB121020,15025338,N
+JLWP,Laura Piovesan,Wratten,CSS,1.0,ABS Direct,Adelaide,2301,74743,G067,2021-01-18,4414142,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,DA180121 - Night Group,15028496,N
+JLYJ,Leah.S Johnson,S,CSS,1.0,DirectNR,Trivandrum,2301,79376,AR39,2022-08-26,4417310,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+JMFD,Linda du Plessis,Ferris,CSS,1.0,ABS Direct,Queen St,2301,71420,Y103,2019-03-18,4411949,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,,10804983,N
+JMMB,Mia Balzan,Sagar,CSS,1.0,Customer Solutions Team,Adelaide,2301,58139,L736,2017-08-28,4412917,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10803705,N
+JMUK,Marcus Kurtin,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,59165,T654,2018-05-28,4412963,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10804126,N
+JNJK,Neenu Kurian,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79941,AU74,2022-11-14,4417343,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+JNKB,AJ Balamurugan,Woods,CSS,1.0,Direct,Adelaide,2301,77030,AA78,2022-01-17,4414219,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+JNNK,CK Charishma Karumanchi,Caddies,CSS,1.0,WCTP,Adelaide,2301,77488,AE49,2022-02-21,4414229,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+JNST,Nikitha Tharian,Philip,CSS,1.0,DirectNR,Trivandrum,2301,78612,AM56,2022-06-06,4417261,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JNTC,Nathan Crow,Mansfield,CSS,1.0,WCTPNR,Adelaide,2301,78956,AO53,2022-07-11,4414259,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+JNVP,Natthawat Phrakhodi,Homann,CSS,1.0,FI & Dealer,Queen St,2301,78563,AM98,2022-05-30,4413283,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+JNWW,Nina Williams-Stromer,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78721,AN24,2022-06-20,4414237,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,0,N
+JNYP,Nathan Pack,Moss,CSS,1.0,Westpac,Office Westpac,2301,77530,AE71,2022-02-21,4419161,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+JPJP,Priyanka Pradeep,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79944,AU79,2022-11-14,4417345,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+JPRK,Padmaja Kumar,George,CSS,1.0,ABS Direct,Trivandrum,2301,75519,Y586,2021-05-03,4416180,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+JPWK,Phoebe Knight,Copeland,CSS,0.6,SBD Sales,Adelaide,2301,73568,M827,2020-06-29,4414054,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,PA290620,15020930,N
+JPYR,Prathibha Rao,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79518,AS12,2022-09-19,4419255,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+JRIG,Rachanaa Gundu,Rozairo,CSS,1.0,WestpacNR,Office Westpac,2301,78821,AN92,2022-07-04,4419223,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+JRJS,Rey Shahu,Greatbanks,CSS,1.0,ABS Direct,Adelaide,2301,71143,J483,2019-01-29,4414279,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,0,N
+JRKA,Reshma.S Anil,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79946,AU82,2022-11-14,4417341,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+JRKM,Ryan Mendoza,O'Reilly,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,71421,Y104,2019-03-18,4411950,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10804993,N
+JRLR,Rijin Raju,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,75307,N179,2021-04-06,4416159,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+JRRG,Rodney Griffin,Collins,CSS,1.0,Westpac,Office Westpac,2301,75691,Y630,2021-07-01,4419055,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10841058,N
+JRSD,Radhika Dutta,Ney,CSS,1.0,FI & Dealer,Queen St,2301,75102,N145,2021-03-15,4413133,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,PB150321,15030325,N
+JRTH,Rhys Harrison,Kalliontzis,CSS,1.0,RPT S&R,Work From Home - QLD,2301,72603,M639,2019-11-25,4412019,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,,15013445,N
+JRVA,Reshma Anthony,Philip,CSS,1.0,Direct,Trivandrum,2301,75308,Q139,2021-04-06,4416158,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JSBL,Sheree Lange,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - SA,2301,74402,M970,2020-11-16,4414114,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,DA161120,15026649,N
+JSDG,Shiv Goyal,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,74204,M946,2020-10-12,4413086,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,PB121020,15025229,Y
+JSDW,Sandra Whitehouse,Bates,CSS,1.0,RPT S&R,Queen St,2301,74108,M928,2020-09-21,4413081,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,PB210920,15024340,N
+JSEJ,Sreejith J S,Sudevan,CSS,1.0,Direct,Trivandrum,2301,76720,Q299,2021-10-11,4416193,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+JSFN,Sugith Nair,Ferris,CSS,1.0,ABS DirectNR,Adelaide,2301,78692,AN58,2022-06-20,4414242,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,,15057210,N
+JSGM,Shane Miners,Reid,TL,1.0,DirectTL,Queen St,2301,56747,W903,2016-10-10,4411732,Team Leader,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,,,10803151,N
+JSGV,Sunny.A V,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79953,AU81,2022-11-14,4417351,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+JSGW,Shennel Webb,Miners,CSS,1.0,Direct,Queen St,2301,72839,M691,2020-01-20,4412041,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,DB200120,15015257,N
+JSHN,Shibina Najeeb,Philip,CSS,1.0,Direct,Trivandrum,2301,77739,AG10,2022-03-07,4417242,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+JSML,Sandra Lilia,Miners,CSS,1.0,Direct,Work From Home - QLD,2301,72388,T882,2019-10-14,4412004,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,DB141019,15011886,N
+JSSC,Sarah Wratten,Greenwood,TL,1.0,Allianz Direct AcademyTL,Queen St,2301,56968,W986,2016-11-21,4411747,Team Leader,Team 41,Sarah Wratten - Allianz Direct AcademyTL,Queen St,Sarah Wratten,56968,,,10803133,N
+JSSV,Surya VS,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77303,AD26,2022-01-05,4416203,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+JSWF,Sharon Fernandes,Miners,CSS,0.8,Direct,Work From Home - SA,2301,72498,M615,2019-11-04,4414022,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,PA041119,15013319,N
+JTGS,Tony Subic,Carnelutti,CSS,1.0,SBD Sales,Adelaide,2301,74969,N107,2021-02-08,4414149,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,DA080221,15029215,N
+JTKW,Thomas Willis,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79847,AT42,2022-11-07,4419261,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+JTNC,Tegan Crick,Sharp,CSS,1.0,FI & Dealer,Work From Home - QLD,2301,77750,AG36,2022-03-07,4413232,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+JTRB,Tahlia Baidengan,Douglas,CSS,1.0,Westpac,Office Westpac,2301,75701,N223,2021-07-01,4419045,Westpac,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,Westpac,,10841106,N
+JTTC,Tamara Cox,Anagnou,CSS,0.63,Westpac,Office Westpac,2301,75640,Q163,2021-07-01,4419099,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10840928,N
+JTVG,Tom Garamy,Woods,CSS,1.0,Direct,Adelaide,2301,77270,AD15,2022-01-17,4414220,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+JTWP,Tanya Pollock,Collins,CSS,1.0,WestpacNR,Contracting Agency Westpac,2301,78749,AN51,2022-06-20,4419222,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,0,N
+JVMS,Vishnu Saraswathy,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79362,AR24,2022-08-26,4417299,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+JVPS,Vyshnavy Sobhan,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78831,AO17,2022-07-11,4417278,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+JVSS,Vineed Sreekumar,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77475,AE37,2022-01-19,4417232,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+KAAT,Acharee Thongwattana,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,77897,AI13,2022-03-28,4413243,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+KACA,Ash Atighi,Carnelutti,CSS,1.0,SBD Sales,Adelaide,2301,75109,Q103,2021-03-15,4414165,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,PA150321,15030366,N
+KADA,Ashleigh Adams,Ferris,CSS,1.0,ABS Direct,Adelaide,2301,75021,N110,2021-02-22,4414153,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,DA220221,15029596,N
+KAET,Thomsm Abraham,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77344,AD56,2022-01-05,4416215,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+KAHK,Andoni Kapolos,Douglas,CSS,1.0,WebSupport,Adelaide,2301,72512,M622,2019-11-04,4414018,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,PA041119,15012914,N
+KAHW,Andrew Watts,Botelho,CSS,1.0,Westpac,Office Westpac,2301,77814,AH06,2022-03-15,4419179,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,0,N
+KAMR,Alexandra Robertson,Sagar,CSS,1.0,Customer Solutions Team,Adelaide,2301,73881,Y455,2020-08-10,4414064,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,PB100820,15022763,N
+KAQJ,Ananthpadmanabhan J,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78820,AN75,2022-07-11,4417270,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+KARP,Alanna Putterill,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,71953,Y202,2019-07-29,4414009,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,PA290719,15009049,N
+KARV,Aswanth VC,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79963,AU77,2022-11-14,4417361,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+KASJ,Athira JM,Philip,CSS,1.0,DirectNR,Trivandrum,2301,78604,AM42,2022-06-06,4417253,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+KASP,Arunraj Pushpangadan,George,CSS,1.0,ABS Direct,Trivandrum,2301,71772,T804,2019-06-17,4416114,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+KAVW,Amy Williams,Watkins,CSS,1.0,RM - Blue,Queen St,2301,73926,J941,2020-08-17,4413045,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,DB170820,15023004,N
+KBOM,Beau Murphy,Kalliontzis,CSS,1.0,RPT S&R,Office Westpac,2301,77808,AH23,2022-03-15,4419176,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,,0,N
+KBQS,Bobby.J Shajy,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80188,AW09,2022-12-12,4417383,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+KBWS,Briannah Schultz,Keleher,CSS,1.0,Westpac,Office Westpac,2301,78364,AL75,2022-05-16,4419206,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,0,N
+KCPB,Chrissy Bellotti,Bowcock,CSS,1.0,Westpac,Office Westpac,2301,76968,AA46,2021-11-29,4419122,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,15042743,N
+KCTC,Cameron Cooper,Greatbanks,CSS,1.0,ABS Direct,Work From Home - SA,2301,74718,G043,2021-01-18,4414133,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,DA180121 - Night Group,15028420,N
+KDDM,Dave Milazzo,Botelho,CSS,1.0,Westpac,Office Westpac,2301,75674,Q169,2021-07-01,4419069,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,10841037,N
+KDIM,Danish Mohammed,Keleher,CSS,1.0,Westpac,Office Westpac,2301,74656,N084,2021-01-18,4414131,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,DA180121,15028317,N
+KDMM,David A Miller,Ferris,CSS,1.0,ABS Direct,Work From Home - SA,2301,73987,Y487,2020-08-31,4414080,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,,15023494,N
+KDRS,Dhana Siraj,Sathianandan,TL,1.0,DirectTL,Trivandrum,2301,76496,Y928,2021-08-16,4416192,Team Leader,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,,,0,N
+KFXB,Faye Baker,Watkins,CSS,1.0,RM - Green,Work From Home - QLD,2301,50701,K630,2011-11-14,4411323,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10803029,N
+KGXG,Greggy Gilgen,Watkins,CSS,1.0,RPT S&R,Work From Home - SA,2301,52113,F556,2013-03-18,4412526,RPT S&R,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,RPT S&R,,10801401,N
+KJCP,JP Picken,Mansfield,CSS,1.0,WCTP,Adelaide,2301,77470,AE40,2022-02-21,4414227,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+KJDG,James.A Gilchrist,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80185,AW04,2022-12-12,4417381,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+KJES,Jayden Schumacher,Copeland,CSS,1.0,SBD Sales,Work From Home - SA,2301,58687,M095,2018-02-05,4412941,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10803906,N
+KJGG,Jake Ginn,Mulraney,CSS,1.0,FI & DealerNR,Queen St,2301,79603,AS34,2022-10-04,4413311,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+KJIC,Jethin Cherian,Stevens,CSS,1.0,Life,Adelaide,2301,72491,J684,2019-11-04,4414023,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,PA041119,15012767,N
+KJIW,Joco Wijaya,Botelho,CSS,1.0,Westpac,Office Westpac,2301,77812,AH05,2022-03-15,4419178,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,0,N
+KJQF,Jacqueline Falani,Bowcock,CSS,1.0,WestpacNR,Office Westpac,2301,79242,AQ25,2022-08-08,4419234,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+KJRG,Justin Galstaun,Bowcock,CSS,1.0,Westpac,Office Westpac,2301,77533,AE73,2022-02-21,4419163,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+KJRJ,Jibira.J J,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80186,AW07,2022-12-12,4417382,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+KJSJ,Joemon J,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80177,AW10,2022-12-12,4417377,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+KKES,Kartika Sharma,Keleher,CSS,1.0,Westpac,Office Westpac,2301,77108,AB85,2022-01-18,4419146,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,15043694,N
+KKIC,Kaelah Curl,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79898,AT69,2022-11-07,4414272,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+KKJS,Kathryn Steed,Botelho,CSS,0.9,Westpac,Office Westpac,2301,76029,N246,2021-07-01,4419034,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15034288,N
+KKVB,Kyra Bacon,Watkins,CSS,1.0,RM - Amber,Work From Home - SA,2301,51272,F234,2012-05-21,4412438,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10803175,N
+KKYK,Keerthi KV,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79375,AR38,2022-08-26,4417306,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+KLTC,Luke Crisp,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79822,AT36,2022-11-07,4414275,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+KLTS,Linden Stewart,Moss,CSS,1.0,Westpac,Office Westpac,2301,78357,AK87,2022-05-16,4419204,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+KLVB,Latika Bisht,Botelho,CSS,1.0,Westpac,Office Westpac,2301,77803,AH22,2022-03-15,4419187,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,0,N
+KLVC,Leanne Carter,O'Reilly,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,53461,A413,2014-08-04,4412663,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10800201,N
+KLWH,Loren Harrison,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79778,AT22,2022-11-07,4414278,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+KMCD,Mouli Das Chanda,Collins,CSS,1.0,Westpac,Office Westpac,2301,75664,N207,2021-07-01,4419077,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10840986,N
+KMCT,Merlin Titus,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80192,AW34,2022-12-12,4417385,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+KMEC,Melissa Conway,Sagar,CSS,1.0,Customer Solutions Team,Adelaide,2301,74954,Q072,2021-02-08,4414147,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,DA080221,15029111,N
+KMFT,Mohan.R Thomas,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79939,AU73,2022-11-14,4417337,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+KMGK,Meera Kumar,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,76716,G301,2021-10-11,4416197,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+KMHR,Milane Roach,Stevens,CSS,1.0,LifeNR,Queen St,2301,78688,AN06,2022-06-20,4414245,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,,15057686,N
+KMIR,Mythily RS,Suresh,CSS,1.0,FI & DealerNR,Trivandrum,2301,78611,AM55,2022-06-06,4417259,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+KMJC,Matt Caputo,Mansfield,CSS,1.0,WCTP,Adelaide,2301,74420,Y546,2020-11-16,4414105,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,DA161120,0,N
+KMJD,Darryl Mathews,Balan,CSS,1.0,Direct,Trivandrum,2301,74597,Q017,2021-01-04,4416137,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+KMLG,Megan Grimes,Collins,CSS,1.0,Westpac,Office Westpac,2301,75657,N201,2021-07-01,4419083,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,10840972,N
+KMLR,Michelle Russell,Woods,CSS,1.0,Direct,Adelaide,2301,78285,AK64,2022-05-09,4413261,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+KMMB,Mim Bleyerveen,Watkins,CSS,1.0,RM - Amber,Adelaide,2301,71708,Y172,2019-05-27,4414000,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,DA270519,15007742,N
+KMPK,Mike Kalliontzis,Bradbrook,TL,1.0,RPT S&RTL,Office Westpac,2301,75366,Q231,2021-07-01,4419012,Team Leader,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,,,10841051,N
+KMQT,Megha Thomas,Thomas,CSS,1.0,eSupport,Trivandrum,2301,77348,AD62,2021-12-23,4416212,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,Y
+KMSR,Mia Radmanovic,Bates,CSS,1.0,RPT S&R,Office Westpac,2301,76990,AA61,2021-11-29,4419127,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,15042882,N
+KMST,Michael Thankan,Thomas,CSS,1.0,eSupport,Trivandrum,2301,58743,L862,2018-02-07,4416056,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+KMVT,Mohammed Thaslim,George,CSS,1.0,ABS Direct,Trivandrum,2301,75301,N177,2021-04-06,4416165,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+KNJM,Neelan Moodley,Rozairo,CSS,1.0,WestpacNR,Contracting Agency Westpac,2301,78750,AN52,2022-06-20,4419219,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+KNMM,Navaneeth MP,Thomas,CSS,1.0,eSupport,Trivandrum,2301,78137,AJ54,2022-02-21,4417248,eSupport,Team 35,Arun Thomas - eSupportTL,Trivandrum,Arun Thomas,71413,eSupport,,0,N
+KNPS,Nikolas Sghirripa,Botelho,CSS,1.0,Westpac,Office Westpac,2301,76039,Q221,2021-07-01,4419025,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,10841186,N
+KNRM,Nestor Marcelo,Botelho,CSS,1.0,Westpac,Office Westpac,2301,76936,AA26,2021-11-29,4419119,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15042425,N
+KNTM,Nithin Mathew,Philip,CSS,1.0,Direct,Trivandrum,2301,76717,Q297,2021-10-11,4416196,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+KPEM,Parvathi.S Mohan,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79943,AU87,2022-11-14,4417348,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+KPLS,Pooja Saravan,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79379,AR41,2022-08-26,4417311,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+KPOS,Prima Sunny,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78828,AO15,2022-07-11,4417277,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+KPPS,Paul Yogaraja Somu,Ferris,CSS,1.0,ABS DirectNR,Adelaide,2301,78717,AN22,2022-06-20,4414238,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,,0,N
+KPQM,Paul Marsden,Keleher,CSS,1.0,Westpac,Office Westpac,2301,77321,AD45,2022-01-10,4419139,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,15045392,N
+KRCC,Remi Cyrildas,S,CSS,1.0,DirectNR,Trivandrum,2301,79380,AR42,2022-08-26,4417309,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+KRDC,Ricky Cook,Mulraney,CSS,1.0,FI & DealerNR,Queen St,2301,79255,AQ76,2022-08-08,4413297,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+KRES,Reshmi Sheela,Sudevan,CSS,1.0,Direct,Trivandrum,2301,75303,Q137,2021-04-06,4416163,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+KRHB,Rini Basu,S,CSS,1.0,DirectNR,Trivandrum,2301,79381,AR43,2022-08-26,4417312,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+KRWR,Remy Raju,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78829,AO16,2022-07-11,4417279,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+KSBR,Shakayla Royce-Haggerston,Woods,CSS,1.0,Direct,Adelaide,2301,77135,AC09,2022-01-17,4414216,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+KSCC,Stephanie Canellis,Ferris,CSS,1.0,ABS Direct,Queen St,2301,72895,T939,2020-01-20,4412044,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,DB200120,15015346,N
+KSER,Shruti Ranade,Dale,CSS,0.6,WestpacNR,Office Westpac,2301,75660,N204,2022-09-05,4419246,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,10840983,N
+KSFB,Sheena Bloomfield,Watkins,CSS,1.0,RM - Blue,Queen St,2301,71422,Y105,2019-03-18,4411951,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10804964,N
+KSFS,Sreejith Sudevan,Sukumaran,TL,1.0,DirectTL,Trivandrum,2301,57611,H851,2017-05-15,4416019,Team Leader,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,,,0,N
+KSIC,Scott Channells,Watkins,CSS,1.0,RM - Blue,Work From Home - QLD,2301,72390,T883,2019-10-14,4412007,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,DB141019,15011889,N
+KSJR,Sanjith Rajesh,Sudevan,CSS,1.0,Direct,Trivandrum,2301,75304,N176,2021-04-06,4416162,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+KSKG,Sakshi Gulati,Pickering,CSS,1.0,FI Sales & Service,Adelaide,2301,76584,Y950,2021-09-27,4414182,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PA270921,15039285,N
+KSLD,Swati Dhol,O'Reilly,CSS,1.0,FI Sales & Service,Adelaide,2301,76570,Y946,2021-09-27,4414179,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,PA270921,15039111,N
+KSLL,Sara Lam,Stevens,CSS,1.0,Life,Queen St,2301,76624,Y963,2021-10-18,4413170,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,DB181021,0,N
+KSMS,Seethal Sagar,Zammit,TL,1.0,Customer Solutions TeamTL,Work From Home - SA,2301,57344,J109,2017-02-20,4412899,Team Leader,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,,,10803422,N
+KSPH,Sharnee Harris-Woods,Carnelutti,CSS,0.8,SBD Sales,Work From Home - SA,2301,72511,M621,2019-11-04,4414019,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,PA041119,15012989,N
+KSQJ,Soja John,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79928,AU41,2022-11-14,4417331,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+KSQL,Sonia Logan-Smith,Sagar,CSS,1.0,Customer Solutions Team,Office Westpac,2301,75654,Y616,2021-07-01,4419086,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10840968,N
+KSRA,Sumeyye Akdeniz,Botelho,CSS,1.0,WestpacNR,Office Westpac,2301,78808,AN90,2022-07-04,4419224,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,0,N
+KSSJ,Samson Johnson,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79357,AR18,2022-08-26,4417293,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+KSST,Sylveline To'o,Poulton,CSS,1.0,FI Sales & Service,Queen St,2301,77878,AH97,2022-03-28,4413240,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,0,N
+KSVG,Sujay Ghorpade,Keleher,CSS,1.0,Westpac,Office Westpac,2301,75704,N225,2021-07-01,4419042,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,10841116,N
+KTDS,Tamara Sharp,West,TL,1.0,FI & DealerTL,Queen St,2301,79878,AT66,2022-11-21,4414267,Team Leader,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,,,0,N
+LABP,Athul PR,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77735,AG38,2022-03-07,4417245,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+LACC,Mandi Schumacher,Hogan,CSS,1.0,SAS,Queen St,2301,73988,Y486,2021-08-17,4413067,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,15023443,N
+LAHG,Azel George,Balan,CSS,1.0,Direct,Trivandrum,2301,76714,G299,2021-10-11,4416199,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+LAHM,Ameer Khan M,Balan,CSS,1.0,Direct,Trivandrum,2301,59642,M363,2018-07-09,4416099,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+LANA,Akhil AL,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,77297,AD38,2022-01-05,4416209,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+LAOC,Anton Caravalho,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,73062,T971,2020-01-13,4410793,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+LARA,Anu Alex,Balan,CSS,1.0,Direct,Trivandrum,2301,76712,G297,2021-10-11,4416201,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+LARP,Anashwara Pillai,Balan,CSS,1.0,Direct,Trivandrum,2301,75294,N170,2021-04-06,4416171,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+LASH,Austen Hocking,Rowse,CSS,1.0,RPT S&R,Adelaide,2301,76547,Q282,2021-09-27,4414183,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,PA270921,15039040,N
+LATP,Anna Polisi,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,74655,N083,2021-01-18,4413112,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,PB180121,15028311,N
+LATR,Ankur Raithatha,Anagnou,CSS,0.91,Westpac,Office Westpac,2301,75672,Q167,2021-07-01,4419071,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,10841017,N
+LAVT,Adam Tregilgas,Poulton,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,54298,A699,2015-05-04,4412710,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,10803300,N
+LAWA,Anthony Anagnou,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,76030,N247,2021-07-01,4419033,Team Leader,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,,,10841176,N
+LCIM,Cameron Marks,Sagar,CSS,1.0,Customer Solutions Team,Office Westpac,2301,75678,Y619,2021-07-01,4419065,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10841046,N
+LCWS,Colin Shannon,Copeland,CSS,1.0,SBD Sales,Work From Home - QLD,2301,50958,K694,2012-02-20,4411344,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10801837,N
+LJDC,Jaz Canino,Ferris,CSS,0.67,ABS Direct,Work From Home - SA,2301,74712,G041,2021-01-18,4414123,ABS Direct,Team 2,Rodney Ferris - ABS DirectTL,Queen St,Rodney Ferris,79300,ABS Direct,DA180121,15028419,N
+LJKL,John Lau,Rozairo,CSS,1.0,Westpac,Office Westpac,2301,78369,AK90,2022-05-16,4419208,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+LJNB,Jas Brar,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,73888,M881,2020-08-10,4414073,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,PB100820,15022713,N
+LJOP,Jess Paulo,Caddies,CSS,1.0,WCTPNR,Adelaide,2301,78922,AO34,2022-07-11,4414261,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,Y
+LJQB,James Bowcock,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,73161,T985,2020-03-09,4413010,Team Leader,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,,PB090320,0,N
+LJUB,Jennie Bishop,Caddies,CSS,0.8,WCTP,Adelaide,2301,52072,F540,2013-03-04,4412523,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10802841,N
+LJYR,Josh Rogerson,Copeland,CSS,1.0,SBD Sales,Work From Home - QLD,2301,48108,R007,2010-02-24,4411196,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10802472,N
+LKCM,Kannan M,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79927,AU40,2022-11-14,4417334,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+LKHM,Kira Montgomery,Mansfield,CSS,1.0,WCTPNR,Queen St,2301,79559,AS10,2022-10-01,4413301,WCTP,Team 26,Jo Mansfield - WCTPTL,Queen St,Jo Mansfield,56873,WCTP,,0,N
+LKRS,Kareena Sabu,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79937,AU70,2022-11-14,4417336,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+LKSS,Kamaljith S,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79926,AU39,2022-11-14,4417328,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+LLTM,Lincoln Mordecai,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78720,AN27,2022-06-20,4414239,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,15057693,N
+LLZK,Leanne Kelso,Poulton,CSS,1.0,FI Sales & Service,Work From Home - SA,2301,53662,A467,2014-10-27,4412677,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,,10802744,N
+LMAD,Manan Dagli,Caddies,CSS,1.0,WCTPNR,Adelaide,2301,78923,AO36,2022-07-11,4414262,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+LMGC,Maddelyn Cooper-Knapton,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,77852,AH48,2022-03-28,4413235,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+LMNH,Michael Houston,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78713,AN19,2022-06-20,4414240,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,15057494,N
+LMOH,Mel Holman,Homann,CSS,1.0,FI & Dealer,Queen St,2301,78510,AM11,2022-05-30,4413278,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+LMQA,MR Arjun,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79938,AU72,2022-11-14,4417342,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+LMRA,Mahee Amarasena,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79897,AT68,2022-11-07,4414271,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+LMSH,Mohammed Hissamuddin,Sherrington,CSS,1.0,FI & Dealer,Queen St,2301,77728,AG14,2022-03-07,4413223,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,0,N
+LMSP,Madhav Potty,Suresh,CSS,1.0,FI & DealerNR,Trivandrum,2301,78609,AM52,2022-06-06,4417255,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+LMWA,Muhammad Aasim,George,CSS,1.0,ABS DirectNR,Trivandrum,2301,78823,AN78,2022-07-11,4417289,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+LMYP,Michelle Claughton,Zammit,TL,0.8,Customer Solutions TeamTL,Work From Home - SA,2301,46699,5009,2008-08-25,4412086,Team Leader,Team 38,Michelle Claughton - Customer Solutions TeamTL,Work From Home - SA,Michelle Claughton,46699,,,10801885,N
+LMZD,Matt Duncombe,Miners,CSS,0.8,DirectNR,Work From Home - QLD,2301,45028,7459,2022-09-30,4417281,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,10801798,N
+LNZR,Nikki Ray,O'Reilly,CSS,0.64,FI Sales & Service,Work From Home - SA,2301,50824,F076,2012-01-16,4412408,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,,10800876,N
+LRCS,Riddhi Shah,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79215,AQ54,2022-08-08,4419237,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,Y
+LREM,Rithik Manoj,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79356,AR19,2022-08-26,4417292,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+LRQS,Roma Shlemon,Botelho,CSS,0.8,Westpac,Office Westpac,2301,76976,AA47,2021-11-29,4419124,Westpac,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,Westpac,,15042740,N
+LRSM,Robyn Moss,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,76986,AA48,2021-11-29,4419125,Team Leader,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,,,15042886,N
+LSAH,Scott Huddy,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79585,AS23,2022-09-19,4419247,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+LSDB,Steven Behrens,Mulraney,CSS,1.0,FI & Dealer,Adelaide,2301,75555,G170,2021-05-17,4414174,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,PA170521,0,N
+LSEB,Scott Brumfield,Rowse,CSS,1.0,RPT S&R,Adelaide,2301,75095,N141,2021-03-15,4414161,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,PA150321,15030426,N
+LSIP,Swetha Panicker,Sudevan,CSS,1.0,Direct,Trivandrum,2301,75339,Q145,2021-04-06,4416174,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+LSJP,Sai Prasad,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,75306,Q138,2021-04-06,4416160,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+LSJR,Sam Richardson,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79903,AT75,2022-11-07,4414269,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+LSNS,Shadi Shamsudeen,Balan,CSS,1.0,Direct,Trivandrum,2301,58290,L778,2019-06-17,4440859,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+LSQS,Shruti Sivadas,Krishnan,CSS,1.0,Webchat,Trivandrum,2301,58117,L728,2017-07-31,4416047,Webchat,Team 14,Gourish Krishnan - DirectTL,Trivandrum,Gourish Krishnan,57545,Webchat,,0,N
+LSSH,Shifil Hameed,George,CSS,1.0,ABS Direct,Trivandrum,2301,75406,Y567,2021-04-06,4416161,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+LSVG,Sabrina Gaskin,Woods,CSS,1.0,DirectNR,Adelaide,2301,78951,AO52,2022-07-11,4414071,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,0,N
+MAAP,Ann.S Philip,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79962,AU60,2022-11-14,4417360,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+MABK,Amar Ali Khan,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78818,AN73,2022-07-11,4417268,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+MACA,AS Aseeja,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,80042,AV17,2022-11-14,4417366,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+MADK,Anokhi Kavi,Rozairo,CSS,1.0,WestpacNR,Contracting Agency Westpac,2301,78742,AN43,2022-06-20,4419216,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+MAGS,Alison Sapauskas,Ney,CSS,1.0,FI & Dealer,Work From Home - SA,2301,72029,T848,2019-07-29,4414017,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,PA290719,15009130,N
+MAIA,Adut Aken,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79797,AT29,2022-11-07,4414276,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+MAKC,Arnold Clifton,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,75512,G163,2021-05-03,4416187,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+MALC,Anita Cleetus,George,CSS,1.0,ABS Direct,Trivandrum,2301,75295,N174,2021-04-06,4416170,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+MALM,Anu Mathew,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,71731,J567,2019-06-17,4416113,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+MAMP,Auriel Pereira,Anagnou,CSS,0.67,WestpacNR,Office Westpac,2301,78890,AO23,2022-07-04,4419233,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,0,N
+MANK,Aryan Koshy,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77299,AD40,2022-01-05,4416207,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+MAOM,Aravind M,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,71416,T760,2019-03-07,4416106,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+MAOR,Akhil.A Ravindran,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80180,AW01,2022-12-12,4417378,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+MAPP,Athira Pramod,Suresh,CSS,1.0,FI & DealerNR,Trivandrum,2301,78605,AM48,2022-06-06,4417260,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+MAPR,Amina Rahim,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79961,AU63,2022-11-14,4417355,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+MAQA,Akshay AB,George,CSS,1.0,ABS DirectNR,Trivandrum,2301,78817,AN72,2022-07-11,4417266,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+MAQP,Arjun Padma AS,Balan,CSS,1.0,DirectNR,Trivandrum,2301,78602,AM45,2022-06-06,4417257,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+MATR,Aman Raniga,Mulraney,CSS,1.0,FI & DealerNR,Queen St,2301,79164,AP81,2022-08-08,4413300,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+MAVG,Ajoy Gilbert,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78815,AN62,2022-07-11,4417265,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+MJFC,Jasleenkaur Chadha,Miners,CSS,1.0,DirectNR,Queen St,2301,78686,AN05,2022-06-20,4414244,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,15057477,N
+MJHC,Jade Collison,Claughton,CSS,1.0,Customer Solutions Team,Contracting Agency,2301,77710,AF93,2022-03-14,4413205,Customer Solutions Team,Team 38,Michelle Claughton - Customer Solutions TeamTL,Work From Home - SA,Michelle Claughton,46699,Customer Solutions Team,,0,N
+MJHS,Jai Salmon,Kalliontzis,CSS,1.0,RPT S&R,Queen St,2301,74705,Q050,2021-01-18,4413109,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,PB180121,15028373,N
+MJQS,Jazmin South,Wratten,CSS,1.0,ABS Direct,Queen St,2301,72836,M689,2020-01-20,4412043,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,DB200120,15015253,N
+MMDB,Mitchell Bush,Mulraney,CSS,1.0,FI & DealerNR,Queen St,2301,79578,AS16,2022-10-04,4413309,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+MMFB,Mintush Bhalla,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79541,AS11,2022-09-19,4419254,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+MMRC,Mathews Cherian,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78693,AN09,2022-06-20,4414236,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,15057480,N
+MRRS,Reshmi S R,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,80052,AV29,2022-11-14,4417370,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+MRUM,Revathy.I M,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80193,AW22,2022-12-12,4417386,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+MSDC,Shaylah Combridge,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,78474,AL71,2022-05-30,4413277,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+MSDP,Suzette Planincic,Moss,CSS,1.0,WestpacNR,Office Westpac,2301,79840,AT41,2022-11-07,4419260,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+MSEC,Smitkumar Chaudhari,Keleher,CSS,1.0,Westpac,Office Westpac,2301,78439,AL46,2022-05-16,4419213,Westpac,Team 46,Lisa Keleher - WestpacTL,Office Westpac,Lisa Keleher,75649,Westpac,,0,N
+MSGB,Samuel Buks,Moss,CSS,1.0,Westpac,Office Westpac,2301,77549,AF08,2022-02-21,4419171,Westpac,Team 47,Robyn Moss - WestpacTL,Office Westpac,Robyn Moss,76986,Westpac,,0,N
+MSHP,Simone Pericic,Dale,CSS,1.0,WestpacNR,Office Westpac,2301,79511,AS26,2022-09-19,4419256,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,0,N
+MSSS,Sachin Suresh,Sukumaran,TL,1.0,FI & DealerTL,Trivandrum,2301,58900,J350,2018-03-13,4416075,Team Leader,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,,,0,N
+NABM,Aditya Mohan,Moidu,CSS,1.0,ABS Direct,Trivandrum,2301,74645,Q030,2021-01-04,4416144,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+NAJB,Ashley Botelho,Saponari,TL,1.0,WestpacTL,Office Westpac,2301,75635,Q158,2021-07-01,4419103,Team Leader,Team 43,Ashley Botelho - WestpacTL,Office Westpac,Ashley Botelho,75635,,,10841025,N
+NALK,Abhijith Krishna.J,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79967,AU85,2022-11-14,4417362,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+NAMK,Adithya.L Koshy,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,79960,AU61,2022-11-14,4417359,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+NANK,Anita J Kalladal,Sukumaran,TL,1.0,FI & DealerTL,Trivandrum,2301,79867,AT63,2022-11-01,4417319,Team Leader,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,,,0,N
+NAOB,Aiswarya Biju,George,CSS,1.0,ABS Direct,Trivandrum,2301,75309,Q142,2021-04-06,4416157,ABS Direct,Team 6,Dannie George - ABS DirectTL,Trivandrum,Dannie George,59215,ABS Direct,,0,N
+NAQC,Alison Crase,Caddies,CSS,1.0,WCTP,Adelaide,2301,76883,D068,2021-11-15,4413173,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,15042035,N
+NARS,Aparna Sheena,Prakash,CSS,1.0,ABS Direct,Trivandrum,2301,73026,M705,2020-01-13,4416133,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+NASB,Andrea Baldonado,Pickering,CSS,1.0,FI Sales & Service,Queen St,2301,75101,N144,2021-03-15,4413132,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PB150321,0,Y
+NAVB,Avril Baker,Sherrington,CSS,0.6,FI & Dealer,Work From Home - SA,2301,50072,K381,2011-06-20,4412341,FI & Dealer,Team 15,Carli Sherrington - FI & DealerTL,Work From Home - QLD,Carli Sherrington,73180,FI & Dealer,,10802042,N
+NAYT,Athena Tsekinis,Caddies,CSS,0.4,WCTP,Adelaide,2301,46460,0220,2008-06-16,4412054,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+NBZC,Brendan Copeland,Greenwood,TL,1.0,SBDTL,Adelaide,2301,49109,W612,2010-11-22,4412292,Team Leader,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,,,10802828,N
+NJOB,Jemma Butler,Woods,CSS,1.0,DirectNR,Adelaide,2301,78714,AN20,2022-06-20,4414251,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,,15057590,N
+NJQS,Joshua Smith,Hogan,CSS,1.0,SAS,Office Westpac,2301,76035,Q224,2021-07-01,4419028,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10841179,N
+NMDM,Michele Mereu,Homann,CSS,1.0,FI & Dealer,Queen St,2301,78471,AL70,2022-05-30,4413275,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+NMJS,Michael Segui,Pickering,CSS,1.0,FI Sales & Service,Adelaide,2301,75107,Q102,2021-03-15,4414164,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,PA150321,15030427,N
+NSMB,Sheeba BS,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,80051,AV28,2022-11-14,4417371,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+NSNB,Stacie Boyle,Sharp,CSS,1.0,FI & DealerNR,Queen St,2301,79558,AS09,2022-10-04,4413308,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,Y
+NSOP,Sabary P,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80195,AW31,2022-12-12,4417388,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+NSPP,Sonia Pillai,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80175,AW08,2022-12-12,4417375,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+NSQK,Sonampreet Kaur,Rozairo,CSS,1.0,WestpacNR,Office Westpac,2301,78865,AN89,2022-07-04,4419231,Westpac,Team 48,Neelia Rozairo - WestpacTL,Office Westpac,Neelia Rozairo,75431,Westpac,,0,N
+NSRB,May Benjakhan,Sharp,CSS,1.0,FI & Dealer,Queen St,2301,78560,AM29,2022-05-30,4413282,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,0,N
+NSSK,Sandra KS,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78852,AN81,2022-07-11,4417285,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+NSTK,Sai Karthik S,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78830,AO18,2022-07-11,4417276,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+OAAB,Athira Baiju,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79917,AU03,2022-11-14,4417322,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+OAAS,Ajeesh Selvan,Sudevan,CSS,1.0,Direct,Trivandrum,2301,75292,Q140,2021-04-06,4416173,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+OABB,Arooj Bano,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79781,AT24,2022-11-07,4414277,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+OACS,Anu Salwan,O'Reilly,CSS,1.0,FI Sales & Service,Queen St,2301,75210,Q117,2021-04-19,4413139,FI Sales & Service,Team 25,Garrett O'Reilly - FI Sales & ServiceTL,Adelaide,Garrett O'Reilly,76531,FI Sales & Service,PB190421,0,N
+OAES,Alyanah Soriano,Ney,CSS,1.0,FI & Dealer,Queen St,2301,75090,G099,2021-03-15,4413130,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,PB150321,15030276,N
+OAFC,Aiden Carvalho,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,80073,AV35,2022-11-14,4417372,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+OAJB,Amritha BS,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78819,AN74,2022-07-11,4417273,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+OALM,Akhilan MB,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,75293,N169,2021-04-06,4416172,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+OANM,Ash Mehta,Bates,CSS,1.0,RPT S&R,Queen St,2301,75198,Q114,2021-04-19,4413149,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,0,N
+OAPC,Alisha Campbell,Miners,CSS,1.0,DirectNR,Queen St,2301,78942,AO44,2022-07-11,4411969,Direct,Team 8,Shane Miners - DirectTL,Queen St,Shane Miners,56747,Direct,,0,N
+OAQS,Ana Spudic,Wratten,CSS,1.0,ABS Direct,Adelaide,2301,74017,M922,2020-08-31,4414084,ABS Direct,Team 3,Tristan Wratten - ABS DirectTL,Queen St,Tristan Wratten,57333,ABS Direct,,15023615,N
+OGXG,Gemma Bishop,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - SA,2301,52692,F789,2013-11-04,4412591,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10801684,N
+OJCM,Joe McNally,Collins,CSS,1.0,Westpac,Office Westpac,2301,77825,AH28,2022-03-15,4419181,Westpac,Team 42,Aaron Collins - WestpacTL,Office Westpac,Aaron Collins,56478,Westpac,,0,N
+OJES,Jaimee Stuart,Caddies,CSS,1.0,WCTPNR,Adelaide,2301,78947,AO51,2022-07-11,4414263,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,0,N
+OJGS,Jane Sroka,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78642,AM58,2022-06-20,4414234,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,0,N
+OJRS,Jose Simon,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77347,AD61,2022-01-05,4416221,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+OLZG,Lynn Huntley,Caddies,CSS,1.0,WCTP,Adelaide,2301,46320,5128,2008-04-21,4412022,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10802005,N
+OMNS,Maria Siahamis,Poulton,CSS,1.0,FI Sales & Service,Adelaide,2301,76558,G288,2021-09-27,4414181,FI Sales & Service,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,FI Sales & Service,PA270921,15038983,N
+OMQM,Manish M,S,CSS,1.0,DirectNR,Trivandrum,2301,79378,AR40,2022-08-26,4417308,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+ORWB,Brent Ryan,Caddies,CSS,1.0,WCTP,Adelaide,2301,54307,A705,2015-05-04,4412719,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10801649,N
+OSLM,Suman Mahaptro,Hogan,CSS,1.0,SAS,Office Westpac,2301,75658,N202,2021-07-01,4419082,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10840974,N
+OSQM,Sharon M,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,75522,Y589,2021-05-03,4416175,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+OTZL,Tash Vella,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - SA,2301,49709,K269,2011-03-28,4412321,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10800364,N
+PACM,Arjun.S Mohan,Balan,CSS,1.0,DirectNR,Trivandrum,2301,78603,AM46,2022-06-06,4417263,Direct,Team 10,Preethi Balan - DirectTL,Trivandrum,Preethi Balan,59491,Direct,,0,N
+PAIM,Amy McLerie,Homann,CSS,1.0,FI & Dealer,Queen St,2301,77725,AG03,2022-03-07,4413226,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,0,N
+PARS,Ashish S,Philip,CSS,1.0,Direct,Trivandrum,2301,75298,N175,2021-04-06,4416168,Direct,Team 9,Emil Philip - DirectTL,Trivandrum,Emil Philip,72890,Direct,,0,N
+PBZS,Bron Brown,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,49413,K197,2011-01-24,4411257,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802649,N
+PJFM,John Mapalad,Anagnou,CSS,0.67,WestpacNR,Office Westpac,2301,78870,AO00,2022-07-04,4419229,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,0,N
+PJJS,Jude S,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79925,AU38,2022-11-14,4417335,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+PJLS,Joshua Stanley,Bowcock,CSS,1.0,WestpacNR,Office Westpac,2301,79850,AT43,2022-11-07,4419259,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+PJWM,Jacqui McNeill,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,44872,1948,2007-03-12,4417349,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802566,N
+PJWP,Jessica Polack,Rowse,CSS,1.0,RPT S&R,Work From Home - SA,2301,50637,K610,2011-10-24,4412379,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10801140,N
+PSAM,Sabin Maharjan,Pickering,CSS,1.0,FI Sales & Service,Queen St,2301,77697,AF90,2022-02-28,4413194,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,0,N
+PSBS,Sukhneet Shergill Kaur,Sharp,CSS,1.0,FI & Dealer,Adelaide,2301,75111,Q104,2021-03-15,4414166,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,PA150321,0,N
+PSFS,Salman Salim,Sudevan,CSS,1.0,Direct,Trivandrum,2301,74760,Q066,2021-01-12,4416151,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+PSJS,Sharndeep Singh,Woods,CSS,1.0,DirectNR,Adelaide,2301,74671,Q040,2022-12-01,4414122,Direct,Team 7,Cathie Woods - DirectTL,Adelaide,Cathie Woods,57345,Direct,DA040121,15028110,N
+QACM,Arjun Mohan,S,CSS,1.0,DirectNR,Trivandrum,2301,79372,AR35,2022-08-26,4417303,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+QADS,Allison Sharp,Bowcock,CSS,0.68,Westpac,Office Westpac,2301,77526,AE66,2022-02-21,4419172,Westpac,Team 44,James Bowcock - WestpacTL,Office Westpac,James Bowcock,73161,Westpac,,0,N
+QAFS,Aashil Stuart,Suresh,CSS,1.0,FI & Dealer,Trivandrum,2301,77391,AE00,2022-01-17,4417228,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+QANM,Akhin Murali,Prakash,CSS,1.0,ABS DirectNR,Trivandrum,2301,78816,AN71,2022-07-11,4417264,ABS Direct,Team 4,Ganesh Prakash - ABS DirectTL,Trivandrum,Ganesh Prakash,78822,ABS Direct,,0,N
+QAOM,Aathira Menon,Moidu,CSS,1.0,ABS DirectNR,Trivandrum,2301,78814,AN61,2022-07-11,4417267,ABS Direct,Team 5,Irfan Moidu - ABS DirectTL,Trivandrum,Irfan Moidu,74763,ABS Direct,,0,N
+QDZK,Danielle Knatt,Pickering,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,52665,F775,2013-09-23,4411464,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,10800242,N
+QJVW,Jolene Williamson,Watkins,CSS,1.0,Pilot,Queen St,2301,51198,F210,2012-04-30,4411366,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,0,N
+QLWC,Lauren Carnelutti,Greenwood,TL,1.0,SBDTL,Adelaide,2301,50816,F073,2012-01-16,4412407,Team Leader,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,,,10801316,N
+QMQS,M.Nikhil Santhosh,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79942,AU78,2022-11-14,4417346,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+QMWP,Melissa Powderly,Sharp,CSS,0.68,FI & Dealer,Work From Home - SA,2301,50621,R316,2011-10-24,4412382,FI & Dealer,Team 18,Tamara Sharp - FI & DealerTL,Queen St,Tamara Sharp,79878,FI & Dealer,,10803239,N
+QSGM,Simona Marrone,Douglas,CSS,0.8,Westpac,Office Westpac,2301,78386,AL02,2022-05-17,4419095,Westpac,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,Westpac,,0,N
+QSHS,Sara Shamsoddini,Dale,CSS,1.0,Westpac,Office Westpac,2301,75708,Q178,2021-07-01,4419038,Westpac,Team 45,Jermane Dale - WestpacTL,Office Westpac,Jermane Dale,58685,Westpac,,10841127,N
+QSLS,Sathish S,Sukumaran,TL,1.0,DirectTL,Trivandrum,2301,75521,Y588,2021-05-03,4416178,Team Leader,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,,,0,N
+RAAS,Ananthu Sibi,Suresh,CSS,1.0,FI & DealerNR,Trivandrum,2301,78599,AM38,2022-06-06,4417250,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+RABS,Amrithesh Santhosh,Suresh,CSS,1.0,FI & DealerNR,Trivandrum,2301,78598,AM37,2022-06-06,4417251,FI & Dealer,Team 21,Sachin Suresh - FI & DealerTL,Trivandrum,Sachin Suresh,58900,FI & Dealer,,0,N
+RAPS,Aadi Subedi,Mulraney,CSS,1.0,FI & Dealer,Queen St,2301,77628,AF43,2022-02-28,4413195,FI & Dealer,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,FI & Dealer,,0,N
+RJRM,Jorgia Mulraney,West,TL,1.0,FI & DealerTL,Adelaide,2301,53212,A333,2014-05-12,4412647,Team Leader,Team 16,Jorgia Mulraney - FI & DealerTL,Adelaide,Jorgia Mulraney,53212,,,10801883,N
+RKYW,Kayla Walker,Hogan,CSS,1.0,SAS,Work From Home - SA,2301,48025,E262,2010-02-01,4412227,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10800306,N
+RSFM,Sujith Mohan,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79952,AU88,2022-11-14,4417350,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+RSGM,Sandie Morrissey,Crabb,CSS,1.0,FI & DealerNR,Adelaide,2301,79913,AU04,2022-11-07,4414268,FI & Dealer,Team 40,Bianca Crabb - Allianz Partner AcademyTL,Work From Home - SA,Bianca Crabb,56449,FI & Dealer,,0,N
+RSMM,Sidhartha M,S,CSS,1.0,DirectNR,Trivandrum,2301,79359,AR22,2022-08-26,4417298,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+RSMS,Sanish Saleem,Sudevan,CSS,1.0,Direct,Trivandrum,2301,76718,Q298,2021-10-11,4416195,Direct,Team 12,Sreejith Sudevan - DirectTL,Trivandrum,Sreejith Sudevan,57611,Direct,,0,N
+RTXV,Tes Van Der Lee,Hogan,CSS,1.0,SAS,Work From Home - QLD,2301,51685,F417,2012-10-15,4411394,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10802545,N
+SAKS,Anjali Sharma,Anagnou,CSS,1.0,WestpacNR,Office Westpac,2301,78864,AN97,2022-07-04,4419227,Westpac,Team 49,Anthony Anagnou - WestpacTL,Office Westpac,Anthony Anagnou,76030,Westpac,,0,N
+SEZW,Eddie Woodward,Hogan,CSS,1.0,SAS,Work From Home - SA,2301,51500,K861,2012-08-20,4412461,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10802268,N
+SJZR,Judah Ryan,Claughton,CSS,1.0,Customer Solutions Team,Work From Home - QLD,2301,44780,3680,2007-02-12,4417321,Customer Solutions Team,Team 38,Michelle Claughton - Customer Solutions TeamTL,Work From Home - SA,Michelle Claughton,46699,Customer Solutions Team,,10803129,N
+SSAS,Sandhya Stalin,S,CSS,1.0,DirectNR,Trivandrum,2301,79358,AR20,2022-08-26,4417296,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+SSIS,Steven Smith,Greatbanks,CSS,1.0,ABS DirectNR,Adelaide,2301,78696,AN33,2022-06-20,4414241,ABS Direct,Team 1,Lana Greatbanks - ABS DirectTL,Adelaide,Lana Greatbanks,73354,ABS Direct,,15057487,N
+TAFS,Abheesh S,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,80036,AV14,2022-11-14,4417369,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+TAGS,Aadithya SS,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,80034,AV12,2022-11-14,4417364,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+TARS,Abhiram S,S,CSS,1.0,DirectNR,Trivandrum,2301,79371,AR34,2022-08-26,4417305,Direct,Team 11,Sathish S - DirectTL,Trivandrum,Sathish S,75521,Direct,,0,N
+TBZM,Bradley Mills,Ney,CSS,0.8,FI & Dealer,Queen St,2301,45361,0925,2007-07-30,4411011,FI & Dealer,Team 19,Tessa Ney - FI & DealerTL,Queen St,Tessa Ney,73864,FI & Dealer,,10801975,N
+TJYP,Jan Prider,Caddies,CSS,1.0,WCTP,Adelaide,2301,46891,W006,2008-10-20,4412116,WCTP,Team 27,Marie Caddies - WCTPTL,Adelaide,Marie Caddies,56807,WCTP,,10800134,N
+TKYD,Karyn Dhadlie,Pickering,CSS,1.0,FI Sales & Service,Work From Home - QLD,2301,54225,A660,2015-04-20,4411581,FI Sales & Service,Team 23,Cameron Pickering - FI Sales & ServiceTL,Queen St,Cameron Pickering,57076,FI Sales & Service,,10802250,N
+TPXK,Paul Kessell,Hogan,CSS,1.0,SAS,Work From Home - SA,2301,47811,E157,2009-10-19,4412214,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10802311,N
+TSGS,Shreya Samuel,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79949,AU86,2022-11-14,4417338,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+TSHS,Shifana S,J Kalladal,CSS,1.0,FI & DealerNR,Trivandrum,2301,79948,AU84,2022-11-14,4417339,FI & Dealer,Team 20,Anita J Kalladal - FI & DealerTL,Trivandrum,Anita J Kalladal,79867,FI & Dealer,,0,N
+TSIS,Sahithya S.R,Balakrishnan,CSS,1.0,FI & DealerNR,Trivandrum,2301,79947,AU83,2022-11-14,4417340,FI & Dealer,Team 22,Vineeth Balakrishnan - FI & DealerTL,Trivandrum,Vineeth Balakrishnan,79868,FI & Dealer,,0,N
+TSRS,Syamika S,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79429,AR59,2022-08-26,4417314,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+TSSS,Stefi Solomon,Siraj,CSS,1.0,DirectNR,Trivandrum,2301,79360,AR23,2022-08-26,4417294,Direct,Team 13,Dhana Siraj - DirectTL,Trivandrum,Dhana Siraj,76496,Direct,,0,N
+UATS,Amanda Smith,Kalliontzis,CSS,0.6,RPT S&R,Work From Home - SA,2301,50622,R315,2011-10-24,4412603,RPT S&R,Team 31,Mike Kalliontzis - RPT S&RTL,Office Westpac,Mike Kalliontzis,75366,RPT S&R,,10802086,N
+USOS,Salvin Sandeep,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80196,AW32,2022-12-12,4417389,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+USPS,Shaniba Sajid,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80174,AW05,2022-12-12,4417374,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+USQS,Sankara S,Recruits 4,CSS,1.0,DirectNR,Trivandrum,2301,80173,AW02,2022-12-12,4417373,Direct,Team 50,New Recruits 4 - DirectTL,Trivandrum,New Recruits 4,44444,Direct,,0,N
+VAUS,Amy Rowse,Bradbrook,TL,1.0,RPT S&RTL,Work From Home - SA,2301,49949,K330,2011-05-23,4412507,Team Leader,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,,,10800913,N
+VAVL,Arnika Leidel,Watkins,CSS,1.0,Pilot,Work From Home - SA,2301,53130,F963,2014-03-31,4412640,RM,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,IDS,,10802616,N
+VDWP,Derek Poulton,Andrews,TL,1.0,FI Sales & ServiceTL,Adelaide,2301,53663,A466,2014-10-27,4412678,Team Leader,Team 24,Derek Poulton - FI Sales & ServiceTL,Adelaide,Derek Poulton,53663,,,10800693,N
+VPZP,Paul Prestage,Bates,CSS,1.0,RPT S&R,Work From Home - QLD,2301,50716,E850,2011-11-14,4411326,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,10800252,N
+VRWB,Rebecca Baranyi,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,53876,R391,2015-01-27,4411564,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802761,N
+VSWC,Stuart Cleverly,Watkins,CSS,1.0,RPT S&R,Work From Home - SA,2301,48005,E254,2010-02-01,4412224,RPT S&R,Team 33,Patrick Watkins - RMTL,Queen St,Patrick Watkins,71486,RPT S&R,,10802301,N
+VSYT,Sandra Sicari,Hogan,CSS,0.8,SAS,Adelaide,2301,46457,8897,2008-06-16,4412545,SAS,Team 39,Danielle Hogan - SASTL,Adelaide,Danielle Hogan,71697,SAS,,10803050,N
+WMXV,Michelle Vis,Sagar,CSS,1.0,Customer Solutions Team,Work From Home - SA,2301,53955,A576,2015-02-23,4412695,Customer Solutions Team,Team 37,Seethal Sagar - Customer Solutions TeamTL,Work From Home - SA,Seethal Sagar,57344,Customer Solutions Team,,10803079,N
+XDZT,Dale Thompson,Homann,CSS,0.6,FI & Dealer,Work From Home - QLD,2301,51347,F259,2012-06-12,4411375,FI & Dealer,Team 17,Kris Homann - FI & DealerTL,Queen St,Kris Homann,73637,FI & Dealer,,10800969,N
+XJUM,Jessica Wallis,Bates,CSS,1.0,RPT S&R,Work From Home - QLD,2301,48392,E409,2010-05-17,4411211,RPT S&R,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,RPT S&R,,10800049,N
+XJVL,Jason Dunlevie,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,52179,F578,2013-04-08,4411434,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802287,N
+YEXH,Emma Mansfield,Carnelutti,CSS,0.8,SBD Sales,Work From Home - SA,2301,46963,A030,2008-11-03,4412131,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10802701,N
+YEZH,Emma Palubinski,Rowse,CSS,0.6,RPT S&R,Work From Home - SA,2301,52512,F693,2013-07-29,4412582,RPT S&R,Team 30,Amy Rowse - RPT S&RTL,Work From Home - SA,Amy Rowse,49949,RPT S&R,,10802294,N
+YMWD,Manuel Djordjevic,Copeland,CSS,1.0,SBD Sales,Work From Home - QLD,2301,51970,F505,2013-01-29,4411414,SBD,Team 28,Brendan Copeland - SBDTL,Adelaide,Brendan Copeland,49109,SBD,,10800966,N
+YNXW,Neil Waugh,Carnelutti,CSS,0.95,SBD Sales,Work From Home - SA,2301,47596,W500,2009-08-10,4412195,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10802410,N
+ZAUB,Andrew Breitkreutz,Carnelutti,CSS,1.0,SBD Sales,Work From Home - SA,2301,53121,F962,2014-03-31,4412637,SBD,Team 29,Lauren Carnelutti - SBDTL,Adelaide,Lauren Carnelutti,50816,SBD,,10801775,N
+ZEZM,Emma McGinness,Douglas,CSS,1.0,WebSupport,Work From Home - QLD,2301,47368,W359,2009-05-05,4411161,WebSupport,Team 36,Elliot Douglas - WebsupportTL,Queen St,Elliot Douglas,76669,WebSupport,,10802185,N
+ZGXD,Grant Davis,Stevens,CSS,1.0,Life,Queen St,2301,50934,F109,2012-02-06,4411339,Life,Team 34,Debbie Stevens - LifeTL,Queen St,Debbie Stevens,54726,Life,,10800986,N
+ZSUB,Steven Bates,Bradbrook,TL,1.0,RPT S&RTL,Queen St,2301,52242,L098,2013-04-29,4412532,Team Leader,Team 32,Steven Bates - RPT S&RTL,Queen St,Steven Bates,52242,,,10800458,N

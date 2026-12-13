@@ -1,0 +1,13 @@
+PROD:
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    p_gi_lak_adb: '/data/prod/gi/storage/retention/lake/p_gi_lak_adb'
+    p_gi_stg_adb: '/data/prod/gi/staging/retention/stage/p_gi_stg_adb'
+
+
+
+

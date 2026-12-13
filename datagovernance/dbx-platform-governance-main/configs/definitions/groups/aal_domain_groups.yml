@@ -1,0 +1,48 @@
+# Environment-based AAL group families. Instantiated per env by the generated
+# resources/catalogs/<workspace>/groups_<env>.yaml. `members` is omitted so
+# membership stays owned by GIAM (the engine never touches it).
+#
+# Patterns (GIAM max 65):
+#   OE-AAL-ADPDBX-<dev|test|prod|uat>-<slug>-<contributor|reader|silver-reader|gold-reader>
+#   OE-AAL-ADPDBX-<dev|test|prod|uat>-abac-<entitlement>-viewer
+# <slug> is the business-domain GIAM slug from scripts/generate_domain_configs.py
+# (BD_SLUG_OVERRIDES). Schema prefix is the same slug with hyphens → underscores.
+#
+# These names must match the `to:` principals in grants|domain|* (grant_domain_roles.yml),
+# which core|domain_silver / core|domain_gold attach to every business-domain schema.
+# Without --group-creation-scopes / --group-modification-scopes deploy skips them.
+# The environment-wide ...-<env>-contributor parent and its nesting are GIAM-owned,
+# not instantiated here. Masks and filters exempt that parent across core and IDP.
+definitions:
+  groups:
+    aal|contributor:
+      $vars:
+        env:
+        group_slug:
+      name: OE-AAL-ADPDBX-${env}-${group_slug}-contributor
+
+    aal|reader:
+      $vars:
+        env:
+        group_slug:
+      name: OE-AAL-ADPDBX-${env}-${group_slug}-reader
+
+    aal|silver_reader:
+      $vars:
+        env:
+        group_slug:
+      name: OE-AAL-ADPDBX-${env}-${group_slug}-silver-reader
+
+    aal|gold_reader:
+      $vars:
+        env:
+        group_slug:
+      name: OE-AAL-ADPDBX-${env}-${group_slug}-gold-reader
+
+    # Cross-domain ABAC entitlement (lifts a mask / row filter, grants no SELECT).
+    # Only the existing pii-* and dc-* entitlements are instantiated; row-scope viewers are not created yet.
+    aal|abac_viewer:
+      $vars:
+        env:
+        entitlement:
+      name: OE-AAL-ADPDBX-${env}-abac-${entitlement}-viewer

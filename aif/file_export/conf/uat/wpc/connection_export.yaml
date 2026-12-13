@@ -1,0 +1,6 @@
+UAT:
+  hdfs_source_path: '/data/uat/gi/analytics/wpc/mart/u_gi_mrt_wpc_feed/csv'
+  local_target_path: '/mqfte_share/uat/wpc/feeds/output'
+  meta_path: '/data/uat/gi/analytics/wpc/aud/u_gi_aud_wpc/aif_meta'
+  not_loaded_path: '/data/uat/gi/analytics/wpc/aud/u_gi_aud_wpc/aif_notloaded'
+  lob: 'wpc'

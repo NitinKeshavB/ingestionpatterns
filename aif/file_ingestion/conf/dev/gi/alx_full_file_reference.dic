@@ -1,0 +1,9 @@
+{
+"catastrophe_codes_":["cat_code string","event_desc string","event_start string","event_end string"],
+"anzsic_isic_code_":["anzsic_code string","isic_code string"],
+"alx_abn_lookup_":["client_key string","abn string","match_type string"],
+"alx_local_global_reference_":["cim_oe_id string","source_system string","source_table_name string","source_column string","local_reference_data_code string","local_reference_data_value_local string","local_reference_data_value_english string","local_reference_data_definition string","reference_data_set_id_axon string","valid_from_local string","valid_to_local string","version string","cim_attribute_column_name string","cim_satellite_name string","mandatory string","reference_data_set_id string","reference_data_name string","reference_data_id string","reference_data_code string","reference_data_Value string","reference_data_synonym_value string","reference_data_definition string","valid_from string","valid_to string"],
+"alx_city_postcode_":["Postcode string","Locality string","State string","cresta_zone string"],
+"alx_global_ref_mapping_cim3_":["cim_oe_id string","consolidation_unit_id string","source_system string","local_reference_data_code string","local_reference_data_value_local_language string","local_reference_data_value_english string","cim_attribute_column_name string","cim_satellite_name string","global_reference_data_set_id string","global_reference_data_id string","global_reference_data_code string","global_reference_data_value string","valid_from string","valid_to string"],
+"quote_sub_status_derive_ref_":["step string","status string","contract_stage string","process_status string","contract_status string","contractstage string","processstatus string","contractstatus string","code string","values string"]
+}

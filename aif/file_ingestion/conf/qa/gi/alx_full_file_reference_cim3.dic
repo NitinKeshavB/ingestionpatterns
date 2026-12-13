@@ -1,0 +1,4 @@
+{
+"ref1_master_asset_schedules_":["Pol_Key1 string","Risk_Key string","Insured_Name string","Building_SI string","Content_SI string","Profit_SI string","TSI_PerSit string","Postcode string","State string","Address string","Inception_Date string","Expiry_Date string"],
+"ref2_raterid_map_":["POLICY_KEY string","RATERID string","INCEPTION_DATE string"]
+}

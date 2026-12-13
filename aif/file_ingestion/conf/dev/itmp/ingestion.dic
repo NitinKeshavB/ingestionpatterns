@@ -1,0 +1,102 @@
+{"DEV": {
+	"BEF": {
+            "mart_business_event": {
+				"trigger_file_prefix": "BCAB_GRP_",
+				"stage": "SI3",
+				"file_prefix": "BCAB_GRP_",
+				"base_location": "/mqfte_share/dev/itmp/feeds/input/business_events",
+				"target_location": "/data/dev/gi/staging/retention/land/d_gi_land_mqfte/abs_business_events",
+				"trigger_file_extension": ".ctl.OK",
+				"trigger_append_date" : "true",
+				"file_append_date" : "true",
+				"designated_trigger" : "true",
+				"days_difference" : "0",
+				"file_format": ".dat",
+				"time_format": "%y%m%d",
+				"enable": "true"
+                                    },
+		    "mart_ri_business_event": {
+                                "trigger_file_prefix": "BCAB_RIGRP_",
+				"stage": "SI3",
+				"file_prefix": "BCAB_RIGRP_",
+                                "base_location": "/mqfte_share/dev/itmp/feeds/input/business_events",
+                                "target_location": "/data/dev/gi/staging/retention/land/d_gi_land_mqfte/abs_business_events",
+                                "trigger_file_extension": ".ctl.OK",
+				"trigger_append_date" : "true",
+				"file_append_date" : "true",
+				"designated_trigger" : "true",
+				"days_difference" : "0",
+				"file_format": ".dat",
+				"time_format": "%y%m%d",
+				"enable": "false"
+                                    }	
+            },
+	"SAP": {
+            "bseg_add": {
+				"trigger_file_prefix": "TRIGGER_",
+				"file_prefix": "bseg_add",
+				"base_location": "/mqfte_share/dev/itmp/feeds/input/sap",
+				"target_location": "/data/dev/gi/staging/retention/land/d_gi_land_mqfte/sap_general_ledger",
+				"trigger_file_extension": ".OK",
+				"trigger_append_date" : "true",
+				"file_append_date" : "false",
+				"designated_trigger" : "false",
+				"days_difference" : "0",
+				"file_format": ".txt",
+				"time_format": "%Y%m%d",
+				"enable": "true"
+                                    },
+            "bkpf":{
+                "trigger_file_prefix": "TRIGGER_",
+				"file_prefix": "bkpf",
+                "base_location": "/mqfte_share/dev/itmp/feeds/input/sap",
+                "target_location": "/data/dev/gi/staging/retention/land/d_gi_land_mqfte/sap_general_ledger",
+                "trigger_file_extension": ".OK",
+				"trigger_append_date" : "true",
+				"file_append_date" : "false",
+				"designated_trigger" : "false",
+				"days_difference" : "0",
+				"file_format": ".txt",
+				"time_format": "%Y%m%d",
+				"enable": "true"
+                                      },
+			"bseg":{
+                "trigger_file_prefix": "TRIGGER_",
+				"file_prefix": "bseg",
+                "base_location": "/mqfte_share/dev/itmp/feeds/input/sap",
+                "target_location": "/data/dev/gi/staging/retention/land/d_gi_land_mqfte/sap_general_ledger",
+                "trigger_file_extension": ".OK",
+				"file_append_date" : "false",
+				"trigger_append_date" : "true",
+				"designated_trigger" : "false",
+				"days_difference" : "0",
+				"file_format": ".txt",
+				"time_format": "%Y%m%d",
+				"enable": "true"
+                }
+            },
+        "SAS":{
+      "AAL_SUMMARY":{
+         "SOURCE_PATH":"/data/dev/gi/staging/retention/land/d_gi_land_sas/aal_summary/",
+         "TRIGGER_FILE":"reconciliation_summary",
+         "SOURCE_DB":"d_gi_stg_sas",
+         "SOURCE_TABLE":"reconciliation_summary_sas",
+         "TARGET_DB":"d_gi_mrt_allianzsummary",
+         "TARGET_TABLE":"sas_reconciliation",
+         "TARGET_LOCATION":"/data/dev/gi/staging/retention/land/d_gi_land_sas/aal_summary/"
+      },
+      "UNBILLED":{
+         "SOURCE_PATH":"/data/dev/gi/staging/retention/land/d_gi_land_sas/unbilled/",
+         "TRIGGER_FILE":"reconciliation_unbilled",
+         "SOURCE_DB":"d_gi_stg_sas",
+         "SOURCE_TABLE":"reconciliation_unbilled_sas",
+         "TARGET_DB":"d_gi_mrt_allianzsummary",
+         "TARGET_TABLE":"sas_reconciliation"
+      }
+    },
+    "NETREINS":{
+         "TRIGGER_FILE_PATH":"/opt/apps/run/dev/gi/idp_aif/netreins/netreins_success_",
+         "TIMEOUT_HOURS":"2"
+      }
+	}
+}

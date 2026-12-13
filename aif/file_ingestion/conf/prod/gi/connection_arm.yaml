@@ -1,0 +1,8 @@
+PROD:
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/prod/pooled/analytics/arm/mart/p_pld_mrt_arm/archive/aif_meta'
+  not_loaded_path: '/data/prod/pooled/analytics/arm/mart/p_pld_mrt_arm/archive/aif_notloaded'
+  lob: 'arm'
+  db:
+    p_pld_mrt_arm: '/data/prod/pooled/analytics/arm/mart/p_pld_mrt_arm'

@@ -1,0 +1,20 @@
+{
+"club_cause_of_loss_research_":["CAUSE_LOSS string","CLAIMS_DESCRIPTION string","RESEARCH_DISCRIPTION string","Col1 string","Col2 string","Col3 string"],
+"marsh_agent_grouping_":["act_key string", "broker_name string", "abbrev string", "sub_total string", "office string"],
+"BrokerSourceUnique_new_div_":["acc string", "brnch string", "category string", "div string", "name string", "source string", "edi string", "group string", "region string", "newreg string", "brads_region string", "division string", "state string", "div_state string"],
+"temp_date_": ["tran_qrt STRING"],
+"agent_category_": ["category INT","category_label STRING"],
+"acct_type2_": ["acct_type STRING","acct_type_desc STRING","partner_group STRING"],
+"gui_desc_": ["gui_type STRING","gui_desc STRING"],
+"rating_zone_mv_": ["postcode INT","zone STRING"],
+"claims_band_": ["incband STRING","band STRING"],
+"claims_payment_types_": ["pay_type STRING","pay_description STRING","pay_group STRING","division INT","nz_flag STRING","type STRING","lae STRING","category STRING"],
+"clm_type_": ["clm_typ1 STRING","clm_desc STRING","clm_typ_group STRING","clm_typ_group_desc STRING"],
+"edi_rollup_":["EDI_KEY string","EDI_TYPE string","Platform_type string"],
+"PostCode_Region_Mapping_200703_v2_sent_":["ZONE string","ZONE_STATE string","ZONE_REGION string"],
+"agent_classification_":["ACT_KEY string","CLASSIFICATION string"],
+"Motor_Zone_Name_Mapping_":["ZONE string","ZONE_NAME string","ZONE_STATE string","ZONE_AREA string","ZONE_AREA_NEW string"],
+"hpf_product_":["PRODUCT string","PRODUCT_DESC string"],
+"hpf_sub_status_":["SUB_STATUS string","Description string"],
+"apamkt_":["KEY string","NAM string","NOTES_USER string"]
+}

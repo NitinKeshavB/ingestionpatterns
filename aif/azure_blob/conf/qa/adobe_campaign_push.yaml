@@ -1,0 +1,51 @@
+partner: adobe_campaign
+direction: push
+
+source_hdfs_path: /data/qa/gi/analytics/cdp/mart/q_gi_mrt_onemarketing/onemcsv
+
+azure_account_name: ausaepdlzdev
+azure_container:    onemcampaignuat
+blob_target_dir:    staging
+
+pgp_enabled: false   # changed from true -- align with pull until qa PGP key setup is confirmed
+pgp_key_hdfs_path: /data/shared/qa/keys/adobe_campaign/adobe_pgp_public.asc
+pgp_extension:     .gpg
+
+file_pattern: "*.csv"
+
+blob_finalize:  true
+trigger_prefix: idpfeed_to_onem_success
+
+tenant_id: 6e06e42d-6925-47c6-b9e7-9581c7ca302a
+client_id: eff3820d-ea19-4084-b874-a53a88d0210a
+# TODO: confirm qa JCEKS path with platform team
+jceks_path:               jceks://hdfs/data/shared/qa/gi/sys-idp-nprod1-cdp-outbound-storage.password.jceks
+jceks_alias_client_secret: sys-idp-nprod1-cdp-outbound-storage.password.alias
+# TODO: confirm qa datahub_url with platform team (guessed by naming analogy to uat/prod)
+datahub_url: abfs://storagefs@idpdlqa1.dfs.core.windows.net
+
+# Remove HDFS source files after a successful push (destructive — off by default)
+delete_source_after_push: false
+
+max_retries:              3
+retry_delay_seconds:      30
+retry_backoff_multiplier: 2
+
+# Finalize copy (staging -> onem_feed): blobs up to sync_copy_max_mb use synchronous
+# copy (Azure limit is 256 MiB -- do not set higher); larger blobs use async copy
+sync_copy_max_mb:        256
+async_copy_poll_seconds: 2
+async_copy_timeout_mins: 30
+
+# Streaming push: each file is uploaded in blocks of stream_block_mb MiB; Azure allows
+# max_stream_blocks (50,000) blocks per blob, so 16 MiB supports files up to ~800 GB
+stream_block_mb:   16
+max_stream_blocks: 50000
+
+# Optional HDFS audit trail (one run-summary CSV per run); omit to disable
+audit_path: /data/qa/gi/analytics/cdp/aud/q_gi_aud_cdp/aif_meta_adobe_blob
+
+# NOTE: onemcampaignuat is currently shared by dev/qa/uat pushes with no env segment
+# in the outbound/{date} path -- a qa and uat push on the same date would collide.
+# Do not schedule/enable qa push runs against this shared container until either
+# dedicated containers exist or the code adds an env-prefixed outbound path.

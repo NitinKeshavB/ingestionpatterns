@@ -1,0 +1,3 @@
+flow_type,lob,subject_area,ingestion_type,load_type,destination_type,source_db,source_table,target_table,target_db,lake_db,work_db,select_columns,lake_max_column,where_condition,primary_key,lake_partitions,partition_deriving_columns,lake_partition_logic,bucket_columns,no_of_buckets,work_partition,work_rank_columns,work_where_condition,storage_type,lake_storage_type,last_value,dq_options,delimiter,split_column,no_of_mappers,mask_columns
+db2_hv,cdp,gi,table-based,full,hive-table,DWHP1,DBADM.POTITEM,dbadm_potitem,p_gi_stg_dwh,p_gi_lak_dwh,,,,,,,item,,,,,,,parquetfile,parquet,,,,,8,
+db2_hv,cdp,gi,table-based,full,hive-table,DWHP1,DIRECT.POTITEM,direct_potitem,p_gi_stg_dwh,p_gi_lak_dwh,,,,,,,item,,,,,,,parquetfile,parquet,,,,,8,

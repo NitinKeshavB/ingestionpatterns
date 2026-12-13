@@ -1,0 +1,18 @@
+{
+"QLD_liab_st_":["liab_st STRING","liability_status STRING"],
+"SA_liab_st_": ["liab_st STRING","liability_status STRING"],
+"Team_Stream_breakdown_v4_4_qld_":["stafinit STRING","team STRING","stream STRING","manager STRING","name STRING","staffkey STRING","dummy STRING","email_address STRING","var9 STRING"],
+"Team_Stream_breakdown_v4_4_sa_": ["stafinit STRING","team STRING","stream STRING","manager STRING","name STRING","staffkey STRING","dummy STRING","email_address STRING","var9 STRING"],
+"bdm_ba_":["inspr STRING","name STRING","insprkey STRING","division STRING","location STRING","genesis STRING","cgm STRING","gm STRING","state_manager STRING","sales_manager STRING","supervisor STRING","lan_id STRING","z STRING"],
+"bdm_nz_":["inspr STRING","name STRING","insprkey STRING","division STRING","location STRING","inspr2 STRING"],
+"ctp_class_":["ins_class STRING","class_desc STRING","cat_class STRING","zone STRING"],
+"ctp_kpi_claim_class_":["claim_class1 STRING","claim_class2 STRING"],
+"ctp_kpi_clm_type_":["clm_type STRING","converted STRING"],
+"ctp_kpi_licence_":["licence1 STRING","licence2 STRING"],
+"ctp_kpi_pay_lvl_v2_idp_":["clm_typ STRING","pmt_typ STRING","pmt_lvl STRING","pmt_heading STRING","dummy STRING"],
+"ctp_kpi_pay_lvl_v2_sa_":["clm_typ STRING","pmt_typ STRING","pmt_lvl STRING","pmt_heading STRING","dummy STRING"],
+"ctp_kpi_severity_":["severity1 STRING","severity2 STRING"],
+"ctp_kpi_zone_":["zone1 STRING","zone2 STRING"],
+"qld_ctp_kpi_pay_lvl_v3_":["clm_typ STRING","pmt_typ STRING","pmt_lvl STRING","pmt_heading STRING"],
+"sa_ctp_kpi_pay_lvl_v1_":["clm_typ STRING","pmt_typ STRING","pmt_lvl STRING","pmt_heading STRING"]
+}

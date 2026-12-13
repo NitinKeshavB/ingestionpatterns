@@ -1,0 +1,6 @@
+PROD:
+ hdfs_source_path: '/data/prod/gi/analytics/ucm/mart/p_gi_mrt_ucm/ucmcsv'
+ local_target_path: '/mqfte_share/prod/ucm/feeds/output/pcs'
+ meta_path: '/data/prod/gi/analytics/ucm/aud/p_gi_aud_ucm/aif_meta'
+ not_loaded_path: '/data/prod/gi/analytics/ucm/aud/p_gi_aud_ucm/aif_meta_notloaded'
+ lob: 'ucm'

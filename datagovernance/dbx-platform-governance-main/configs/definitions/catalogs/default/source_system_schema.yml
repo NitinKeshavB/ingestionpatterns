@@ -1,0 +1,19 @@
+# Reusable source-aligned schema. Raw and quarantine use quality tier `raw`;
+# technically standardized source data uses `bronze`.
+# Shared by the dev and test default catalogs.
+definitions:
+  schemas:
+    default|source_system_layer:
+      $vars:
+        source_system:
+        layer:
+        quality_tier:
+      name: '${source_system}_${layer}'
+      comment: '${source_system} source-aligned ${layer} schema'
+      tags:
+        aal_quality_tier: '${quality_tier}'
+      # TODO: Re-enable with grant_source_system_contributor.yml when source-system groups exist.
+      # policies:
+      #   - $ref: $defs/policies/grants|source_system|contributor
+      #     $vars:
+      #       source_system: '${source_system}'

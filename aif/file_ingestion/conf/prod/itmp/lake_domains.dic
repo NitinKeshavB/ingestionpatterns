@@ -1,0 +1,14 @@
+{
+   "Domains": {
+      "trigger_flags": {
+         "reference": 0,
+         "transactions": 0,
+         "claims": 0,
+         "person": 0,
+         "contract": 0,
+         "product": 0
+      }
+   },
+   "Trigger_file_path": "/opt/apps/run/prod/gi/idp_aif/",
+   "Time_out": "7200"
+}

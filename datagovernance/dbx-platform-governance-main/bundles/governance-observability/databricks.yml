@@ -1,0 +1,209 @@
+bundle:
+  # Standalone platform-governance bundle (not a domain bundle).
+  name: platform-governance-observability
+  # Direct deployment engine (no Terraform).
+  engine: direct
+  # Minimum CLI version only (no upper bound).
+  databricks_cli_version: ">= 1.26.0"
+  deployment:
+    fail_on_active_runs: true
+    lock:
+      enabled: true
+
+# Optional wheel build for projects that add a Python package under src/.
+# Uncomment and adjust the build command when a package is added.
+# artifacts:
+#   default:
+#     type: whl
+#     path: .
+#     build: uv build --native-tls --wheel --out-dir dist
+
+# In a multi-bundle repository, optionally sync a sibling bundle's source.
+# Replace de_idp with the sibling directory; keep . to include this bundle.
+# sync:
+#   paths:
+#     - .
+#     - ../de_idp/src
+
+workspace:
+  root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+
+variables:
+  # workspace.host is rendered literally per target below: DABs resolves auth
+  # before variables, so a `${var.*}` host never matches the real workspace.
+
+  tag_remediation_run_as:
+    description: Service principal (application ID) the tag_remediation job runs as
+
+  # Catalogs scanned by the governance dashboard (their information_schema is
+  # unioned). Defaults are the dev values; other targets override below.
+  # Adding a catalog requires a new variable here AND a new block in the `tbls`
+  # and `tags` CTEs of resources/dashboards/governed_tag_compliance.dashboard.yml.
+  core_catalog:
+    description: Core Unity Catalog catalog
+    default: aal_dev_core
+  idp_catalog:
+    description: IDP Unity Catalog catalog
+    default: aal_dev_idp
+  default_catalog:
+    description: Default Unity Catalog catalog
+    default: aal_dev_default
+
+  # SQL warehouse the dashboard runs on, resolved by NAME in each target workspace.
+  governance_warehouse_id:
+    description: Serverless SQL warehouse for the governance dashboards
+    lookup:
+      warehouse: "core-job-serverless"
+
+  # Attribution tags, applied to every dashboard query as SQL query tags
+  # (SET QUERY_TAGS) so they show in system.query.history.query_tags.
+  aal_application:
+    description: aal_application tag
+    default: "governance-observability"
+  aal_team:
+    description: aal_team tag
+    default: "platform"
+  aal_project:
+    description: aal_project tag
+    default: "governance"
+  aal_domain:
+    description: aal_domain tag (required on jobs)
+    default: "platform_governance"
+
+include:
+  - resources/*.yml
+  - resources/alerts/*.yml
+  - resources/dashboards/*.yml
+  - resources/jobs/*.yml
+  - resources/pipelines/*.yml
+  - resources/schemas/*.yml
+  - resources/volumes/*.yml
+  - targets/sandbox/*.yml
+  - targets/dev/*.yml
+  - targets/test/*.yml
+  - targets/uat/*.yml
+  - targets/preprod/*.yml
+  - targets/prod/*.yml
+
+targets:
+  # Personal deploys from a developer machine (`make deploy-dev`): deploy as you,
+  # under your own ~/.bundle folder, with dev-mode name prefixes.
+  sandbox:
+    mode: development
+    default: true
+    variables:
+      tag_remediation_run_as:
+        description: Sandbox run-as service principal (dev application ID)
+        default: 8be12589-42e4-4960-ac4b-a96d5784926f
+    workspace:
+      host: https://adb-1864378597730899.19.azuredatabricks.net
+      root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
+    presets:
+      name_prefix: "[${workspace.current_user.short_name}] "
+      tags:
+        environment: sandbox
+        deployed_by: ${workspace.current_user.short_name}
+
+  # Shared dev, deployed by the deploy-dev workflow.
+  dev:
+    mode: production
+    variables:
+      tag_remediation_run_as:
+        description: Dev run-as service principal
+        default: 8be12589-42e4-4960-ac4b-a96d5784926f
+    workspace:
+      host: https://adb-1864378597730899.19.azuredatabricks.net
+      root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+    permissions:
+      # TODO: add a platform-governance viewer group (CAN_READ) once one exists.
+      - group_name: OE-AAL-ADPDBX-dev-Core-DataEngineer
+        level: CAN_MANAGE
+    presets:
+      trigger_pause_status: PAUSED
+      tags:
+        environment: dev
+        deployed_by: ${workspace.current_user.short_name}
+
+  test:
+    mode: production
+    workspace:
+      host: https://adb-7405617043864981.1.azuredatabricks.net
+      root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+    permissions:
+      # TODO: add a platform-governance viewer group (CAN_READ) once one exists.
+      - group_name: OE-AAL-ADPDBX-test-Core-DataEngineer
+        level: CAN_MANAGE
+    variables:
+      tag_remediation_run_as:
+        description: Test run-as service principal
+        lookup:
+          service_principal: "Allianz Australia_sp-adp-dbx-aal-test-platform-iac"
+      core_catalog: aal_test_core
+      idp_catalog: aal_test_idp
+      default_catalog: aal_test_default
+    presets:
+      trigger_pause_status: PAUSED
+      tags:
+        environment: test
+        deployed_by: ci-cd
+
+  uat:
+    mode: production
+    workspace:
+      host: https://adb-7405610148477285.5.azuredatabricks.net
+      root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+    # TODO: add permissions (platform-governance viewer group, CAN_READ) once one exists.
+    variables:
+      tag_remediation_run_as:
+        description: UAT run-as service principal
+        lookup:
+          service_principal: "Allianz Australia_sp-adp-dbx-aal-uat-platform-iac-automation"
+      core_catalog: aal2_test_uat_core
+      idp_catalog: aal2_test_uat_idp
+      default_catalog: aal2_test_uat_default
+    presets:
+      trigger_pause_status: PAUSED
+      tags:
+        environment: uat
+        deployed_by: ci-cd
+
+  preprod:
+    mode: production
+    workspace:
+      host: https://adb-7405618759753200.0.azuredatabricks.net
+      root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+    # TODO: add permissions (platform-governance viewer group, CAN_READ) once one exists.
+    variables:
+      tag_remediation_run_as:
+        description: Preprod run-as service principal
+        lookup:
+          service_principal: "Allianz Australia_sp-adp-dbx-aal-prp-platform-iac"
+      core_catalog: aal_prp_core
+      idp_catalog: aal_prp_idp
+      default_catalog: aal_prp_default
+    presets:
+      trigger_pause_status: PAUSED
+      tags:
+        environment: preprod
+        deployed_by: ci-cd
+
+  prod:
+    mode: production
+    workspace:
+      host: https://adb-7405609523749385.5.azuredatabricks.net
+      root_path: /Workspace/platform_governance/.bundle/${bundle.name}/${bundle.target}
+    # TODO: add permissions (platform-governance viewer group, CAN_READ) once one exists.
+    variables:
+      tag_remediation_run_as:
+        description: Prod run-as service principal
+        lookup:
+          service_principal: "Allianz Australia_sp-adp-dbx-aal-prod-platform-iac"
+      core_catalog: aal_prod_core
+      idp_catalog: aal_prod_idp
+      default_catalog: aal_prod_default
+    git:
+      branch: main
+    presets:
+      tags:
+        environment: prod
+        deployed_by: ci-cd

@@ -1,0 +1,7 @@
+{
+"com_product_ref":["asic_value string","asic_top_product string","asic_product string","afca_product string","asic_product_reporting_status string"],
+"com_category_ref":["asic_value string","asic_top_category string","asic_category string","afca_category string","orig_top_category string","orig_complaint_category string"],
+"com_bu_ref":["business_unit_respond string","business_unit_reporting string","business_unit_grouped string","regulator string","idr_regulator_duedate string","type string","asic_branding string","asic_report_by string","asic_reporting_status string"],
+"com_outcome_ref":["respond_outcome string","asic_flag string","in_favour_of_outcome string"],
+"com_outcome_priority_ref":["in_favour_of_outcome string","priority string"]
+}

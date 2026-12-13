@@ -1,0 +1,1042 @@
+CLM_TYPE,EFF_DATE,AAL_PAYMNT_CODE_DSCR,EXP_DATE,QLD_CLAVEQ_MAPPING,NSWSA_CLAVED_MAPPING,CARA
+-9,01/01/2017,Physiotherapy Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-8,01/01/2017,Physiotherapy Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-7,01/01/2017,Physiotherapy Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-6,01/01/2017,Physiotherapy Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-5,01/01/2017,Physiotherapy Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-4,01/01/2017,Physiotherapy Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-3,01/01/2017,Psychology Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-2,01/01/2017,Psychology Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-1,01/01/2017,Psychology Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+$0,15/04/2018,CTP Voc - Transition to work,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+-0,01/01/2017,Physiotherapy Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+%1,01/01/2017,Domestic Care Services,31/12/9999,OUT_POCKT_PAST_MED,,Care
+%2,01/01/2017,Domestic Care Services,31/12/9999,OUT_POCKT_PAST_MED,,Care
+%3,01/01/2017,Personal Care Services,31/12/9999,OUT_POCKT_PAST_MED,,Care
+%4,01/01/2017,Personal Care Services,31/12/9999,OUT_POCKT_PAST_MED,,Care
+%5,01/01/2017,Future Care,31/12/9999,OUT_POCKT_PAST_MED,,Care
+%6,01/01/2017,Past Care,31/12/9999,OUT_POCKT_PAST_MED,,Care
+1,01/01/2017,Future Economic Loss,31/12/9999,ECO_LOSS_PAST_EARNS,,Future Economic Loss ( Common Law )
+$1,01/01/2017,Rehabilitation Patient,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
++1,01/01/2017,Non Economic Loss,31/12/9999,NON_ECO,,Non Economic Loss
++2,01/01/2017,Float to CTP Care for EBA1,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+$2,01/01/2017,Vocational and RTW Support,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
++3,01/01/2017,Insurer recover float.,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+$3,01/01/2017,Vocational and RTW Support,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+03,01/10/2016,WORKERS COMPENSATION PAYBACK,31/12/9999,WORK_COMP_BAL,,
+$4,15/04/2018,CTP Voc - Work Trial,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+04,01/10/2016,OTHER INSURER DEDUCTIONS,31/12/9999,MGMT_COST_BAL,,
+$5,15/04/2018,CTP Voc - Work Trial,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$6,15/04/2018,CTP Voc - Recover at Work Assist,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$7,15/04/2018,CTP Voc - Recover at Work Assist,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$8,15/04/2018,CTP Voc - Jobcover Placement,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$9,15/04/2018,CTP Voc - Jobcover Placement,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+23,01/01/1989,G-V-K (PAST),31/12/9999,OTHER_EXP_BAL,,
+24,01/07/2000,G-V-K (FUTURE),31/12/9999,OTHER_EXP_BAL,,
+29,01/07/2000,ADVANCE PAYMENT TO CLAIMANT,31/12/9999,ECO_LOSS_PAST_EARNS,,
+30,01/07/2000,MEDICO/LEGAL ARRANGED BY ALLIA,31/12/9999,MGMT_COST_BAL,,
+31,01/07/2000,REHAB-MEDICAL-ALLIANZ TAX INV,30/06/2008,OUT_POCKT_REHAB,,
+31,01/07/2008,REHAB - MEDICAL ALLIANZ TAX INV,31/12/9999,OUT_POCKT_REHAB,,
+32,01/01/1989,REHAB PHYSIO - ALLIANZ TAX INV,30/06/2000,OUT_POCKT_REHAB,,
+32,01/07/2000,REHAB-PHYSIO-ALLIANZ TAX INV,30/06/2008,OUT_POCKT_REHAB,,
+32,01/07/2008,REHAB PHYSIO - ALLIANZ TAX INV,31/12/9999,OUT_POCKT_REHAB,,
+33,01/07/2000,REHAB-CHIRO-ALLIANZ TAX INV,30/06/2008,OUT_POCKT_REHAB,,
+33,01/07/2008,REHAB - CHIRO-ALLIANZ TAX INV,31/12/9999,OUT_POCKT_REHAB,,
+34,01/07/2008,REHAB - PHYSIO/PSYCH-ALLIANZ TAX,31/12/9999,OUT_POCKT_REHAB,,
+34,01/07/1989,REHAB - PHYSIO/PSYCH-ALLIANZ TAX,30/06/2000,OUT_POCKT_REHAB,,
+34,01/07/2000,REHAB-PHYSIO/PSYCH-ALLIANZ TAX,30/06/2008,OUT_POCKT_REHAB,,
+35,01/07/2000,REHAB-PAIN MGT-ALLIANZ TAX INV,30/06/2008,OUT_POCKT_REHAB,,
+35,01/07/2008,REHAB - PAIN MGT-ALLIANZ INV,31/12/9999,OUT_POCKT_REHAB,,
+36,01/01/1989,REHAB - OTHER-ALLIANZ TAX INV,30/06/2000,OUT_POCKT_REHAB,,
+36,01/07/2000,REHAB-OTHER-ALLIANZ TAX INV,30/06/2008,OUT_POCKT_REHAB,,
+36,01/07/2008,REHAB - OTHER-ALLIANZ TAX INV,31/12/9999,OUT_POCKT_REHAB,,
+37,01/07/2000,ARTIFICL AIDS-ALLIANZ TAX INV,31/12/9999,OTHER_EXP_BAL,,
+38,01/07/1989,PERSONAL NEEDS-ALLIANZ TAX INV,31/12/9999,OTHER_EXP_BAL,,
+39,01/07/2000,PAST ECONOMIC LOSS,31/12/9999,OUT_POCKT_REHAB,,
+40,01/01/1989,ECONOMIC LOSS - FUTURE,31/12/9999,ECO_LOSS_FUTURE_EARNS,,
+41,01/07/1989,ECONOMIC LOSS - PAST,31/12/9999,ECO_LOSS_PAST_EARNS,,
+42,01/01/1989,GENERAL DAMAGES,31/12/9999,NON_ECO,,
+43,01/07/2000,COMPENSATION TO RELATIVES,31/12/9999,OTHER_EXP_BAL,,
+44,01/01/1989,MEDICAL TREATMENT,30/06/2000,OUT_POCKT_PAST_MED,,
+44,01/07/2000,MEDICAL TREATMENT,30/06/2008,OUT_POCKT_PAST_MED,,
+44,01/07/2008,MEDICAL TREATMENT,31/12/9999,OUT_POCKT_PAST_MED,,
+45,01/01/1989,MEDICAL REVIEW,31/12/9999,MGMT_COST_BAL,,
+46,01/07/2000,COMBROOK (MR),31/12/9999,MGMT_COST_BAL,,
+47,01/07/2000,PHARMACEUTICAL,30/06/2008,OUT_POCKT_PAST_MED,,
+47,01/07/2008,PHARMACEUTICAL,31/12/9999,OUT_POCKT_PAST_MED,,
+48,01/07/2000,NON ATTENDANCE FEE,31/12/9999,OUT_POCKT_PAST_MED,,
+49,01/07/2000,NON NSW HOSPITAL,31/12/9999,NONNSW_HOSP_BAL,,
+50,01/07/2000,REHABILITATION TREATMENT,30/06/2008,OUT_POCKT_REHAB,,
+50,01/07/2008,REHABILIATION TREATMENT,31/12/9999,OUT_POCKT_REHAB,,
+51,01/07/2000,REHABILITATION REVIEW,30/06/2008,MGMT_COST_BAL,,
+51,01/07/2008,REHABILITATION REVIEW,31/12/9999,MGMT_COST_BAL,,
+52,01/07/2000,COMBROOK (REHABILITATION),30/06/2008,OUT_POCKT_REHAB,,
+52,01/07/2008,COMBROOK (REHABILITATION),31/12/9999,OUT_POCKT_REHAB,,
+53,01/07/2000,REGENT MAA TACS CODES,31/12/9999,OUT_POCKT_REHAB,,
+54,01/01/1989,FUTURE CARE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+55,01/07/1989,NSW LEGAL COSTS (DEF) MMI,31/12/9999,LEGAL_MMI_BAL,,
+56,01/01/1990,LEGAL COSTS CLMANTS(PLAINTIFF),31/12/9999,LEGAL_CLMNT_BAL,,
+57,01/01/1989,ARTIFICIAL AIDS,31/12/9999,OTHER_EXP_BAL,,
+58,01/07/2000,TRANSPORT,30/06/2017,OTHER_EXP_BAL,,
+58,01/07/2017,TRANSPORT,31/12/9999,OTHER_EXP_BAL,,
+59,01/07/2000,INVESTIGATION (OBS),30/06/2017,MGMT_COST_BAL,,
+59,01/07/2017,INVESTIGATION (OBS),31/12/9999,MGMT_COST_BAL,,
+60,01/07/2000,INVESTIGATION (FACTUAL),30/06/2017,MGMT_COST_BAL,,
+60,01/07/2017,INVESTIGATION (FACTUAL),31/12/9999,MGMT_COST_BAL,,
+61,01/07/2000,POLICE REPORTS,31/12/9999,MGMT_COST_BAL,,
+62,01/07/2017,FUNERAL,31/12/9999,OTHER_EXP_BAL,,
+62,01/07/2000,FUNERAL,30/06/2017,OTHER_EXP_BAL,,
+63,01/07/2000,INTERPRETER,30/06/2017,MGMT_COST_BAL,,
+63,01/07/2017,INTERPRETER,31/12/9999,MGMT_COST_BAL,,
+64,01/07/1989,HOUSE RENOVATIONS,31/12/9999,OTHER_EXP_BAL,,
+65,01/01/1989,CAR RENOVATIONS,31/12/9999,OTHER_EXP_BAL,,
+66,01/07/1989,PERSONAL NEEDS,31/12/9999,OTHER_EXP_BAL,,
+67,01/07/2000,STAMP DUTY ON DEED OF RELEASE,31/12/9999,MGMT_COST_BAL,,
+68,01/07/1989,WORKERS COMPENSATION,31/12/9999,WORK_COMP_BAL,,
+69,01/07/2000,QLD LEGAL COSTS DEFENDANTS SOL,31/12/9999,LEGAL_MMI_BAL,,
+70,01/07/2000,QLD LEGAL COSTS DEFENDANTS BAR,31/12/9999,LEGAL_MMI_BAL,,
+71,01/07/2000,QLD LEGAL COSTS DEFENDANT OTH,31/12/9999,LEGAL_MMI_BAL,,
+72,01/07/2000,QLD UNAPPORTIONED O/OF COURT S,31/12/9999,LEGAL_MMI_BAL,,
+73,01/07/2000,GRIFFITHS -V- KERKEMEYER,31/12/9999,OTHER_EXP_BAL,,
+74,01/07/2000,HOSPITAL - PUBLIC,31/12/9999,OTHER_EXP_BAL,,
+75,01/07/2000,LEGAL COSTS - BARRISTERS,31/12/9999,LEGAL_CLMNT_BAL,,
+76,01/07/2000,LEGAL COSTS - MEDICO-LEGAL,31/12/9999,LEGAL_CLMNT_BAL,,
+77,01/07/2000,LEGAL COSTS - OTHER OUTLAYS,31/12/9999,LEGAL_CLMNT_BAL,,
+78,01/01/1989,LEGAL COSTS - BARRISTERS,31/12/9999,LEGAL_MMI_BAL,,
+79,01/01/1989,LEGAL COSTS - MEDICO-LEGAL,31/12/9999,LEGAL_MMI_BAL,,
+80,01/07/1989,LEGAL COSTS - OTHER OUTLAYS,31/12/9999,LEGAL_MMI_BAL,,
+81,01/07/2000,REHABILITATION - MEDICAL,30/06/2008,OUT_POCKT_REHAB,,
+81,01/07/2008,REHABILITATION - MEDICAL,31/12/9999,OUT_POCKT_REHAB,,
+82,01/07/2000,REHABILITATION - PHYSIO.,30/06/2008,OUT_POCKT_REHAB,,
+82,01/07/2008,REHABILITATION - PHYSIO,31/12/9999,OUT_POCKT_REHAB,,
+83,01/07/2000,REHABILITATION - CHIRO.,30/06/2008,OUT_POCKT_REHAB,,
+83,01/07/2008,REHABILITATION - CHIRO.,31/12/9999,OUT_POCKT_REHAB,,
+84,01/07/2000,REHABILITATION - PHYSIO/PSYCH.,30/06/2008,OUT_POCKT_REHAB,,
+84,01/07/2008,REHABILITATION - PHYSIO/PSYCH.,31/12/9999,OUT_POCKT_REHAB,,
+85,01/07/2000,REHABILITATION - PAIN MGT.,30/06/2008,OUT_POCKT_REHAB,,
+85,01/07/2008,REHABILITATION - PAIN MGT.,31/12/9999,OUT_POCKT_REHAB,,
+86,01/01/1989,REHABILITATION - OTHER THERAPY,30/06/2000,OUT_POCKT_REHAB,,
+86,01/07/2000,REHABILITATION - OTHER THERAPY,30/06/2008,OUT_POCKT_REHAB,,
+86,01/07/2008,REHABILITATION - OTHER THERAPY,31/12/9999,OUT_POCKT_REHAB,,
+87,01/07/2000,TREATMENT - PHYSIO.,30/06/2008,OUT_POCKT_PAST_MED,,
+87,01/07/2008,TREATMENT - PHYSIO,31/12/9999,OUT_POCKT_PAST_MED,,
+88,01/07/2000,TREATMENT - CHIRO.,30/06/2008,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+88,01/07/2008,TREATMENT - CHIRO.,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+89,01/07/2000,TREATMENT - OCC.THERAPY,30/06/2008,OUT_POCKT_PAST_MED,,
+89,01/07/2008,TREATMENT - OCC. THERAPY,31/12/9999,OUT_POCKT_PAST_MED,,
+90,01/07/2008,TREATMENT - PHYSIO/PSYCH.,31/12/9999,OUT_POCKT_PAST_MED,,
+90,01/07/2000,TREATMENT - PHYSIO/PSYCH.,30/06/2008,OUT_POCKT_PAST_MED,,
+91,01/07/2000,TREATMENT - PAIN MGT. PROGRAM,30/06/2008,OUT_POCKT_PAST_MED,,
+91,01/07/2008,TREATMENT - PAIN MGT. PROGRAM,31/12/9999,OUT_POCKT_PAST_MED,,
+92,01/07/2008,TREATMENT - OTHER THERAPIES,31/12/9999,OUT_POCKT_PAST_MED,,
+92,01/07/2000,TREATMENT - OTHER THERAPIES,30/06/2008,OUT_POCKT_PAST_MED,,
+93,01/07/2000,ANF COSTS - MEDICAL,31/12/9999,OUT_POCKT_PAST_MED,,
+94,01/07/2000,ANF COSTS - PHYSIO/CHIRO.,31/12/9999,OUT_POCKT_PAST_MED,,
+95,01/07/2000,ANF COSTS - OTHER TREATMENT,31/12/9999,OUT_POCKT_PAST_MED,,
+96,01/07/2000,MOTOR ACCIDENTS ASSESSMENT,31/12/9999,MGMT_COST_BAL,,
+97,01/07/2000,CLAIMS ASSESSMENT & RESOLUTION,31/12/9999,MGMT_COST_BAL,,
+!1,01/01/2017,Funds Management,31/12/9999,OTHER_EXP_BAL,,Funds Management
+"""1",01/01/2017,Home Modifications,31/12/9999,OTHER_EXP_BAL,,Home/Vehicle Modifications
+"""2",01/01/2017,Home Modifications,31/12/9999,OTHER_EXP_BAL,,Home/Vehicle Modifications
+"""3",01/01/2017,Vehicle Modifications,31/12/9999,OTHER_EXP_BAL,,Home/Vehicle Modifications
+"""4",01/01/2017,Vehicle Modifications,31/12/9999,OTHER_EXP_BAL,,Home/Vehicle Modifications
+#1,01/01/2017,LEGAL COSTS -  Review of Earning Capacity Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+#2,01/01/2017,LEGAL COSTS - Claimant - Other,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+#3,01/02/2020,Claimant - Miscellaneous Claims Matters ? Death or injury on,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+#4,01/02/2020,Claimant - Miscellaneous Claims Matters ? No fault accident,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+#5,01/02/2020,Claimant - Miscellaneous Claims Matters ? Other liability no,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+$A,15/04/2018,CTP Voc - Transition to work,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$C,01/01/2019,Workplace Modification,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$D,01/01/2019,Workplace Modification,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$E,01/01/2019,Educational Facility Modification,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$F,01/01/2019,Educational Facility Modification,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$G,01/01/2019,Education and Training,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+$H,01/01/2019,Education and Training,31/12/9999,OUT_POCKT_PAST_MED,,Rehabilitation
+&1,01/01/2017,Interpreter Services - Investigations and Medico Legal,31/12/9999,NONNSW_HOSP_BAL,,Insurer Medico Legal
+&2,01/01/2017,Independent Insurer Medico Legal Report & Examination,31/12/9999,NONNSW_HOSP_BAL,,Insurer Medico Legal
+&3,01/01/2017,Joint Insurer-Claimant Medico Legal Report & Examination,31/12/9999,NONNSW_HOSP_BAL,,Insurer Medico Legal
+&4,01/02/2020,Non-AHP Medico Legal Reports,31/12/9999,NONNSW_HOSP_BAL,,Insurer Medico Legal
+(1,01/01/2017,Past Economic Loss,31/12/9999,ECO_LOSS_PAST_EARNS,,Past Economic Loss ( Common Law )
+(2,01/01/2017,Centrelink payback - Common law settlements,31/12/9999,ECO_LOSS_PAST_EARNS,,Past Economic Loss ( Common Law )
+(3,01/01/2017,Other insurer payback - Loss of Wages,31/12/9999,ECO_LOSS_PAST_EARNS,,Past Economic Loss ( Common Law )
+(4,01/01/2017,Workers compensation recoveries (S151z) - Loss of Wages,31/12/9999,ECO_LOSS_PAST_EARNS,,Past Economic Loss ( Common Law )
+)1,01/01/2017,Funeral Expenses,31/12/9999,OTHER_EXP_BAL,,Funeral
+)2,01/01/2017,Funeral Expenses,31/12/9999,OTHER_EXP_BAL,,Funeral
+*0,01/01/2019,Weekly Payments - Transferred Claims,31/12/9999,WORK_COMP_BAL,,Loss of Income ( Stat Benefits )
+*1,01/01/2017,Centrelink payback - statutory benefits,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*2,01/01/2017,Weekly Payments - PI - 95% of pre-injury earnings (1st),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*3,01/01/2017,Weekly Payments - PI- 85% of pre-injury earnings (2nd),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*4,01/01/2017,Weekly Payments - TI - 95% of pre-injury earnings   (1st),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*5,01/01/2017,Weekly Payments - TI - 80% of pre-injuury earnings (2nd),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*6,01/01/2017,Weekly Payments - PI - Interim payments (1st),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*7,01/01/2017,Weekly Payments - TI - Interim payments (1st),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+*8,01/01/2019,Weekly Payments - Transferred Claims,31/12/9999,WORK_COMP_BAL,,Loss of Income ( Stat Benefits )
+*9,01/01/2019,Weekly Payments - Transferred Claims,31/12/9999,WORK_COMP_BAL,,Loss of Income ( Stat Benefits )
+*A,01/02/2019,Weekly Benefits - Interstate Claims,31/12/9999,WORK_COMP_BAL,,Loss of Income ( Stat Benefits )
+/0,01/01/2017,Other Allied Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/1,01/01/2017,Hydrotherapy Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/2,01/01/2017,Imaging - X-ray,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/3,01/01/2017,Imaging - Ultra Sound,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/4,01/01/2017,Imaging - MRI,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/5,01/01/2017,Imaging - CT,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/6,01/01/2017,Imaging - Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/7,01/01/2017,Occupational Therapy Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/8,01/01/2017,Occupational Therapy Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/9,01/01/2017,Other Allied Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/A,01/01/2017,Optometry Services,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/B,01/01/2017,Spectacles,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/C,01/01/2017,Artificial Eye,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/D,01/01/2017,Visual Mobility Aids / Services,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/E,01/01/2017,Visual Mobility Aids / Services,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/F,01/01/2017,Osteopathy Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/G,01/01/2017,Osteopathy Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/H,01/01/2017,Osteopathy Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/I,01/01/2017,Osteopathy Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/J,01/01/2017,Osteopathy Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/K,01/01/2017,Osteopathy Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/L,01/01/2017,Osteopathy Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/M,01/01/2017,Home Visit - Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/N,01/01/2017,Home Visit - Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/O,01/01/2017,Home Visit - Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/P,01/01/2017,Home Visit - Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/Q,01/01/2017,Home Visit - Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/R,01/01/2017,Osteopathy Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/S,01/01/2017,Osteopathy Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/T,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/U,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/V,01/01/2017,Not Otherwise Classified Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/W,01/01/2017,Not Otherwise Classified Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/X,01/01/2017,Psychology Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/Y,01/01/2017,Psychology Subsequent Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+/Z,01/01/2017,Psychology Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+:0,01/01/2017,Claimant - MRM - Recoverable statutory benefits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:1,01/01/2017,LEGAL COSTS - Claimant - Common Law,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:2,01/01/2017,Claimant - Merit Review Matters - Funeral Expenses,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:3,01/01/2017,Claimant - MRM - The amount of weekly payments,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:4,01/01/2017,Claimant - MRM - Cessation re Pending Damages Claim,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:5,01/01/2017,Claimant - MRM - Retirement age termination,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:6,01/01/2017,Claimant - MRM - Suspension re medical evidence,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:7,01/01/2017,Claimant - MRM - Suspension re work fitness evidence,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:8,01/01/2017,Claimant - MRM - Suspension re rehabilitation,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:9,01/01/2017,Claimant - Merit Review Matters - Insurer notice periods,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:A,01/01/2017,Claimant - Merit Review Matters - Refund of weekly payments,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:B,01/01/2017,Claimant - MRM - Weekly benefits outside Australia,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:C,01/01/2017,Claimant - Merit Review Matters - Variation of weeklies,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:D,01/01/2017,Claimant - MRM - Cost of treatment and care,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:E,01/01/2017,Claimant - Merit Review Matters - Gratuitous services,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:F,01/01/2017,Claimant - Merit Review Matters - Verification of expenses,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:G,01/01/2017,Claimant - MRM - Treatment & care within time,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:H,01/01/2017,Claimant - MRM - Treatment and care authorised,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:I,01/01/2017,Claimant - MRM - Treatment & care compensated,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:J,01/01/2017,Claimant - MRM - Treatment and care  amount payable,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:K,01/01/2017,Claimant - Merit Review Matters - Treatment & care limits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:L,01/01/2017,Claimant - Merit Review Matters - Excluded treatment & care,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:M,01/01/2017,Claimant - MRM - Treatment & care outside Australia,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:N,01/01/2017,Claimant - Merit Review Matters - Benefits reduced re Death,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:O,01/01/2017,Claimant - Merit Review Matters - No Benefits if WC payable,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:P,01/01/2017,Claimant - MRM - No Benefits if vehicle uninsured,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:Q,01/01/2017,Claimant - MRM - Mental harm limits on benefits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:R,01/01/2017,Claimant - MRM - Ceasing Stat benefits re Damages claim,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:S,01/01/2017,Claimant - Merit Review Matters - Return to work benefits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:T,01/01/2017,Claimant - MRM - Suspension re Claimant not minimising loss,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:U,01/01/2017,Claimant - Merit Review Matters - Insurer delaying offer,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:V,01/01/2017,Claimant - MRM - Claimants duty to cooperate,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:W,01/01/2017,Claimant - MRM - Claimants duty to give particulars,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:X,01/01/2017,Claimant - MRM - Insurer direction re particulars,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:Y,01/01/2017,Claimant - Merit Review Matters - Reinstatement of a claim,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+:Z,01/01/2017,Claimant - MRM - Panel Review of single merit review,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;0,01/01/2017,Claimant - MCM - Due Inquiry & Search,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;1,01/01/2017,Claimant - Merit Review Matters - Legal Costs,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;2,01/01/2017,Claimant - MAM - Permanent Impairment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;3,01/01/2017,Claimant - MAM - Treatment & Care R&N,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;4,01/01/2017,Claimant - MAM - Treatment improving recovery,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;5,01/01/2017,Claimant - MAM - Earning Capacity Impairment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;6,01/01/2017,Claimant - Medical Assessment Matters - Minor injury,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;7,01/01/2017,Claimant - MAM - Further medical assessment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;8,01/01/2017,Claimant - MAM - Panel Review of single medical assessment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;9,01/01/2017,Claimant - MAM - Non binding opinions,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;A,01/01/2017,Claimant - MCM - Has ND lost the right to reject a claim,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;B,01/01/2017,Claimant - MCM - Is death or Injury from a NSW accident,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;C,01/01/2017,Claimant - MCM - Recovery from at fault vehicle insurer,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;D,01/01/2017,Claimant - MCM - Was accident the fault of another,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;E,01/01/2017,Claimant - MCM - Is injured person mostly at fault,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;F,01/01/2017,Claimant - MCM - Serious driving offence exclusion,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;G,01/01/2017,Claimant - MCM - Reduction for contrib negligence,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;H,01/01/2017,Claimant - MCM - Non compliance with duties,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;I,01/01/2017,Claimant - MCM - Accident Verification,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;J,01/01/2017,Claimant - MCM - Giving Notice of Claim,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;K,01/01/2017,Claimant - MCM - Statutory benefits claim time limits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;L,01/01/2017,Claimant - MCM - Damages claim time limits,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;M,01/01/2017,Claimant - MCM - Notice of Claim format,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;N,01/01/2017,Claimant - CAM - Damages Settlement Approval,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;O,01/01/2017,Claimant - Claim Assessment Matters - Damages Assessment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;P,01/01/2017,Claimant - CAM - Exemption from Damages Assessment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;Q,01/01/2017,Claimant - CAM - Further Damages Assessment,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;R,01/01/2017,LEGAL COSTS -Review of Treatment and Rehab Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;S,01/01/2017,LEGAL COSTS - Claimant - Review of Care Decison,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;T,01/01/2017,LEGAL COSTS - Review of Pre-Accident Wage Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;U,01/01/2017,LEGAL COSTS-Review of Statutory Benefits Liability Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;V,01/01/2017,LEGAL COSTS -Review of Common Law Liability Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;W,01/01/2017,LEGAL COSTS - Claimant - Review of Procedual Issue,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;X,01/01/2017,LEGAL COSTS - Claimant - Review of Minor Injury Decision,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;Y,01/01/2017,LEGAL COSTS - Claimant - Review of Contributory Negligence,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+;Z,01/01/2017,LEGAL COSTS - Claimant - Review of WPI,31/12/9999,LEGAL_CLMNT_BAL,,Claimant Legal
+?0,01/01/2017,Insurer - MAM - Panel Review of single medical assessment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?1,01/01/2017,Insurer - Merit Review Matters - Reinstatement of a claim,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?2,01/01/2017,Insurer - MRM - Panel Review of single merit review,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?3,01/01/2017,Insurer - Merit Review Matters - Legal Costs,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?4,01/01/2017,Insurer - Medical Assessment Matters - Permanent Impairment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?5,01/01/2017,Insurer - Medical Assessment Matters - Treatment & Care R&N,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?6,01/01/2017,Insurer - MAM - Treatment improving recovery,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?7,01/01/2017,Insurer - MAM - Earning Capacity Impairment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?8,01/01/2017,Insurer - Medical Assessment Matters - Minor injury,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?9,01/01/2017,Insurer - MAM - Further medical assessment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?A,01/01/2017,Insurer - Medical Assessment Matters - Non binding opinions,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?B,01/01/2017,Insurer - MCM - Due Inquiry & Search,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?C,01/01/2017,Insurer - MCM - Has ND lost the right to reject a claim,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?D,01/01/2017,Insurer - MCM - Is death or Injury from a NSW accident,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?E,01/01/2017,Insurer - MCM - Recovery from at fault vehicle insurer,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?F,01/01/2017,Insurer - MCM - Was accident the fault of another,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?G,01/01/2017,Insurer - MCM - Is injured person mostly at fault,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?H,01/01/2017,Insurer - MCM - Serious driving offence exclusion,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?I,01/01/2017,Insurer - MCM - Reduction for contrib negligence,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?J,01/01/2017,Insurer - MCM - Non compliance with duties,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?K,01/01/2017,Insurer - MCM - Accident Verification,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?L,01/01/2017,Insurer - MCM - Giving Notice of Claim,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?M,01/01/2017,Insurer - MCM - Statutory benefits claim time limits,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?N,01/01/2017,Insurer - MCM - Damages claim time limits,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?O,01/01/2017,Insurer - MCM - Notice of Claim format,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?P,01/01/2017,Insurer - CAM - Damages Settlement Approval,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?Q,01/01/2017,Insurer - Claim Assessment Matters - Damages Assessment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?R,01/01/2017,Insurer - CAM - Exemption from Damages Assessment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?S,01/01/2017,Insurer - CAM - Further Damages Assessment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+?T,01/02/2020,Insurer - Miscellaneous Claims Matters ? Death or injury on,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+?U,01/02/2020,Insurer - Miscellaneous Claims Matters ? No fault accident,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+?V,01/02/2020,Insurer - Miscellaneous Claims Matters ? Other liability not,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+@0,01/01/2017,Chiropractic Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@1,01/01/2017,Counselling Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@2,01/01/2017,Counselling Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@3,01/01/2017,Counselling Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@4,01/01/2017,Counselling Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@5,01/01/2017,Chiropractic Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@6,01/01/2017,Chiropractic Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@7,01/01/2017,Chiropractic Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@8,01/01/2017,Chiropractic Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@9,01/01/2017,Chiropractic Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@A,01/01/2017,Chiropractic Group Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@B,01/01/2017,Home Visit - Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@C,01/01/2017,Home Visit - Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@D,01/01/2017,Home Visit - Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@E,01/01/2017,Home Visit - Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@F,01/01/2017,Home Visit - Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@G,01/01/2017,Chiropractic Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@H,01/01/2017,Chiropractic Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@I,01/01/2017,Activity program Assessment or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@J,01/01/2017,Activity program Assessment or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@K,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@L,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@M,01/01/2017,Consultation and Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@N,01/01/2017,Replacement Prosthetics,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@O,01/01/2017,Replacement Prosthetics,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@P,01/01/2017,Initial consultation and treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@Q,01/01/2017,Initial consultation and treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@R,01/01/2017,Standard consultation and treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@S,01/01/2017,Standard consultation and treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@T,01/01/2017,Reduced Supervision Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@U,01/01/2017,Reduced Supervision Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@V,01/01/2017,Group Session,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@W,01/01/2017,Group Session,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@X,01/01/2017,Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@Y,01/01/2017,Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+@Z,01/01/2017,Hydrotherapy Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+\0,01/02/2020,Rehabilitation Patient,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+\1,01/01/2017,Treatment Provider & Treatment related Claimant Travel,14/04/2018,OUT_POCKT_PAST_MED,,Treatment
+\2,01/01/2017,Treatment Provider & Treatment related Claimant Travel,14/04/2018,OUT_POCKT_PAST_MED,,Treatment
+\3,01/02/2020,Identified delay Treatment recovery payment code,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+\4,01/02/2020,Identified delay Treatment recovery payment code,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+\5,01/02/2020,Identified delay Care recovery payment code,31/12/9999,OUT_POCKT_PAST_MED,,Care
+\6,01/02/2020,Identified delay Care recovery payment code,31/12/9999,OUT_POCKT_PAST_MED,,Care
+\8,01/02/2020,Treatment and care costs to be reimbursed to CTP Care in lum,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+\9,01/02/2020,Treatment and care costs to be reimbursed to CTP Care in lum,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]0,01/01/2017,General Practitioner Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]1,01/01/2017,Aids & Appliances,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]2,01/01/2017,Nursing Services,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]3,01/01/2017,Nursing Services,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]4,01/01/2017,Future Treatment Expenses,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]5,01/01/2017,General Practitioner Consultation Level A,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]6,01/01/2017,General Practitioner Consultation Level B,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]7,01/01/2017,General Practitioner Consultation Level C,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]8,01/01/2017,General Practitioner Consultation Level D,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]9,01/01/2017,General Practitioner Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]A,01/01/2017,General Practitioner Medical Certificate,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]B,01/01/2017,General Practitioner Medical Certificate,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]C,01/01/2017,General Practitioner Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]D,01/01/2017,General Practitioner Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]E,01/01/2017,Interpreter Services relating to Treatment & Rehab,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]F,01/01/2017,Interpreter Services relating to Treatment & Rehab,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]G,01/01/2017,Pharmaceutical Services & Medications,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]H,01/01/2017,Surgical Patient,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]I,01/01/2017,Psychiatric Patient,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]J,01/01/2017,Other patient (medical),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]K,01/01/2017,Day Patient,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]L,01/01/2017,Intensive Care Unit,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]M,01/01/2017,Theatre Fees,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]N,01/01/2017,Past Treatment Expenses,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]O,01/01/2017,Public Hospital Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]P,01/01/2017,Health fund payback,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]Q,01/01/2017,Medicare payback,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]R,01/01/2017,Other insurer payback - Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]S,01/01/2017,Workers compensation recoveries (S151z) - Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]T,01/01/2017,Acupuncture Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]U,01/01/2017,Aids & Appliances,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]V,01/01/2017,Aids & Appliances,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]W,01/01/2017,Anaesthesia Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]X,01/01/2017,Ambulance Expenses,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]Y,01/01/2017,Counselling Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+]Z,01/01/2017,Counselling Subsequent Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+{1,01/01/2017,Investigations,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{2,01/01/2017,Treating Medical Report/Notes,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{3,15/04/2018,Surveillance Investigation,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{4,15/04/2018,Factual Investigation,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{5,15/04/2018,Investigation - other reports,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{A,01/01/2019,CLEARING HOUSE - DIVISION 11,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+{B,01/01/2019,CLEARING HOUSE - SHARING DIV79,31/12/9999,MGMT_COST_BAL,,Insurer Investigation
+}0,01/01/2017,Insurer - MRM - Suspension re rehabilitation,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}1,01/01/2017,LEGAL COSTS - Insurer (SOLICITORS) - Common Law,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}2,01/01/2017,LEGAL COSTS - Insurer (BARRISTERS) - Common Law,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}3,01/01/2017,LEGAL COSTS - Insurer (OTHER OUTLAYS) - Common Law,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}4,01/01/2017,Insurer - Merit Review Matters - Funeral Expenses,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}5,01/01/2017,Insurer - MRM - The amount of weekly payments,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}6,01/01/2017,Insurer - MRM - Cessation re Pending Damages Claim,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}7,01/01/2017,Insurer - Merit Review Matters - Retirement age termination,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}8,01/01/2017,Insurer - MRM - Suspension re medical evidence,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}9,01/01/2017,Insurer - MRM - Suspension re work fitness evidence,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}A,01/01/2017,Insurer - Merit Review Matters - Insurer notice periods,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}B,01/01/2017,Insurer - MRM - Recoverable statutory benefits,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}C,01/01/2017,Insurer - Merit Review Matters - Refund of weekly payments,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}D,01/01/2017,Insurer - MRM - Weekly benefits outside Australia,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}E,01/01/2017,Insurer - Merit Review Matters - Variation of weeklies,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}F,01/01/2017,Insurer - Merit Review Matters - Cost of treatment and care,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}G,01/01/2017,Insurer - Merit Review Matters - Gratuitous services,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}H,01/01/2017,Insurer - Merit Review Matters - Verification of expenses,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}I,01/01/2017,Insurer - MRM - Treatment & care within time,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}J,01/01/2017,Insurer - MRM - Treatment and care authorised,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}K,01/01/2017,Insurer - MRM - Treatment & care compensated,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}L,01/01/2017,Insurer - MRM - Treatment and care  amount payable,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}M,01/01/2017,Insurer - Merit Review Matters - Treatment & care limits,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}N,01/01/2017,Insurer - Merit Review Matters - Excluded treatment & care,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}O,01/01/2017,Insurer - MRM - Treatment & care outside Australia,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}P,01/01/2017,Insurer - Merit Review Matters - Benefits reduced re Death,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}Q,01/01/2017,Insurer - Merit Review Matters - No Benefits if WC payable,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}R,01/01/2017,Insurer - MRM - No Benefits if vehicle uninsured,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}S,01/01/2017,Insurer - MRM - Mental harm limits on benefits,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}T,01/01/2017,Insurer - MRM - Ceasing Statutory benefits re Damages claim,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}U,01/01/2017,Insurer - Merit Review Matters - Return to work benefits,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}V,01/01/2017,Insurer - MRM - Suspension re Claimant not minimising loss,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}W,01/01/2017,Insurer - Merit Review Matters - Insurer delaying offer,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}X,01/01/2017,Insurer - Merit Review Matters - Claimant duty to cooperate,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}Y,01/01/2017,Insurer - MRM - Claimant duty to give particulars,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+}Z,01/01/2017,Insurer - MRM - Insurer direction re particulars,31/12/9999,LEGAL_MMI_BAL,,Insurer Legal
+>0,01/01/2017,Recoveries-Sharing rec - insurer sharing partner (CH-Sch A),31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>1,01/01/2017,Recoveries - From insured,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>2,01/01/2017,Recoveries - From insured,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>3,01/01/2017,Recoveries - From another party,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>4,01/01/2017,Recoveries - From another party,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>5,01/01/2017,Recoveries - Nominal defendant rec - uninsured owner/driver,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>6,01/01/2017,Recoveries - Nominal defendant rec - uninsured owner/driver,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>7,01/01/2017,Recoveries - Over Payments,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>8,01/01/2017,Recoveries - Over Payments,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>9,01/01/2017,Recoveries-Sharing rec - insurer sharing partner (CH-Sch A),31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>A,01/01/2017,Recoveries - Sharing rec-other CTP insurer outside of CH,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>B,01/01/2017,Recoveries - Sharing rec-other CTP insurer outside of CH,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>C,01/01/2017,Recoveries - Nominal defendant claim (CH- Schedule C),31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>D,01/01/2017,Recoveries - Nominal defendant claim (CH - Schedule C),31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>E,01/01/2017,Recoveries - From interstate insurers for stat benefits,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>F,01/01/2017,Recoveries - From interstate insurers for stat benefits,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>G,15/04/2018,Recovery for CTP Vocational Program,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>H,15/04/2018,Recovery for CTP Vocational Program,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+>I,01/01/2017,Weekly Payments of Transfer,31/12/9999,MGMT_COST_BAL,,Recoveries(Non-Sharing)
+�1,15/04/2018,Treatment & Rehab Travel,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+�2,15/04/2018,Treatment & Rehab Travel,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+�3,15/04/2018,Medicare Payback - Advance Payment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+�4,15/04/2018,Medicare Payback - Valid Charges,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+1A,01/07/2000,INITIAL REHAB NEEDS (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+1B,01/07/2000,MANAGEMENT OF RTW (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+1C,01/07/2000,PHYSICAL REHAB (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+1D,01/07/2000,ACTIVITIES OF DAILY (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+1E,01/07/2000,CASE MANAGEMENT (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+1G,01/07/2000,COMMUNITY ACCESS (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+1G,01/07/2017,COMMUNITY ACCESS (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+2A,01/07/2000,ACTIVITIES OF DAILY(DIV78),30/06/2017,OUT_POCKT_REHAB,,
+2A,01/07/2017,ACTIVITIES OF DAILY(DIV78),31/12/9999,OUT_POCKT_REHAB,,
+2B,01/07/2000,JOB SEEKING (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+2B,01/07/2017,JOB SEEKING (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+2D,01/07/2000,COGNITIVE TRAINING (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+2E,01/07/2000,INTERPRETER SERVICE (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+2G,01/07/2000,DOMESTIC ASSISTANCE (DIV 78),31/12/9999,OTHER_EXP_BAL,,
+3A,01/07/2000,COGNITIVE ASSESSMENT (DIV78),30/06/2017,OUT_POCKT_REHAB,,
+3A,01/07/2017,COGNITIVE ASSESSMENT (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+3B,01/07/2017,VOCATIONAL RETRAINING (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+3B,01/07/2000,VOCATIONAL RETRAINING (DIV78),30/06/2017,OUT_POCKT_REHAB,,
+3D,01/07/2000,COUNSELLING (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+3D,01/07/2017,COUNSELLING (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+3E,01/07/2000,PROVIDER TRAVEL (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+3G,01/07/2000,GARDEN/HOME MAINTEN (DIV 78),30/06/2017,OTHER_EXP_BAL,,
+3G,01/07/2017,GARDEN/HOME MAINTEN (DIV 78),31/12/9999,OTHER_EXP_BAL,,
+4A,01/07/2000,PSYCHO-SOCIAL (DIV78),30/06/2017,OUT_POCKT_REHAB,,
+4A,01/07/2017,PSYCHO-SOCIAL (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+4D,01/07/2000,DRIVING (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+4D,01/07/2017,DRIVING (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+4E,01/07/2000,CLIENT TRAVEL (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+4G,01/07/2000,HOME NURSING (4G),30/06/2017,OTHER_EXP_BAL,,
+4G,01/07/2017,HOME NURSING (4G),31/12/9999,OTHER_EXP_BAL,,
+5A,01/07/2000,REHAB MEDICAL (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+5D,01/07/2000,LEISURE/AVOCATIONAL (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+5G,01/07/2000,PERSONAL ASSISTANCE (DIV 78),30/06/2017,OTHER_EXP_BAL,,
+5G,01/07/2017,PERSONAL ASSISTANCE (DIV 78),31/12/9999,OTHER_EXP_BAL,,
+6A,01/07/1996,PHYSICAL CAPABILITY (DIV78),30/06/2017,OUT_POCKT_REHAB,,
+6A,01/07/2017,PHYSICAL CAPABILITY (DIV78),31/12/9999,OUT_POCKT_REHAB,,
+6D,01/07/2000,PAIN MANAGEMENT (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+6G,01/07/2000,RESPITE (DIV 78),30/06/2017,OTHER_EXP_BAL,,
+6G,01/07/2017,RESPITE (DIV 78),31/12/9999,OTHER_EXP_BAL,,
+7A,01/07/2017,WORKPLACE/EDUCATION (7A),31/12/9999,OUT_POCKT_REHAB,,
+7A,01/07/2000,WORKPLACE/EDUCATION (7A),30/06/2017,OUT_POCKT_REHAB,,
+7D,01/07/2000,TUITION (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+7D,01/07/2017,TUITION (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+7G,01/07/2000,VOCATIONAL SUPPORT (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+7G,01/07/2017,VOCATIONAL SUPPORT (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+8D,01/07/2017,ACCOMMODATION MANAGE (DIV 78),31/12/9999,OUT_POCKT_REHAB,,
+8D,01/07/2000,ACCOMMODATION MANAGE (DIV 78),30/06/2017,OUT_POCKT_REHAB,,
+-A,01/01/2017,Home Visit - Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+A1,01/07/2000,AIDS AND APPLIANCES,31/12/9999,OUT_POCKT_REHAB,OTHER_EXP_BAL,
+A2,01/07/2000,ACTIVITIES OF DAILY LIVING,30/06/2017,OUT_POCKT_REHAB,,
+A2,01/07/2017,ACTIVITIES OF DAILY LIVING,31/12/9999,OUT_POCKT_REHAB,,
+A3,01/07/2000,COGNITIVE,30/06/2017,OUT_POCKT_REHAB,,
+A3,01/07/2017,COGNITIVE,31/12/9999,OUT_POCKT_REHAB,,
+A4,01/07/2000,PSYCHO SOCIAL,30/06/2017,OUT_POCKT_REHAB,,
+A4,01/07/2017,PSYCHO SOCIAL,31/12/9999,OUT_POCKT_REHAB,,
+A5,01/07/2000,REHAB MEDIAL SPECIALIST,31/12/9999,OUT_POCKT_REHAB,,
+A6,01/07/1995,PHYSICAL CAPACITY,30/06/2017,OUT_POCKT_REHAB,,
+A6,01/07/2017,PHYSICAL CAPACITY,31/12/9999,OUT_POCKT_REHAB,,
+A7,01/07/2000,WORKPLACE/EDUCATIONAL,30/06/2017,OUT_POCKT_REHAB,,
+A7,01/07/2017,WORKPLACE/EDUCATIONAL,31/12/9999,OUT_POCKT_REHAB,,
+A8,01/01/2015,SPECIAL DAMAGES,31/12/9999,OUT_POCKT_FUTURE_MED,,
+A9,01/01/2015,SPECIAL DAMAGES,31/12/9999,OUT_POCKT_FUTURE_MED,,
+AA,01/07/2000,AIDS AND APPLIANCES,31/12/9999,OTHER_EXP_BAL,OTHER_EXP_BAL,
+AB,01/01/2015,Ambulance - Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+AD,01/01/2015,Ambulance,31/12/9999,OUT_POCKT_PAST_MED,,
+AH,01/11/2019,EDUCATION & TRAINING,31/12/9999,OUT_POCKT_REHAB,,
+AH,01/01/2015,EDUCATION & TRAINING,31/10/2019,OUT_POCKT_REHAB,,
+AJ,01/11/2019,RETURN TO WORK/FUNCTION REHABILITATION,31/12/9999,OUT_POCKT_REHAB,,
+AJ,01/01/2015,REHABILITATION,31/10/2019,OUT_POCKT_REHAB,,
+AK,01/11/2019,RETURN TO WORK/FUNCTION REHABILIATION,31/12/9999,OUT_POCKT_REHAB,,
+AK,01/01/2015,REHABILITATION,31/10/2019,OUT_POCKT_REHAB,,
+AM,01/11/2019,AMBULANCE,31/12/9999,OUT_POCKT_PAST_MED,,
+AM,01/01/2015,AMBULANCE - NON BULK,31/10/2019,OUT_POCKT_PAST_MED,,
+AN,01/11/2019,FUTURE TREATMENT,31/12/9999,OUT_POCKT_PAST_MED,,
+AN,01/01/2015,FUTURE TREATMENT,31/10/2019,OUT_POCKT_PAST_MED,,
+AO,01/01/2015,Ambulance - Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+AP,01/11/2019,EDUCATION & TRAINING,31/12/9999,OUT_POCKT_REHAB,,
+AP,01/01/2015,EDUCATION & TRAINING,31/10/2019,OUT_POCKT_REHAB,,
+-B,01/01/2017,Home Visit - Standard Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+B1,01/07/1989,MANAGEMENT OF RTW,31/12/9999,OUT_POCKT_REHAB,,
+B2,01/07/2000,JOB SEEKING,30/06/2017,OUT_POCKT_REHAB,,
+B2,01/07/2017,JOB SEEKING,31/12/9999,OUT_POCKT_REHAB,,
+B3,01/07/2000,VOCATIONAL RETRAINING,30/06/2017,OUT_POCKT_REHAB,,
+B3,01/07/2017,VOCATIONAL RETRAINING,31/12/9999,OUT_POCKT_REHAB,,
+C,01/07/1989,RECOVERIES,31/12/9999,NON_ECO,NON_ECO,
+-C,01/01/2017,Home Visit - Initial Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+C1,01/07/2000,PHYSICAL REHAB,31/12/9999,OUT_POCKT_REHAB,,
+C2,01/10/2016,CENTRELINK PAYBACK,31/12/9999,ECO_LOSS_PAST_EARNS,,
+C8,01/07/2000,PAST CARE INCL. HOME CARE,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CA,01/07/2000,PAST CARE INCL. HOME CARE,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CB,01/07/2000,FUTURE CARE INCL. HOME CARE,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CC,01/07/2000,GRIFFITHS -V- KERKEMEYER,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CD,01/01/1989,G V K PAST,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CE,01/01/1989,G V K FUTURE,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CF,01/07/2010,GORDON V SULLIVAN (PAST),31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CG,01/07/2010,GORDON V SULLIVAN (PRESENT),31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+CH,01/11/2019,FUTURE CARE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CH,01/01/2015,FUTURE CARE,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CJ,01/11/2019,FUTURE PERSONAL ASSISTANCE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CJ,01/01/2015,FUTURE PERSONAL ASSISTANCE,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CK,01/11/2019,FUTURE COMMUNITY ACCESS & SUPPORT,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CK,01/01/2015,FUTURE COMMUNITY ACCESS & SUPPORT,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CL,01/07/1989,CENTRELINK,31/12/9999,ECO_LOSS_PAST_EARNS,,
+CM,01/11/2019,CARE RELATED TRAVEL,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CM,01/01/2015,CARE RELATED TRAVEL,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CN,01/11/2019,CARE RELATED TRAVEL,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CN,01/01/2015,CARE RELATED TRAVEL,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CP,01/11/2019,FUTURE HOME HELP (DOMESTIC ASSISTANCE; COOKING),31/12/9999,OUT_POCKT_FUTURE_MED,,
+CP,01/01/2015,FUTURE HOME HELP (DOMESTIC ASSISTANCE; COOKING,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CQ,01/11/2019,FUTURE HOME HELP (GARDENING; HOME MAINTENANCE),31/12/9999,OUT_POCKT_FUTURE_MED,,
+CQ,01/01/2015,FUTURE HOME HELP (GARDENING; HOME MAINTENANCE),31/10/2019,OUT_POCKT_FUTURE_MED,,
+CU,01/11/2019,FUTURE HOME NURSING,31/12/9999,OUT_POCKT_FUTURE_MED,,
+CU,01/01/2015,FUTURE HOME NURSING,31/10/2019,OUT_POCKT_FUTURE_MED,,
+CV,01/01/2015,Past Home Help (Gardening; Home Maintenance),31/12/9999,OUT_POCKT_FUTURE_MED,,
+CW,01/01/2015,Past Home Help (Gardening; Home Maintenance),31/12/9999,OUT_POCKT_FUTURE_MED,,
+-D,01/01/2017,Home Visit - Standard Consultation 2 Areas,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+D1,01/07/2000,ACTIVITIES OF DAILY LIVING,31/12/9999,OUT_POCKT_REHAB,,
+D2,01/07/2000,COGNITIVE TRAINING,31/12/9999,OUT_POCKT_REHAB,,
+D3,01/07/2000,COUNSELLING,30/06/2017,OUT_POCKT_REHAB,,
+D3,01/07/2017,COUNSELLING,31/12/9999,OUT_POCKT_REHAB,,
+D4,01/07/2000,DRIVING,30/06/2017,OUT_POCKT_REHAB,,
+D4,01/07/2017,DRIVING,31/12/9999,OUT_POCKT_REHAB,,
+D5,01/07/2000,LEISURE/AVOCATIONAL,31/12/9999,OUT_POCKT_REHAB,,
+D6,01/07/2000,PAIN MANAGEMENT,31/12/9999,OUT_POCKT_REHAB,,
+D7,01/07/2000,TUITION,30/06/2017,OUT_POCKT_REHAB,,
+D7,01/07/2017,TUITION,31/12/9999,OUT_POCKT_REHAB,,
+D8,01/07/2000,ACCOMMODATION MANAGEMENT,30/06/2017,OUT_POCKT_REHAB,,
+D8,01/07/2017,ACCOMMODATION MANAGEMENT,31/12/9999,OUT_POCKT_REHAB,,
+DA,01/11/2019,INTERIM DEPENDENCY,31/12/9999,OTHER_EXP_BAL,,
+DA,01/01/2015,INTERIM DEPENDENCY,31/10/2019,OTHER_EXP_BAL,,
+DF,01/11/2019,PAST DEPENDENCY,31/12/9999,OTHER_EXP_BAL,,
+DF,01/01/2015,DEPENDENCY,31/10/2019,OTHER_EXP_BAL,,
+DG,01/01/2019,FUTURE DEPENDENCY,31/12/9999,OTHER_EXP_BAL,,
+-E,01/01/2017,Home Visit - Complex Treatment,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+E1,01/07/1989,CASE MANAGEMENT,31/12/9999,OUT_POCKT_REHAB,,
+E2,01/07/1989,INTERPRETER SERVICES,31/12/9999,OUT_POCKT_REHAB,,
+E3,01/01/1989,PROVIDER TRAVEL,31/12/9999,OUT_POCKT_REHAB,,
+E4,01/07/1989,CLIENT TRAVEL,31/12/9999,OUT_POCKT_REHAB,,
+E5,01/01/1989,REPORTS,31/12/9999,OUT_POCKT_REHAB,,
+E6,01/11/2019,PAST BUSINESS LOSSES,31/12/9999,ECO_LOSS_PAST_EARNS,,
+E6,01/01/2015,PAST BUSINESS LOSSES,31/10/2019,ECO_LOSS_PAST_EARNS,,
+E7,01/11/2019,ECONOMIC LOSS PAST,31/12/9999,ECO_LOSS_PAST_EARNS,,
+E7,01/01/2015,ECONOMIC LOSS PAST,31/10/2019,ECO_LOSS_PAST_EARNS,,
+E8,01/11/2019,INTERIM PAST ECONOMIC LOSS,31/12/9999,ECO_LOSS_PAST_EARNS,,
+E8,01/01/2015,INTERIM PAST ECONOMIC LOSS,31/10/2019,ECO_LOSS_PAST_EARNS,,
+E9,01/11/2019,PAST LOSS OF CHANCE,31/12/9999,ECO_LOSS_PAST_EARNS,,
+E9,01/01/2015,PAST LOSS OF CHANCE,31/10/2019,ECO_LOSS_PAST_EARNS,,
+EA,01/07/2000,ECONOMIC LOSS - PAST,31/12/9999,ECO_LOSS_PAST_EARNS,ECO_LOSS_PAST_EARNS,
+EB,01/01/1989,ECONOMIC LOSS - FUTURE,31/12/9999,ECO_LOSS_FUTURE_EARNS,ECO_LOSS_FUTURE_EARNS,
+EC,01/11/2019,SUPERANNUATION - FUTURE,31/12/9999,ECO_LOSS_FUTURE_EARNS,,
+EC,01/01/2015,SUPERANNUATION,31/10/2019,ECO_LOSS_FUTURE_EARNS,,
+ED,01/11/2019,INTEREST,31/12/9999,ECO_LOSS_PAST_EARNS,,
+ED,01/01/2015,INTEREST,31/10/2019,ECO_LOSS_PAST_EARNS,,
+EF,01/01/2015,RTW/function reports,31/12/9999,MGMT_COST_BAL,,
+EH,01/01/2015,Superannuation - Past,31/12/9999,ECO_LOSS_PAST_EARNS,,
+EI,01/07/2008,ECONOMIC LOSS,31/12/9999,ECO_LOSS_PAST_EARNS,,
+EJ,01/01/2015,Wilson v McLeay - Past,31/12/9999,OUT_POCKT_FUTURE_MED,,
+EO,01/10/2016,ADVANCE PAYMENTS OTHER THAN INTERIM PYMENT TO AVOID HARDSHIP,31/12/9999,ECO_LOSS_PAST_EARNS,,
+EP,01/07/2008,ECONOMIC LOSS,31/12/9999,ECO_LOSS_PAST_EARNS,,
+EQ,01/11/2019,FUTURE LOSS OF CHANCE,31/12/9999,ECO_LOSS_FUTURE_EARNS,,
+EQ,01/01/2015,FUTURE LOSS OF CHANCE,31/10/2019,ECO_LOSS_FUTURE_EARNS,,
+ES,01/11/2019,SETTLEMENT ECONOMIC LOSS FUTURE,31/12/9999,ECO_LOSS_FUTURE_EARNS,,
+ES,01/01/2015,SETTLEMENT ECONOMIC LOSS FUTURE,31/10/2019,ECO_LOSS_FUTURE_EARNS,,
+-F,01/01/2017,Physiotherapy Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+F1,01/07/2000,COMMUNITY ACCESS,31/12/9999,OTHER_EXP_BAL,,
+F2,01/07/2000,DOMESTIC ASSISTANCE,31/12/9999,OTHER_EXP_BAL,,
+F3,01/07/2000,GARDENS/HOME MAITENANCE,31/12/9999,OTHER_EXP_BAL,,
+F4,01/07/2000,HOME NURSING,31/12/9999,OTHER_EXP_BAL,,
+F5,01/07/2000,PERSONAL ASSISTANCE,31/12/9999,OTHER_EXP_BAL,,
+F6,01/07/2000,RESPITE,31/12/9999,OTHER_EXP_BAL,,
+F7,01/07/2000,VOCATIONAL SUPPORT,31/12/9999,OTHER_EXP_BAL,,
+F8,01/07/2000,FATALITY CLAIM - FUNERAL EXP.,30/06/2017,OTHER_EXP_BAL,OTHER_EXP_BAL,
+F8,01/07/2017,FATALITY CLAIM - FUNERAL EXP.,31/12/9999,OTHER_EXP_BAL,OTHER_EXP_BAL,
+FA,01/07/2017,FATALITY CLAIM - FUNERAL EXP.,31/12/9999,OTHER_EXP_BAL,OTHER_EXP_BAL,
+FA,01/07/2000,FATALITY CLAIM - FUNERAL EXP.,30/06/2017,OTHER_EXP_BAL,OTHER_EXP_BAL,
+FB,01/07/2000,FATALITY CLAIM-RELS.COMP.PAST,31/12/9999,OTHER_EXP_BAL,ECO_LOSS_PAST_EARNS,
+FC,01/07/2000,FATALITY CLAIM-RELS COMP FUTUR,31/12/9999,OTHER_EXP_BAL,ECO_LOSS_FUTURE_EARNS,
+FM,01/01/1989,FUND MANAGEMENT,31/12/9999,ECO_LOSS_FUTURE_EARNS,,
+-G,01/01/2017,Activity program Assessment or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+G1,01/07/2000,COMMUNITY ACCESS,30/06/2017,OUT_POCKT_REHAB,,
+G1,01/07/2017,COMMUNITY ACCESS,31/12/9999,OUT_POCKT_REHAB,,
+G2,01/07/2000,DOMESTIC ASSISTANCE,31/12/9999,OTHER_EXP_BAL,,
+G3,01/07/2017,GARDEN/HOME MAINTENANCE,31/12/9999,OTHER_EXP_BAL,,
+G3,01/07/2000,GARDEN/HOME MAINTENANCE,30/06/2017,OTHER_EXP_BAL,,
+G4,01/07/2000,HOME NURSING,30/06/2017,OTHER_EXP_BAL,,
+G4,01/07/2017,HOME NURSING,31/12/9999,OTHER_EXP_BAL,,
+G5,01/07/2000,PERSONAL ASSISTANCE,30/06/2017,OTHER_EXP_BAL,,
+G5,01/07/2017,PERSONAL ASSISTANCE,31/12/9999,OTHER_EXP_BAL,,
+G6,01/07/2000,RESPITE,30/06/2017,OTHER_EXP_BAL,,
+G6,01/07/2017,RESPITE,31/12/9999,OTHER_EXP_BAL,,
+G7,01/07/2000,VOCATIONAL SUPPORT,30/06/2017,OUT_POCKT_REHAB,,
+G7,01/07/2017,VOCATIONAL SUPPORT,31/12/9999,OUT_POCKT_REHAB,,
+GA,01/01/1989,GENERAL DAMAGES,31/12/9999,NON_ECO,NON_ECO,
+-H,01/01/2017,Activity program Assessment or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+H1,01/07/2000,HOME & VEHICLE MODS,31/12/9999,OTHER_EXP_BAL,OTHER_EXP_BAL,
+H2,01/07/2000,HOSPITAL - PUBLIC,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_PAST_MED,
+H3,01/07/2000,HOSPITAL - PRIVATE,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+H4,01/07/2000,HOSPITAL - PUBLIC REHAB,30/06/2008,OUT_POCKT_PAST_MED,,
+H4,01/07/2008,HOSPITAL - PUBLIC REHAB,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+H5,01/07/2000,HOSPITAL - PRIVATE REHAB,30/06/2008,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+H5,01/07/2008,HOSPITAL - PRIVATE REHAB,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+H6,01/07/2000,REHAB - OTHER,30/06/2008,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+H6,01/07/2008,REHAB - OTHER,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+H7,01/07/2003,REHAB COSTS - EXTERNAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+H8,01/07/2003,REHAB - DENTAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+HA,01/07/2000,HOME & VEHICLE MODS,31/12/9999,OTHER_EXP_BAL,OTHER_EXP_BAL,
+HB,01/07/2000,HOSPITAL - PUBLIC,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+HC,01/07/2000,HOSPITAL - PRIVATE,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+HD,01/01/2015,Hospital - Non Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+HF,01/11/2019,HOSPITAL - PUBLIC,31/12/9999,OUT_POCKT_PAST_MED,,
+HF,01/01/2015,HOSPITAL - PUBLIC,31/10/2019,OUT_POCKT_PAST_MED,,
+HG,01/11/2019,HOSPITAL - PRIVATE,31/12/9999,OUT_POCKT_PAST_MED,,
+HG,01/01/2015,HOSPITAL - PRIVATE,31/10/2019,OUT_POCKT_PAST_MED,,
+HH,01/01/2015,HOSPITAL - PRIVATE,31/10/2019,OUT_POCKT_PAST_MED,,
+HH,01/11/2019,HOSPITAL - PRIVATE,31/12/9999,OUT_POCKT_PAST_MED,,
+HJ,01/01/2015,Hospital - Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+HK,01/01/2015,Hospital - Non Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+HL,01/01/2015,HOSPITAL - PUBLIC,31/10/2019,OUT_POCKT_PAST_MED,,
+HL,01/11/2019,HOSPITAL - PUBLIC,31/12/9999,OUT_POCKT_PAST_MED,,
+HM,01/01/2015,Hospital - Bulk,31/12/9999,OUT_POCKT_PAST_MED,,
+-I,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+I1,01/11/2019,SURVEILLANCE,31/12/9999,MGMT_COST_BAL,,
+I1,01/01/2015,SURVEILLANCE,31/10/2019,MGMT_COST_BAL,,
+I2,01/11/2019,FACTUAL INVESTIGATIONS,31/12/9999,MGMT_COST_BAL,,
+I2,01/01/2015,FACTUAL INVESTIGATIONS,31/10/2019,MGMT_COST_BAL,,
+I3,01/11/2019,EMPLOYMENT ENQUIRIES,31/12/9999,MGMT_COST_BAL,,
+I3,01/01/2015,EMPLOYMENT ENQUIRIES,31/10/2019,MGMT_COST_BAL,,
+I4,01/11/2019,ADMINISTRATION COSTS,31/12/9999,MGMT_COST_BAL,,
+I4,01/01/2015,ADMINISTRATION COSTS,31/10/2019,MGMT_COST_BAL,,
+I5,01/11/2019,FRAUD RELATED COSTS,31/12/9999,MGMT_COST_BAL,,
+I5,01/01/2015,FRAUD RELATED COSTS,31/10/2019,MGMT_COST_BAL,,
+I6,01/11/2019,INVESTIGATION COSTS,31/12/9999,MGMT_COST_BAL,,
+I6,01/01/2015,INVESTIGATION COSTS,31/10/2019,MGMT_COST_BAL,,
+I7,01/11/2019,ASSESSORS,31/12/9999,MGMT_COST_BAL,,
+I7,01/01/2015,ASSESSORS,31/10/2019,MGMT_COST_BAL,,
+I8,01/11/2019,INVESTIGATION - GST FREE,31/12/9999,MGMT_COST_BAL,,
+I8,01/01/2015,INVESTIGATION - GST FREE,31/10/2019,MGMT_COST_BAL,,
+IA,01/07/1996,INSURER INVEST. - CLAIMS,30/06/2017,MGMT_COST_BAL,MGMT_COST_BAL,
+IA,01/07/2017,INSURER INVEST. - CLAIMS,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+IB,01/07/1996,INSURER INVEST. - MEDICO LEGAL,30/06/2017,MGMT_COST_BAL,MGMT_COST_BAL,
+IB,01/07/2017,INSURER INVEST. - MEDICO LEGAL,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+IC,01/07/2000,INSURER INVEST. - MEDICAL,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+ID,01/10/2000,INSURER INVESTIGATIONS,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+IV,01/01/2015,Dental reports,31/12/9999,MGMT_COST_BAL,,
+IW,01/01/2015,Dental reports,31/12/9999,MGMT_COST_BAL,,
+IX,01/01/2015,Radiology reports,31/12/9999,MGMT_COST_BAL,,
+IY,01/01/2015,Radiology reports,31/12/9999,MGMT_COST_BAL,,
+IZ,01/01/2015,ADL/OT reports,31/12/9999,MGMT_COST_BAL,,
+-J,01/01/2017,Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+JA,01/07/2016,TREATMENT - CHIROPRACTIC,01/02/2018,OUT_POCKT_PAST_MED,,
+JA,02/02/2018,TREATMENT - CHIROPRACTIC,31/12/2099,MGMT_COST_BAL,,
+JB,01/07/2016,TREATMENT - DENTAL,01/02/2018,OUT_POCKT_PAST_MED,,
+JB,02/02/2018,TREATMENT - DENTAL,31/12/2099,OUT_POCKT_PAST_MED,,
+JC,01/07/2016,TREATMENT - HYDROTHERAPY,31/12/2017,OUT_POCKT_PAST_MED,,
+JC,01/01/2018,TREATMENT - HYDROTHERAPY,31/12/2099,OUT_POCKT_PAST_MED,,
+JD,01/07/2016,TREATMENT - MASSAGE,31/12/2017,OUT_POCKT_PAST_MED,,
+JD,01/01/2018,TREATMENT - MASSAGE,31/12/2099,OUT_POCKT_PAST_MED,,
+JE,01/07/2016,TREATMENT - MEDICAL,31/12/2017,OUT_POCKT_PAST_MED,,
+JE,01/01/2018,TREATMENT - MEDICAL,31/12/2099,OUT_POCKT_PAST_MED,,
+JF,01/01/2018,TREATMENT - OCCUPATIONAL THERAPY,31/12/2099,OUT_POCKT_PAST_MED,,
+JF,01/07/2016,TREATMENT - OCCUPATIONAL THERAPY,31/12/2017,OUT_POCKT_PAST_MED,,
+JG,01/07/2016,TREATMENT - OSTEOPATH,31/12/2017,OUT_POCKT_PAST_MED,,
+JG,01/01/2018,TREATMENT - OSTEOPATH,31/12/2099,OUT_POCKT_PAST_MED,,
+JH,01/07/2016,TREATMENT - OTHER THERAPIES,31/12/2017,OUT_POCKT_PAST_MED,,
+JH,01/01/2018,TREATMENT - OTHER THERAPIES,31/12/2099,OUT_POCKT_PAST_MED,,
+JI,01/07/2016,TREATMENT - PAIN MANAGEMENT PROGRAMME,31/12/2017,OUT_POCKT_PAST_MED,,
+JI,01/01/2018,TREATMENT - PAIN MANAGEMENT PROGRAMME,31/12/2099,OUT_POCKT_PAST_MED,,
+JJ,01/07/2016,TREATMENT - PHARMACY/CHEMIST,31/12/2017,OUT_POCKT_PAST_MED,,
+JJ,01/01/2018,TREATMENT - PHARMACY/CHEMIST,31/12/2099,OUT_POCKT_PAST_MED,,
+JK,01/07/2016,TREATMENT - PHYSIOTHERAPY,31/12/2017,OUT_POCKT_PAST_MED,,
+JK,01/01/2018,TREATMENT - PHYSIOTHERAPY,31/12/2099,OUT_POCKT_PAST_MED,,
+JL,01/07/2016,TREATMENT - PSYCHOLOGICAL/PSYCHIATRIC,31/12/2017,OUT_POCKT_PAST_MED,,
+JL,01/01/2018,TREATMENT - PSYCHOLOGICAL,31/12/2099,OUT_POCKT_PAST_MED,,
+JM,01/01/2018,TREATMENT - RADIOLOGY,31/12/2099,OUT_POCKT_PAST_MED,,
+JM,01/07/2016,TREATMENT - RADIOLOGY,31/12/2017,OUT_POCKT_PAST_MED,,
+JN,01/01/2015,Chiropractic reports,31/12/9999,MGMT_COST_BAL,,
+JO,01/01/2015,TREATMENT - PSYCHIATRIC,31/12/9999,OUT_POCKT_PAST_MED,,
+JP,01/01/2015,TREATMENT - PSYCHOLOGICAL,31/12/2099,OUT_POCKT_PAST_MED,,
+JS,01/01/2015,TREATMENT - PSYCHIATRIC,31/12/9999,MGMT_COST_BAL,,
+JT,01/01/2015,ADL/OT reports,31/12/9999,MGMT_COST_BAL,,
+JU,01/01/2015,OTHER MEDICAL REPORTS,31/12/9999,MGMT_COST_BAL,,
+JV,01/01/2015,Other medical reports,31/12/9999,MGMT_COST_BAL,,
+JW,01/01/2015,Physiotherapy reports,31/12/9999,MGMT_COST_BAL,,
+JX,01/01/2015,Physiotherapy reports,31/12/9999,MGMT_COST_BAL,,
+JY,01/01/2015,Pyschology reports,31/12/9999,MGMT_COST_BAL,,
+JZ,01/01/2015,Pyschology reports,31/12/9999,MGMT_COST_BAL,,
+-K,01/01/2017,Pain Management Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-L,01/01/2017,Pain Management Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+L1,01/01/2015,DEFENDANT COUNSEL - EXTERNAL,31/10/2019,LEGAL_MMI_BAL,,
+L1,01/11/2019,DEFENDANT COUNSEL - EXTERNAL,31/12/9999,LEGAL_MMI_BAL,,
+L2,01/01/2015,DEFENDANT - PROFESSIONAL FEE,31/10/2019,LEGAL_MMI_BAL,,
+L2,01/11/2019,DEFENDANT - PROFESSIONAL FEE,31/12/9999,LEGAL_MMI_BAL,,
+L3,01/01/2015,DEFENDANT - COUNSEL FEE,31/10/2019,LEGAL_MMI_BAL,,
+L3,01/11/2019,DEFENDANT - COUNSEL FEE,31/12/9999,LEGAL_MMI_BAL,,
+L5,01/01/2015,DEFENDANT - OTHER MISC,31/10/2019,LEGAL_MMI_BAL,,
+L5,01/11/2019,DEFENDANT - DISBURSEMENTS (DIV 11),31/12/9999,LEGAL_MMI_BAL,,
+L7,01/01/2015,DEFENDANT - TRAVEL/ACCOM,31/10/2019,LEGAL_MMI_BAL,,
+L7,01/11/2019,DEFENDANT - TRAVEL/ACCOM,31/12/9999,LEGAL_MMI_BAL,,
+L8,01/01/2015,LEGAL COSTS DEFENDANT GST FREE(OTHER OUTLAYS),31/10/2019,LEGAL_MMI_BAL,,
+L8,01/11/2019,LEGAL COSTS DEFENDANT GST FREE(OTHER OUTLAYS),31/12/9999,LEGAL_MMI_BAL,,
+L9,01/11/2019,DEFENDANT - EVENT COSTING,31/12/9999,LEGAL_MMI_BAL,,
+L9,01/01/2015,DEFENDANT - EVENT COSTING,31/10/2019,LEGAL_MMI_BAL,,
+LA,01/01/2000,LEGAL COSTS - SOLICITORS,31/12/9999,LEGAL_CLMNT_BAL,LEGAL_CLMNT_BAL,
+LB,01/01/2000,LEGAL COSTS - BARRISTERS,31/12/9999,LEGAL_CLMNT_BAL,LEGAL_CLMNT_BAL,
+LC,01/01/2000,LEGAL COSTS - OTHER,31/12/9999,LEGAL_CLMNT_BAL,LEGAL_CLMNT_BAL,
+LD,01/01/1997,LEGAL COSTS - SOLICITORS,31/12/9999,LEGAL_MMI_BAL,LEGAL_MMI_BAL,
+LE,01/01/1997,LEGAL COSTS - BARRISTERS,31/12/9999,LEGAL_MMI_BAL,LEGAL_MMI_BAL,
+LF,01/01/1997,LEGAL COSTS - OTHER,31/12/9999,LEGAL_MMI_BAL,LEGAL_MMI_BAL,
+LL,01/11/2019,DEFENDANT - COURT FEE,31/12/9999,LEGAL_MMI_BAL,,
+LL,01/01/2015,DEFENDANT - COURT FEE,31/10/2019,LEGAL_MMI_BAL,,
+LM,01/01/2015,CONCILIATION CONFERENCE (INCLUDING LOSS OF CLAIMANT INCOME,31/12/9999,LEGAL_MMI_BAL,,
+LV,01/07/2000,LOSS OF SERVITIUM - PAST,31/12/9999,NON_ECO,ECO_LOSS_PAST_EARNS,
+LW,01/07/2000,LOSS OF SERVITIUM - FUTURE,31/12/9999,NON_ECO,ECO_LOSS_FUTURE_EARNS,
+LX,01/07/2000,LOSS OF CONSORTIUM,31/12/9999,NON_ECO,NON_ECO,
+LY,01/07/2000,LOSS OF SERVITIUM,30/06/2003,NON_ECO,NON_ECO,
+-M,01/01/2017,Consultation and treatment (60 minutes in duration),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+M1,01/07/1989,MISCELLANEOUS - OTHER DIV11,01/12/9999,MGMT_COST_BAL,,
+M2,01/07/1989,MISCELLANOUS OTHER - DIV 78,31/12/9999,OTHER_EXP_BAL,,
+M3,01/01/2015,LEGAL SPECIALIST CLAIMS CONSULTANT,31/10/2019,MGMT_COST_BAL,,
+M3,01/11/2019,LEGAL SPECIALIST CLAIMS CONSULTANT,31/12/9999,MGMT_COST_BAL,,
+M4,01/01/2015,DEFENDANT/ALLIANZ - MEDICAL/LEGAL REPORT,31/10/2019,MGMT_COST_BAL,,
+M4,01/11/2019,DEFENDANT/ALLIANZ - MEDICAL/LEGAL REPORT,31/12/9999,MGMT_COST_BAL,,
+M5,01/01/2015,TREATING MEDICAL PROVIDER REPORT PLAINTIFF,31/10/2019,MGMT_COST_BAL,,
+M5,01/11/2019,TREATING MEDICAL PROVIDER REPORT PLAINTIFF,31/12/9999,MGMT_COST_BAL,,
+M6,01/01/2015, Claimant Non-Attend/Reading Fee - Treating medical/Allied h,31/12/9999,MGMT_COST_BAL,,
+M7,01/01/2015,CLAIMANT NON ATTEND/READING FEE,31/10/2019,MGMT_COST_BAL,,
+M7,01/11/2019,CLAIMANT NON-ATTEND/READING FEE - IME/ISVMA/GEPIC,31/12/9999,MGMT_COST_BAL,,
+M8,01/01/2015,TREATING MEDICAL PROVIDER REPORT - ALLIANZ,31/10/2019,MGMT_COST_BAL,,
+M8,01/11/2019,TREATING MEDICAL PROVIDER REPORT - ALLIANZ,31/12/9999,MGMT_COST_BAL,,
+M9,01/01/2015,PLAINTIFF - MEDICAL / LEGAL REPORT,31/10/2019,MGMT_COST_BAL,,
+M9,01/11/2019,PLAINTIFF - MEDICAL / LEGAL REPORT,31/12/9999,MGMT_COST_BAL,,
+MA,01/07/1989,MEDICARE ACTUAL,31/12/9999,OUT_POCKT_PAST_MED,,
+MB,01/11/2019,EARLY NOTIFICATION FORM,31/12/9999,MGMT_COST_BAL,,
+MB,01/01/2015,EARLY NOTIFICATION FORM,31/10/2019,MGMT_COST_BAL,,
+MC,01/11/2019,ISV GEPIC REPORT - DEFENDANT,31/12/9999,MGMT_COST_BAL,,
+MC,01/01/2015,ISV GEPIC REPORT - DEFENDANT,31/10/2019,MGMT_COST_BAL,,
+MD,01/11/2019,ISV MEDICAL REPORT - DEFENDANT,31/12/9999,MGMT_COST_BAL,,
+MD,01/01/2015,ISV MEDICAL REPORT - DEFENDANT,31/10/2019,MGMT_COST_BAL,,
+ME,01/01/1989,MEDICARE ESTIMATE (10% ADV),31/12/9999,OUT_POCKT_PAST_MED,,
+MF,01/01/2015,ISV GEPIC Report - Plaintiff,31/12/9999,MGMT_COST_BAL,,
+MH,01/11/2019,POLICE REPORT - ALLIANZ,31/12/9999,MGMT_COST_BAL,,
+MH,01/01/2015,POLICE REPORT - ALLIANZ,31/10/2019,MGMT_COST_BAL,,
+MJ,01/11/2019,POLICE REPORT - PLAINTIFF,31/12/9999,MGMT_COST_BAL,,
+MJ,01/01/2015,POLICE REPORT - PLAINTIFF,31/10/2019,MGMT_COST_BAL,,
+MK,01/01/2015,Insured Excess recovery,31/12/9999,MGMT_COST_BAL,,
+ML,01/01/2015,Early Notification Form,31/12/9999,MGMT_COST_BAL,,
+MM,01/01/2015,ISV MEDICAL REPORT - PLAINTIFF,31/10/2019,MGMT_COST_BAL,,
+MM,01/11/2019,ISV MEDICAL REPORT - PLAINTIFF,31/12/9999,MGMT_COST_BAL,,
+MN,01/11/2019,MEDICAL SPECIALIST CLAIMS CONSULTANT,31/12/9999,MGMT_COST_BAL,,
+MN,01/01/2015,MEDICAL SPECIALIST CLAIMS CONSULTANT,31/10/2019,MGMT_COST_BAL,,
+MO,01/11/2019,ALLIED HEALTH MANAGEMENT PLANS - PHYSICAL,31/12/9999,MGMT_COST_BAL,,
+MO,01/01/2015,PHYSIO SPECIALIST CLAIMS CONSULTANT,31/10/2019,MGMT_COST_BAL,,
+MP,01/01/2015,Allied Health Management Plans - Psychological,31/12/9999,MGMT_COST_BAL,,
+MQ,01/01/2015,INDEPENDENT MEDICAL EXAMINATION � PHYSICAL,31/12/9999,MGMT_COST_BAL,,
+MR,01/01/1989,MEDICAL REPORT,31/12/9999,MGMT_COST_BAL,,
+MS,01/01/2015,INDEPENDENT ASSESSMENT � ALLIED HEALTH - PHYSICAL,31/12/9999,MGMT_COST_BAL,,
+MT,01/01/2015,INDEPENDENT ASSESSMENT � ALLIED HEALTH - PSYCHOLOGICAL,31/12/9999,MGMT_COST_BAL,,
+MU,01/01/2015,INDEPENDENT MEDICAL EXAMINATION � PHYSICAL,31/12/9999,MGMT_COST_BAL,,
+MV,01/01/2015,INDEPENDENT MEDICAL EXAMINATION � PSYCHIATRIC,31/12/9999,MGMT_COST_BAL,,
+MX,01/01/2015,INDEPENDENT ASSESSMENT � ALLIED HEALTH - PHYSICAL,31/12/9999,MGMT_COST_BAL,,
+MY,01/01/2015,INDEPENDENT ASSESSMENT � ALLIED HEALTH - PSYCHOLOGICAL,31/12/9999,MGMT_COST_BAL,,
+MZ,01/01/2015,INDEPENDENT MEDICAL EXAMINATION � PSYCHIATRIC,31/12/9999,MGMT_COST_BAL,,
+-N,01/01/2017,Consultation and treatment (45 minutes in duration),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+NA,01/07/2000,NON LICENSED CTP INSURERS,31/12/9999,MGMT_COST_BAL,OTHER_EXP_BAL,
+-O,01/01/2017,Consultation and treatment (30 minutes in duration),31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+O1,01/07/2000,OTHER - NON ADMIN COST,30/06/2003,MGMT_COST_BAL,,
+O2,01/07/2000,O2 OTHER - ADMIN COSTS,30/06/2003,MGMT_COST_BAL,,
+OA,01/07/2000,OTHER - NON ADMIN COST,30/06/2003,MGMT_COST_BAL,OTHER_EXP_BAL,
+OB,01/07/2000,OTHER - ADMIN COSTS,30/06/2003,MGMT_COST_BAL,OTHER_EXP_BAL,
+OC,01/07/2000,OTHER ADMIN COSTS,31/12/9999,MGMT_COST_BAL,OTHER_EXP_BAL,
+OD,01/07/2000,PUBLIC TRUSTEE - SANCTION FEE,31/12/9999,MGMT_COST_BAL,OTHER_EXP_BAL,
+OE,01/07/2000,PUBLIC TRUSTEE - ADMIN FEE,31/12/9999,MGMT_COST_BAL,OTHER_EXP_BAL,
+OF,01/11/2019,HOLIDAYS (EXTRA COSTS),31/12/9999,OTHER_EXP_BAL,,
+OF,01/01/2015,HOLIDAYS (EXTRA COSTS),31/10/2019,OTHER_EXP_BAL,,
+OG,01/11/2019,FUNERALS,31/12/9999,OTHER_EXP_BAL,,
+OG,01/01/2015,FUNERALS,31/10/2019,OTHER_EXP_BAL,,
+OI,01/11/2019,FUNERALS,31/12/9999,OTHER_EXP_BAL,,
+OI,01/01/2015,FUNERALS,31/10/2019,OTHER_EXP_BAL,,
+OJ,01/11/2019,HOME MODIFICATIONS,31/12/9999,OTHER_EXP_BAL,,
+OJ,01/01/2015,HOME MODIFICATIONS,31/10/2019,OTHER_EXP_BAL,,
+OK,01/11/2019,OTHER CLAIM PAYMENTS,31/12/9999,OTHER_EXP_BAL,,
+OK,01/01/2015,OTHER CLAIM PAYMENTS,31/10/2019,OTHER_EXP_BAL,,
+OL,01/01/2015,Chiropractic reports,31/12/9999,OUT_POCKT_FUTURE_MED,,
+OM,01/07/2000,HIC - VALID CHARGES,31/12/9999,MGMT_COST_BAL,,
+OO,01/11/2019,AIDS AND APPLIANCES - SETTLEMENT,31/12/9999,OTHER_EXP_BAL,,
+OO,01/01/2015,AIDS AND APPLIANCES,31/10/2019,OTHER_EXP_BAL,,
+OP,01/11/2019,AIDS AND APPLIANCES - SETTLEMENT,31/12/9999,OTHER_EXP_BAL,,
+OP,01/01/2015,AIDS AND APPLIANCES,31/10/2019,OTHER_EXP_BAL,,
+OQ,01/11/2019,HOME MODIFICATIONS,31/12/9999,OTHER_EXP_BAL,,
+OQ,01/01/2015,HOME MODIFICATIONS,31/10/2019,OTHER_EXP_BAL,,
+OS,01/11/2019,OTHER CLAIM PAYMENTS,31/12/9999,OTHER_EXP_BAL,,
+OS,01/01/2015,OTHER CLAIM PAYMENTS,31/10/2019,OTHER_EXP_BAL,,
+OU,01/11/2019,HOLIDAYS (EXTRA COSTS),31/12/9999,OTHER_EXP_BAL,,
+OU,01/01/2015,HOLIDAYS (EXTRA COSTS),31/10/2019,OTHER_EXP_BAL,,
+OV,01/01/2015,VEHICLE MODIFICATIONS,31/10/2019,OTHER_EXP_BAL,,
+OV,01/11/2019,VEHICLE MODIFICATIONS,31/12/9999,OTHER_EXP_BAL,,
+OW,01/01/2015,VEHICLE MODIFICATIONS,31/10/2019,OTHER_EXP_BAL,,
+OW,01/11/2019,VEHICLE MODIFICATIONS,31/12/9999,OTHER_EXP_BAL,,
+OX,01/10/2016,PAYMENTS MADE BY NSW CTP INSURERS TO OTHER INSURERS,31/12/9999,WORK_COMP_BAL,,
+OZ,01/01/2015,MEDICAL REPORTS - PSYCHIATRY,31/12/9999,MGMT_COST_BAL,,
+P,01/01/1989,RECOVERIES,31/12/9999,NON_ECO,ECO_LOSS_FUTURE_EARNS,
+-P,01/01/2017,Specialist Initial Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+P1,01/11/2019,SETTLEMENT PAIN AND SUFFERING,31/12/9999,NON_ECO,,
+P1,01/01/2015,SETTLEMENT PAIN AND SUFFERING,31/10/2019,NON_ECO,,
+P2,01/11/2019,INTERIM PAIN AND SUFFERING,31/12/9999,NON_ECO,,
+P2,01/01/2015,INTERIM PAIN AND SUFFERING,31/10/2019,NON_ECO,,
+P3,01/11/2019,PLAINTIFF - PROFESSIONAL FEE,31/12/9999,LEGAL_CLMNT_BAL,,
+P3,01/01/2015,PLAINTIFF - PROFESSIONAL FEE,31/10/2019,LEGAL_CLMNT_BAL,,
+P4,01/11/2019,PLAINTIFF - COUNSEL FEE,31/12/9999,LEGAL_CLMNT_BAL,,
+P4,01/01/2015,PLAINTIFF - COUNSEL FEE,31/10/2019,LEGAL_CLMNT_BAL,,
+P6,01/11/2019,PLAINTIFF - DISBURSEMENTS,31/12/9999,LEGAL_CLMNT_BAL,,
+P6,01/01/2015,PLAINTIFF - OTHER MISC,31/10/2019,LEGAL_CLMNT_BAL,,
+P7,01/01/2015,Plaintiff - Court Fee,31/12/9999,LEGAL_CLMNT_BAL,,
+PA,01/07/2000,PHARMACEUTICAL,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+PC,01/11/2019,PAST HOME HELP (DOMESTIC ASSISTANCE; COOKING),31/12/9999,OUT_POCKT_FUTURE_MED,,
+PC,01/01/2015,PAST HOME HELP,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PD,01/11/2019,PAST HOME HELP (DOMESTIC ASSISTANCE; COOKING),31/12/9999,OUT_POCKT_FUTURE_MED,,
+PD,01/01/2015,PAST HOME HELP,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PE,01/11/2019,PAST COMMUNITY ACCESS & SUPPORT,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PE,01/01/2015,PAST COMMUNITY ACCESS & SUPPORT,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PF,01/11/2019,PAST HOME NURSING,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PF,01/01/2015,PAST HOME NURSING,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PH,01/11/2019,PAST HOME NURSING,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PH,01/01/2015,PAST HOME NURSING,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PI,01/11/2019,PAST SUPPORTED ACCOMMODATION,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PI,01/01/2015,PAST SUPPORTED ACCOMMODATION,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PJ,01/11/2019,PAST SUPPORTED ACCOMMODATION,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PJ,01/01/2015,PAST SUPPORTED ACCOMMODATION,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PK,01/11/2019,PAST PERSONAL ASSISTANCE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PK,01/01/2015,PAST PERSONAL ASSISTANCE,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PL,01/11/2019,SHADOW SHIFT,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PL,01/01/2015,SHADOW SHIFT,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PM,01/11/2019,SHADOW SHIFT,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PM,01/01/2015,SHADOW SHIFT,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PN,01/11/2019,PAST PERSONAL ASSISTANCE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PN,01/01/2015,PAST PERSONAL ASSISTANCE,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PP,01/11/2019,CARE RELATED TRAVEL,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PP,01/01/2015,CARE RELATED TRAVEL,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PQ,01/11/2019,CARE RELATED TRAVEL,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PQ,01/01/2015,CARE RELATED TRAVEL,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PS,01/11/2019,VOLUNTARY SERVICES - PAST,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PS,01/01/2015,VOLUNTARY SERVICES - PAST,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PT,01/11/2019,WILSON V MCLEAY - FUTURE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PT,01/01/2015,WILSON V MCLEAY,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PU,01/11/2019,PAST COMMUNITY ACCESS & SUPPORT,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PU,01/01/2015,PAST COMMUNITY ACCESS & SUPPORT,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PV,01/11/2019,VOLUNTARY SERVICES - FUTURE,31/12/9999,OUT_POCKT_FUTURE_MED,,
+PV,01/01/2015,VOLUNTARY SERVICES - FUTURE,31/10/2019,OUT_POCKT_FUTURE_MED,,
+PX,01/01/2015,Past Community Access & Support,31/08/2019,OUT_POCKT_FUTURE_MED,,
+PY,01/01/2015,RTW/function reports,31/12/9999,MGMT_COST_BAL,,
+Q,01/07/1989,RECOVERIES,31/12/9999,NON_ECO,ECO_LOSS_PAST_EARNS,
+-Q,01/01/2017,Specialist Subsequent Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+-R,01/01/2017,Surgical Service,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+R0,01/01/2015,Excess Recovery Refund GST,31/12/9999,MGMT_COST_BAL,,
+R1,01/07/2000,R1 REHAB - MEDICAL,30/06/2008,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R1,01/07/2008,REHAB - MEDICAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R2,01/07/2000,REHAB - PHYSIOTHERAPY,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R3,01/07/2000,REHAB - CHIROPRACTIC,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R4,01/07/2000,REHAB - PSYCH,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R5,01/07/2000,REHAB - PAIN MANAGEMENT,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R6,01/07/2000,REHAB - CLAIMANT TRAVEL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R7,01/07/2000,AIDS & APPLIANCES - REHAB,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+R8,01/07/2000,AIDS&APPLIANCES - REHAB,31/12/9999,OTHER_EXP_BAL,,
+R9,01/07/2000,HOME AND VEHICLE MODS,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_REHAB,
+RA,01/07/2000,REHAB ADVISER COSTS,30/06/2003,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RA,01/07/2003,REHAB ADVISER COSTS,31/12/9999,OUT_POCKT_REHAB,,
+RB,01/01/1998,REHAB ASSESSMENT COSTS,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RC,01/07/2000,REHAB - MEDICAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RD,01/07/2000,REHAB - PHYSIOTHERAPY,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RE,01/07/2000,REHAB - CHIROPRACTIC,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RF,01/07/2000,REHAB - PSYCH,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RG,01/07/2000,REHAB - PAIN MANAGEMENT,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RH,01/07/2000,REHAB - CLAIMANT TRAVEL,31/12/9999,OTHER_EXP_BAL,OUT_POCKT_REHAB,
+RI,01/07/2000,INSURER INVEST. - MEDICAL,31/12/9999,MGMT_COST_BAL,OUT_POCKT_REHAB,
+RJ,01/07/2000,AIDS & APPLIANCES - REHAB,31/12/9999,OTHER_EXP_BAL,OUT_POCKT_REHAB,
+RK,01/01/1989,PAST CARE INCL. HOME CARE,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_FUTURE_MED,
+RL,01/07/2000,HOME & VEHICLE MODIFICATIONS,31/12/9999,OUT_POCKT_FUTURE_MED,OUT_POCKT_REHAB,
+RM,01/07/2000,HOSPITAL - PUBLIC REHAB,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+RN,01/07/2000,HOSPITAL - PRIVATE REHAB,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_REHAB,
+RO,01/01/1998,REHAB - OTHER,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RP,01/07/2000,REHABILITATION COSTS - INTERNA,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RQ,01/07/2000,REHAB COSTS - EXTERNAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RR,01/07/2000,REHAB - DENTAL,31/12/9999,OUT_POCKT_REHAB,OUT_POCKT_REHAB,
+RU,01/11/2019,EXCESS RECOVERY REFUND NO GST,31/12/9999,MGMT_COST_BAL,,
+RU,01/01/2015,EXCESS RECOVERY REFUND NO GST,31/10/2019,MGMT_COST_BAL,,
+RV,01/01/2015,Recovery - Commission,31/12/9999,MGMT_COST_BAL,,
+RW,01/01/2015,Recovery - Legal,31/12/9999,MGMT_COST_BAL,,
+RX,01/11/2019,RECOVERIES FROM INTERSTATE CTP INSURER,31/12/9999,MGMT_COST_BAL,,
+RX,01/01/2015,RECOVERY - OTHER GST FREE,31/10/2019,MGMT_COST_BAL,,
+RY,01/01/2015,RECOVERY AGENT PAYMENTS,31/10/2019,MGMT_COST_BAL,,
+RY,01/11/2019,RECOVERY FROM THIRD PARTY OTHER THAN CTP INSURER,31/12/9999,MGMT_COST_BAL,,
+RZ,01/01/2015,Recovery - Assessing,31/12/9999,MGMT_COST_BAL,,
+-S,01/01/2017,Specialist Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+S1,01/11/2019,CONSORTIUM,31/12/9999,OTHER_EXP_BAL,,
+S1,01/01/2015,CONSORTIUM,31/10/2019,OTHER_EXP_BAL,,
+S3,01/01/2000,S47 COSTS - MEDICAL WITH GST (ANF),31/12/9999,OUT_POCKT_REHAB,,
+S4,01/01/2000,S47 COSTS - PHYSIO/CHIROPRACTIC WITH GST (ANF),31/12/9999,OUT_POCKT_PAST_MED,,
+S5,01/01/2000,S47 COSTS - OTHER TREATMENT (ANF),31/12/9999,OUT_POCKT_PAST_MED,,
+T,01/07/1989,RECOVERIES,31/12/9999,NON_ECO,,
+-T,01/01/2017,Specialist Case Conference,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+T1,01/11/2019,TREATMENT - MASSAGE,31/12/9999,OUT_POCKT_PAST_MED,,
+T1,01/01/2015,TREATMENT - MASSAGE,31/10/2019,OUT_POCKT_PAST_MED,,
+T2,01/11/2019,TREATMENT - RADIOLOGY,31/12/9999,OUT_POCKT_PAST_MED,,
+T2,01/01/2015,TREATMENT - RADIOLOGY,31/10/2019,OUT_POCKT_PAST_MED,,
+T3,01/11/2019,TREATMENT - PHARMACY/CHEMIST,31/12/9999,OUT_POCKT_PAST_MED,,
+T3,01/01/2015,TREATMENT - PHARMACY/CHEMIST,31/10/2019,OUT_POCKT_PAST_MED,,
+T4,01/11/2019,TREATMENT - HYDROTHERAPY,31/12/9999,OUT_POCKT_PAST_MED,,
+T4,01/01/2015,TREATMENT - HYDROTHERAPY,31/10/2019,OUT_POCKT_PAST_MED,,
+T5,01/11/2019,AIDS & APPLIANCES,31/12/9999,OUT_POCKT_PAST_MED,,
+T5,01/01/2015,AIDS & APPLIANCES,31/10/2019,OUT_POCKT_PAST_MED,,
+T6,01/11/2019,AIDS & APPLIANCES TAX INVOICE,31/12/9999,OUT_POCKT_PAST_MED,,
+T6,01/01/2015,AIDS & APPLIANCES TAX INVOICE,31/10/2019,OUT_POCKT_PAST_MED,,
+T7,01/11/2019,TREATMENT - PHYSIOTHERAPY,31/12/9999,OUT_POCKT_PAST_MED,,
+T7,01/01/2015,TREATMENT - PHYSIOTHERAPY,31/10/2019,OUT_POCKT_PAST_MED,,
+TA,01/01/1989,TREATMENT - MEDICAL,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TB,01/07/1989,TREATMENT - PHYSIOTHERAPY,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TC,01/07/2000,TREATMENT - CHIROPRACTIC,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TD,01/07/2000,TREATMENT - PSYCH,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TE,01/07/2000,TREATMENT - PAIN MANAGEMENT,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TF,01/01/1989,TREATMENT - CLAIMANT TRAVEL,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TG,01/07/2000,TREATMENT - OTHER,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TH,01/07/2000,TREATMENT - DENTAL,31/12/9999,OUT_POCKT_PAST_MED,OUT_POCKT_PAST_MED,
+TJ,01/11/2019,MEDICAL REPORTS - PSYCHIATRY,31/12/9999,MGMT_COST_BAL,,
+TJ,01/01/2015,TREATMENT - PSYCHOLOGICAL/PSYCHIATRIC,31/10/2019,MGMT_COST_BAL,,
+TK,01/11/2019,TREATMENT - PAIN MANAGEMENT PROGRAMME,31/12/9999,OUT_POCKT_PAST_MED,,
+TK,01/01/2015,TREATMENT - PAIN MANAGEMENT PROGRAMME,31/10/2019,OUT_POCKT_PAST_MED,,
+TM,01/11/2019,TREATMENT - DENTAL,31/12/9999,OUT_POCKT_PAST_MED,,
+TM,01/01/2015,TREATMENT - DENTAL,31/10/2019,OUT_POCKT_PAST_MED,,
+TU,01/11/2019,TREATMENT - CHIROPRACTIC,31/12/9999,OUT_POCKT_PAST_MED,,
+TU,01/01/2015,TREATMENT - CHIROPRACTIC,31/10/2019,OUT_POCKT_PAST_MED,,
+TV,01/11/2019,TREATMENT - MEDICAL,31/12/9999,OUT_POCKT_PAST_MED,,
+TV,01/01/2015,TREATMENT - MEDICAL,31/10/2019,OUT_POCKT_PAST_MED,,
+TW,01/11/2019,TREATMENT - OSTEOPATH,31/12/9999,OUT_POCKT_PAST_MED,,
+TW,01/01/2015,TREATMENT - OSTEOPATH,31/10/2019,OUT_POCKT_PAST_MED,,
+TY,01/11/2019,TREATMENT - OCCUPATIONAL THERAPY,31/12/9999,OUT_POCKT_PAST_MED,,
+TY,01/01/2015,TREATMENT - OCCUPATIONAL THERAPY,31/10/2019,OUT_POCKT_PAST_MED,,
+TZ,01/11/2019,TREATMENT - OTHER THERAPIES,31/12/9999,OUT_POCKT_PAST_MED,,
+TZ,01/01/2015,TREATMENT - OTHER THERAPIES,31/10/2019,OUT_POCKT_PAST_MED,,
+-U,01/01/2017,Specialist Medical Certificate,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+U1,01/11/2019,SOLATIUM,31/12/9999,NON_ECO,,
+U1,01/01/2015,SOLATIUM,31/10/2019,NON_ECO,,
+UA,01/11/2019,CONFERENCE TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UA,01/01/2015,CONFERENCE TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+UB,01/11/2019,CONFERENCE TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UB,01/01/2015,CONFERENCE TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+UC,01/11/2019,FREEWAY TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UC,01/01/2015,FREEWAY TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+UD,01/11/2019,FREEWAY TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UD,01/01/2015,FREEWAY TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+UE,01/11/2019,TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UE,01/01/2015,TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+UF,01/11/2019,TRAVEL EXPENSES,31/12/9999,OUT_POCKT_PAST_MED,,
+UF,01/01/2015,TRAVEL EXPENSES,31/10/2019,OUT_POCKT_PAST_MED,,
+-V,01/01/2017,Specialist Medical Certificate,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+VA,01/07/1989,RECOVERIES FROM INSURED,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+VB,01/07/1989,RECOVERIES FROM ANOTHER PARTY,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+VC,01/07/1989,NOMINAL DEFENDANT RECOVERIES,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+VD,01/01/2015,Sharing,31/12/9999,MGMT_COST_BAL,,
+VE,01/01/2015,Court awarded costs,31/12/9999,MGMT_COST_BAL,,
+VF,01/01/2015,Reservation of Rights,31/12/9999,MGMT_COST_BAL,,
+VG,01/01/2015,Other,31/12/9999,MGMT_COST_BAL,,
+VH,01/01/2015,Excess,31/12/9999,MGMT_COST_BAL,,
+VI,01/07/1989,VI - RECOVERIES:INTERSTATE,31/12/9999,MGMT_COST_BAL,MGMT_COST_BAL,
+VJ,01/01/2015,Reinsurance Recovery,31/12/9999,MGMT_COST_BAL,,
+VK,01/01/2015,Lifetime Support scheme,31/12/9999,MGMT_COST_BAL,,
+VL,01/01/2015,Nominal Defendant,31/12/9999,MGMT_COST_BAL,,
+VM,01/01/2015,Recovery from another scheme,31/12/9999,MGMT_COST_BAL,,
+-W,01/01/2017,Specialist Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+WA,01/07/2000,W/C REIMB. - TREATMENT,31/12/9999,ECO_LOSS_PAST_EARNS,OUT_POCKT_PAST_MED,
+WB,01/07/2000,W/C REIMB. - ECON.LOSS,31/12/9999,ECO_LOSS_PAST_EARNS,ECO_LOSS_PAST_EARNS,
+WC,01/07/2000,W/C REIMB. - LUMP SUM,31/12/9999,ECO_LOSS_PAST_EARNS,NON_ECO,
+WD,01/07/2000,W.C REIMB. - REHAB.COSTS,31/12/9999,ECO_LOSS_PAST_EARNS,OUT_POCKT_REHAB,
+WE,01/07/2000,W/COMP - OTHER EXPENSES,31/12/9999,ECO_LOSS_PAST_EARNS,MGMT_COST_BAL,
+-X,01/01/2017,Specialist Other,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+XH,01/10/2016,NON ATTENDANCE FEE,31/12/9999,OUT_POCKT_PAST_MED,,
+XY,01/10/2016,OTHER S83 PAYMENTS. ONLY USED WHEN NO OTHER CATEGORY.,31/12/9999,WORK_COMP_BAL,,
+-Y,01/01/2017,Speech Pathology Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment
+YA,01/01/2015,Recovery - Overpayment,31/12/9999,MGMT_COST_BAL,,
+YB,01/01/2015,Recovery - Overpayment,31/12/9999,MGMT_COST_BAL,,
+-Z,01/01/2017,Speech Pathology Treatment Service or Consultation,31/12/9999,OUT_POCKT_PAST_MED,,Treatment

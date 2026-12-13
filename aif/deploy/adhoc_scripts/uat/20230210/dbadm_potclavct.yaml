@@ -1,0 +1,8 @@
+UAT:
+  DDL_SCRIPT: dbadm_potclavct.ddl
+  STG_DWH_DB_NAME: u_gi_stg_dwh
+  LAK_DWH_DB_NAME: u_gi_lak_dwh
+PROD:
+  DDL_SCRIPT: dbadm_potclavct.ddl
+  STG_DWH_DB_NAME: p_gi_stg_dwh
+  LAK_DWH_DB_NAME: p_gi_lak_dwh

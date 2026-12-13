@@ -1,0 +1,6 @@
+UAT:
+  hdfs_source_path: '/data/uat/gi/analytics/ctp/mart/u_gi_mrt_ctp'
+  local_target_path: '/mqfte_share/uat/ctp/feeds/output'
+  meta_path: '/data/uat/gi/analytics/ctp/mart/u_gi_mrt_ctp/aif_meta'
+  not_loaded_path: '/data/uat/gi/analytics/ctp/mart/u_gi_mrt_ctp/aif_notloaded'
+  lob: 'ctp'

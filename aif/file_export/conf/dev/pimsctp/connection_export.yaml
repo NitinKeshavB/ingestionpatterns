@@ -1,0 +1,6 @@
+DEV:
+  hdfs_source_path: '/data/dev/gi/analytics/ctp/mart/d_gi_mrt_ctp'
+  local_target_path: '/mqfte_share/dev/ctp/feeds/output'
+  meta_path: '/data/dev/gi/analytics/ctp/mart/d_gi_mrt_ctp/aif_meta'
+  not_loaded_path: '/data/dev/gi/analytics/ctp/mart/d_gi_mrt_ctp/aif_notloaded'
+  lob: 'ctp'

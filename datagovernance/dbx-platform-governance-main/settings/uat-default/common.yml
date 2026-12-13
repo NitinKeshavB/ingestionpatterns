@@ -1,0 +1,6 @@
+# Shared abac runtime settings for every catalog in uat-default.
+target_schema: aal2_test_uat_core.platform_governance
+exclude_tables: governed_tag_assigners,group_assumers
+warehouse_id: "8500f0d8c55256fd"
+per_catalog_information_schema: true
+warn_on_nonexistent_securables: true

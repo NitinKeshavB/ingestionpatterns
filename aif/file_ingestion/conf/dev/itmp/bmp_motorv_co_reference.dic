@@ -1,0 +1,4 @@
+{
+"aus_postcode_geocode":["postcode string","state string","lat string","long string"],
+"bmp_bot_ref":["entity_cd string","entity_value string"]
+}

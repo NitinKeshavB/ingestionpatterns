@@ -1,0 +1,27 @@
+# Reusable domain medallion schema named <domain_slug>_<quality_tier>.
+# domain_slug drives UC names; domain_grp_slug is the GIAM group slug (may be
+# abbreviated to fit the 65-char group name limit).
+# schema_comment is set per instance in aal_core.yml (matches the existing UC comments).
+# Role grants are stacked on top by the tier templates core|domain_{silver,gold}
+# (domain_tier_schemas.yml). aal_core.yml instantiates the tiers.
+# Masks and classification filters come from the catalog definition
+# and are expanded to each schema during staging. Row-scope filtering is disabled.
+definitions:
+  schemas:
+    core|domain_layer:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_value:
+        quality_tier:
+        schema_comment:
+      name: '${domain_slug}_${quality_tier}'
+      comment: '${schema_comment}'
+      rfa_destinations:
+        - 'https://lrp.giam.allianz/en/?search=OE-AAL-ADPDBX-${env}-${domain_grp_slug}-${quality_tier}-reader'
+      tags:
+        aal_quality_tier: '${quality_tier}'
+        aal_business_domain: '${domain_value}'
+      policies:
+        - $ref: $defs/policies/grants|platform|schema_manage

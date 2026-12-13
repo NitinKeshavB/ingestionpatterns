@@ -1,0 +1,6 @@
+hadoop fs -rmr /data/prod/gi/storage/retention/lake/p_gi_lak_dwh/dbadm_potclavca_20231014
+hadoop fs -rmr /data/prod/gi/staging/retention/stage/p_gi_stg_dwh/dbadm_potclavca_new
+hadoop fs -rmr /data/prod/gi/storage/retention/lake/p_gi_lak_dwh/dbadm_potclavca_new
+hadoop fs -rmr /data/prod/gi/storage/retention/lake/p_gi_lak_dwh/direct_potclavca_new_20231014
+hadoop fs -rmr /data/prod/gi/staging/retention/stage/p_gi_stg_dwh/direct_potclavca_new
+hadoop fs -rmr /data/prod/gi/storage/retention/lake/p_gi_lak_dwh/direct_potclavca_new

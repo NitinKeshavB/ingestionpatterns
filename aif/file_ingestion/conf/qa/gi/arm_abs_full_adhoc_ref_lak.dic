@@ -1,0 +1,4 @@
+{
+"abs_valuation_subclass_mapping": ["Division STRING","ProductCode STRING","SalesPackage STRING","PremiumClass STRING","Valuation_subclass STRING","Premium_Subclass STRING"],
+"abs_valuation_portfolio_mapping": ["Valuation_portfolio STRING","Valuation_Class STRING","Valuation_subclass STRING","Source STRING","Large_Method STRING","Large_Inflation_flag STRING","Large_Threshold STRING","Large_Threshold_date STRING","Inflation_Index STRING","Historical_periods STRING"]
+}

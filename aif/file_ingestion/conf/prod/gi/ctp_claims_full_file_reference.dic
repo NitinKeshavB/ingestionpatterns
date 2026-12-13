@@ -1,0 +1,10 @@
+{
+"pi_ctp_maca_claim_finalisation_targets.":["scheme string","ay_group string","fin_mth string","target string"],
+"pi_ctp_qld_claim_finalisation_targets.":["scheme string","ay_group string","fin_mth string","target string"],
+"pi_ctp_maia_claim_finalisation_targets.":["scheme string","ay_group string","fin_mth string","target string"],
+"pi_ctp_sa_claim_finalisation_targets.":["scheme string","ay_group string","fin_mth string","target string"],
+"pi_ctp_sa_org_hierarchy.":["scheme string","active_flg string","first_name string","last_name string","full_name string","cc_code string","lan_id string","polisy_id string","role_title string","desk_phone_no string","mobile_no string","availability_note string","team_id string","team_name string","leader_name string","leader_lan_id string"],
+"pi_ctp_qld_org_hierarchy.":["scheme string","active_flg string","first_name string","last_name string","full_name string","cc_code string","lan_id string","polisy_id string","role_title string","desk_phone_no string","mobile_no string","availability_note string","team_id string","team_name string","leader_name string","leader_lan_id string"],
+"pi_ctp_nsw_maca_org_hierarchy.":["scheme string","active_flg string","first_name string","last_name string","full_name string","cc_code string","lan_id string","polisy_id string","role_title string","desk_phone_no string","mobile_no string","availability_note string","team_id string","team_name string","leader_name string","leader_lan_id string"],
+"pi_ctp_nsw_maia_wfl_worklist_team.":["worklist string","team string"]
+}

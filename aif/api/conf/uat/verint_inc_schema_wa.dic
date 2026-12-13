@@ -1,0 +1,74 @@
+{
+    "tables": {
+        "meta_data_wce": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "wa_call_event"
+            }
+        },
+        "meta_data_wse": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "wa_summary_event"
+            }
+        },
+        "meta_data_wfe": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "wa_feedback_event"
+            }
+        },
+        "meta_data_wlle": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "wa_login_logout_event"
+            }
+        },
+        "meta_data_wne": {
+            "sel_fields": "tableName,file,size,lastModified",
+            "json_schema": "files",
+            "pagination_param": "nextPage",
+            "default_columns": {
+                "tableName": "wa_notification_event"
+            }
+        },
+        "wa_call_event": {
+            "sel_fields": "original_id,timestamp,call_id,employee_upn,state,recording_state,call_start_time,call_end_time,caller_number",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_wa where tablename='wa_call_event' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "wa_summary_event": {
+            "sel_fields": "original_id,timestamp,event_id,event_type,summary_type,interaction_id,user_upn,user_uuid,interaction_start,interaction_end,received,delivered,event_time_triggered",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_wa where tablename='wa_summary_event' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "wa_feedback_event": {
+            "sel_fields": "original_id,timestamp,reaction,options,description,notification_id",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_wa where tablename='wa_feedback_event' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "wa_login_logout_event": {
+            "sel_fields": "original_id,timestamp,event_id,event_type,user_upn,user_uuid,user_name,event_time_triggered,time_event_received",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_wa where tablename='wa_login_logout_event' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        },
+        "wa_notification_event": {
+            "sel_fields": "original_id,timestamp,api_version,title,employee_upn,locale,icon_type,expired_time,created_time,fade_in_seconds,show_feedback,actions_styled_as_links,negative_feedback_options,positive_feedback_options,description,notification_id,interaction_id",
+            "delta_capture": {
+                "hive_query": "select distinct file from u_gi_lak_verint.meta_data_wa where tablename='wa_notification_event' and file like 'part%.snappy.parquet' AND substr(lastmodified, 1, 10) = '{min_value}'"
+            }
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "tables": {
+        "stg_cognigy_analytics": {
+            "mandatory_fields": "custom1,custom2,custom3,timestamp,sessionId,intent,channel",
+            "sel_fields": "_id,organisation,projectId,flowReferenceId,entrypoint,contactId,sessionId,inputId,state,mode,userType,channel,flowLanguage,intent,intentFlow,intentScore,completedGoalsList,foundSlots,foundSlotDetails,understood,timestamp,executionTime,execution,custom1,custom2,custom3,custom4,custom5,custom6,custom7,custom8,custom9,custom10,localeReferenceId,localeName,endpointUrlToken,endpointName,rating,ratingComment,snapshotName,ip,inputText,inputData,max_src_dt",
+            "columns_to_drop": "@odata.context,@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        },
+        "stg_cognigy_conversations": {
+            "mandatory_fields": "timestamp,contactId,sessionId,type,source,inputText",
+            "sel_fields": "_id,projectId,projectName,contactId,sessionId,inputId,organisation,type,source,timestamp,flowName,flowParentId,channel,inHandoverRequest,inHandoverConversation,outputId,reference,localeReferenceId,endpointUrlToken,endpointName,snapshotId,snapshotName,rating,ratingComment,localeName,inputText,inputData,max_src_dt",
+            "columns_to_drop": "@odata.context,@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        },
+        "stg_cognigy_executedsteps": {
+            "mandatory_fields": "sessionId,timestamp,stepLabel",
+            "sel_fields": "_id,userId,sessionId,inputId,stepLabel,parentStep,type,entityReferenceId,flowReferenceId,flowName,timestamp,projectName,projectId,organisationId,snapshotId,snapshotName,localeReferenceId,localeName,endpointUrlToken,endpointName,max_src_dt",
+            "columns_to_drop": "@odata.context,@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        },
+        "stg_cognigy_liveagentescalations": {
+            "mandatory_fields": "timestamp,agentId,agentName,inboxId",
+            "sel_fields": "_id,organisationId,projectId,sessionId,agentName,timestamp,localeName,status,inboxId,inboxName,teamId,teamName,labels,agentId,contactId,endpointName,endpointType,endpointUrlToken,channel,localeReferenceId,snapshotId,snapshotName,max_src_dt",
+            "columns_to_drop": "@odata.context,@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        },
+        "stg_cognigy_sessions": {
+            "mandatory_fields": "",
+            "sel_fields": "_id,goals,stepPath,stepsCount,handoverEscalations,startedAt,userId,sessionId,localeReferenceId,localeName,endpointName,projectName,projectId,organisationId,snapshotId,snapshotName,endpointUrlToken,rating,ratingComment,max_src_dt",
+            "columns_to_drop": "@odata.context,@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        },
+        "stg_cognigy_steps": {
+            "mandatory_fields": "",
+            "sel_fields": "_id,label,type,entityReferenceId,flowReferenceId,flowName,projectName,snapshotId,snapshotName",
+            "columns_to_drop": "@odata.id",
+            "hardcoded_columns": "",
+            "hardcoded_value": ""
+        }
+    }
+
+}

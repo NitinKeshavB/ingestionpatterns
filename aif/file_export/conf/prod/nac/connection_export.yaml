@@ -1,0 +1,8 @@
+PROD:
+  hdfs_source_path: '/data/prod/gi/analytics/cmrcl/mart/p_gi_mrt_cmrcl/naccsv'
+  local_target_path: '/mqfte_share/prod/cmrcl/feeds/output/extracts'
+  meta_path: '/data/prod/gi/analytics/cmrcl/aud/p_gi_aud_cmrcl/aif_meta'
+  not_loaded_path: '/data/prod/gi/analytics/cmrcl/aud/p_gi_aud_cmrcl/aif_notloaded'
+  lob: 'gi'
+
+

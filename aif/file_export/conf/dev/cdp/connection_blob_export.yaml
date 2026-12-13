@@ -1,0 +1,6 @@
+DEV:
+  hdfs_source_path: '/data/dev/gi/analytics/cdp/mart/d_gi_mrt_onemarketing/onemcsv'
+  local_target_path: 'N'
+  meta_path: '/data/dev/gi/analytics/cdp/aud/d_gi_aud_cdp/aif_meta_cdp'
+  not_loaded_path: '/data/dev/gi/analytics/cdp/aud/d_gi_aud_cdp/aif_notloaded'
+  lob: 'cdp'

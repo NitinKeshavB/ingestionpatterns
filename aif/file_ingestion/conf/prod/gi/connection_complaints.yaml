@@ -1,0 +1,16 @@
+PROD:
+  db_host: 'AALSQPPDC030A:51001'
+  db_user: 'svc_wclake'
+  credential_file: 'jceks://hdfs/data/shared/prod/wc/wc_dl_db.password.jceks'
+  db_pwd: 'wc_dl_db.password.alias'
+  con_mgr: 'org.apache.sqoop.manager.SQLServerManager'
+  driver: 'net.sourceforge.jtds.jdbc.Driver'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/prod/gi/storage/retention/aud/p_gi_aif_meta/aif_notloaded'
+  lob: 'complaints'
+  db:
+    p_gi_lak_extcompl: '/data/prod/gi/storage/retention/lake/p_gi_lak_extcompl'
+    p_gi_stg_extcompl: '/data/prod/gi/staging/retention/stage/p_gi_stg_extcompl'
+    p_aud: '/data/prod/wc/analytics/hub/p_aud'

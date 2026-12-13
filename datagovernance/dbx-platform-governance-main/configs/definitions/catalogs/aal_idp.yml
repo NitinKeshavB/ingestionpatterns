@@ -1,0 +1,154 @@
+# IDP catalog definition (logical shape, environment-agnostic).
+#
+# Deployed per environment by a thin resource under resources/catalogs/ that
+# $refs this definition, overrides `name`, and supplies `env` (IdP group token)
+# and the source schema prefix.
+definitions:
+  catalogs:
+    idp:
+      $vars:
+        env:  # required — environment token in the IdP group display name
+        schema_prefix:
+      name: idp
+      comment: Allianz Integrated Data Platform — data profiling & DQ governance
+      # Schema managers keep MANAGE on every schema, including ones not mapped below.
+      policies:
+        # Catalog-wide intent; staging attaches these to each schema, not the catalog.
+        - $ref: $defs/policies/masks|pii_basic
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_contact
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_financial
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_health
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_biometric
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_special_category
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/masks|pii_not_defined
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_confidential
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_strictly_confidential
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/filters|dc_not_defined
+          $vars: {env: '${env}'}
+        - $ref: $defs/policies/grants|platform|all_schemas_manage
+      # Readers are table-attached (no tag match), generated from the IDP domain
+      # mapping into catalogs/idp/schemas/ — see grants|idp|* in grant_domain_roles.yml.
+      schemas:
+        # BEGIN GENERATED IDP schemas (scripts/generate_idp_reader_policies.py)
+        - $ref: $defs/schemas/idp|gi_hub_agent
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_agent_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_claim
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_claim_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_claim_compass
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_client
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_client_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_client_sensitive
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_communication
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_communication_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_ctp
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_finance
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_finance_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_hr
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_hr_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_marketing
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_policy
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_policy_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_preference
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_premium
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_product_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_quote
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_reference
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_reference_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_risk
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_hub_thirdparty
+          $vars: {schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_allianzsummary
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_alx
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_alx_cim3
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_armctp
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_armgi
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_cdsw_mstr
+          $vars: {schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_claimsdata
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_client_sensitive
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_cnsmr
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_complaints
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_ctp
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_dqf
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_ecosanctions
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_financedata
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_fip
+          $vars: {schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_fiq
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_marketing
+          $vars: {schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_mdm
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_onemarketing
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_ops_cog
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_ops_wpc
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_pds
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_rein
+          $vars: {schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_reporting
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_svy
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_technical_abs
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_ucm
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|gi_mrt_wpc_feed
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|wc_hub
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        - $ref: $defs/schemas/idp|wc_mrt_armwc
+          $vars: {env: '${env}', schema_prefix: '${schema_prefix}'}
+        # END GENERATED IDP schemas

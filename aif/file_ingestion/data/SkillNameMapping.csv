@@ -1,0 +1,68 @@
+Reporting_Skill_Name,WFP_Skill_Name,Active
+CMC,CMC,NULL
+Direct,Direct,NULL
+DirectNR,Direct,NULL
+Academy Specialist Consultant,Direct,NULL
+Partner,Partners,NULL
+PartnerNR,Partners,NULL
+PartnerNAB,NAB Sales,NULL
+Referral Partnership Team,RPT,NULL
+Referral Partnership TeamNR,RPT,NULL
+Referral Partnership Team Support,RPT,NULL
+ESupport,ESupport,NULL
+WebSupport,WebSupport,NULL
+SBD Sales,SBD,NULL
+WCTP,WCTP,NULL
+SBD SalesNR,SBD,NULL
+WCTPNR,WCTP,NULL
+SAS,SAS,NULL
+SASNR,SAS,NULL
+Life,Life,NULL
+LifeNR,Life,NULL
+CMCNR,CMC,NULL
+RPTNR,RPT,NULL
+RPT,RPT,NULL
+Personal Lines Existing Customers,Direct,NULL
+WKSCOMP,WKSCOMP,NULL
+eSupportNR,ESupport,NULL
+Webchat,Webchat,NULL
+RM - BlueNR,RM,NULL
+Personal Lines Existing CustomersWFH,Direct,NULL
+HP Personal Lines Existing Customers,Direct,NULL
+Personal Lines Existing CustomersWFHNR,Direct,NULL
+RM - Amber,RM,NULL
+WebSupportNR,Websupport,NULL
+RPT Support,RPT,NULL
+RM - NAB,RM,NULL
+PSales,NAB Sales,NULL
+SBD FI Sales,SBD,NULL
+SBD FI SalesNR,SBD,NULL
+RM - Green,RM,NULL
+Rm - Mandarin,RM,NULL
+RM - Blue,RM,NULL
+Personal Lines New Business,Direct,NULL
+RM - AmberNR,RM,NULL
+RM - NABNR,RM,NULL
+PartnerNABNR,NAB Sales,NULL
+PSalesNR,NAB Sales,NULL
+WKSCOMPNR,WKSCOMP,NULL
+Personal Lines Existing CustomersNR,Direct,NULL
+Personal Lines New BusinessNR,Direct,NULL
+HP Direct,Direct,NULL
+RM - GreenNR,RM,NULL
+RM - MandarinNR,RM,NULL
+Customer Solutions Team,Customer Solutions Team,NULL
+Customer Solutions TeamNR,Customer Solutions Team,NULL
+Web Follow Up Direct,Web Follow Up Direct,NULL
+Web Follow Up DirectNR,Web Follow Up Direct,NULL
+FI & Dealer,FI & Dealer,NULL
+FI & DealerNR,FI & Dealer,NULL
+FI Sales & Service,FI Sales & Service,NULL
+FI Sales & ServiceNR,FI Sales & Service,NULL
+RPT S&R,RPT S&R,NULL
+RPT S&RNR,RPT S&R,NULL
+ABS Direct,ABS Direct,NULL
+ABS DirectNR,ABS Direct,NULL
+Westpac,FI Westpac,NULL
+WestpacNR,FI Westpac,NULL
+ABS Policy Admin,ABS Policy Admin,NULL

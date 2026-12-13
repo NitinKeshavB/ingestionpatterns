@@ -1,0 +1,18 @@
+DEV:
+  CONFIG_DIC_FILE_NAME: gi_api_liveagent_dev.dic
+  meta_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/dev/gi/storage/retention/aud/d_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  ssl_certificate: False
+  credential_file: 'jceks://hdfs/opt/apps/sandbox/user/sys_hdp_gi_dev/opyt/ccm_api_keys.password.jceks'
+  dp_key: 'dp_key'
+  api_key_liveagent: 'api_key_liveagent'
+  base_url: https://dpwsaasmbau.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_COGNIGY_EXT/v1.0/odata/{endpoint_value}?$orderby={src_max_column} asc&$skip={skip}&$top={top}&apikey={db_pwd_liveagent}
+  url_incremental: https://dpwsaasmbau.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_COGNIGY_EXT/v1.0/odata/{endpoint_value}?$skip={skip}&$filter={src_max_column} gt {target_mx_ts} and {src_max_column} lt {end_date_time}&$top={top}&apikey={db_pwd_liveagent}
+  url_max: https://dpwsaasmbau.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_COGNIGY_EXT/v1.0/odata/{endpoint_value}?$orderby={src_max_column} desc&$skip=0&$top=1&$select={src_max_column}&apikey={db_pwd_liveagent}
+  url_min: https://dpwsaasmbau.corp.aal.au:446/MPG_EXTPROXY_INT/MPG_COGNIGY_EXT/v1.0/odata/{endpoint_value}?$orderby={src_max_column} asc&$skip=0&$top=1&$select={src_max_column}&apikey={db_pwd_liveagent}
+  header: {'Content-Type': 'application/json', 'Authorization': 'Basic {db_pwd}', "businessoperation": 'liveagentai'}
+  db:
+    d_gi_stg_cognigy: '/data/dev/gi/staging/retention/stage/d_gi_stg_cognigy'
+    d_gi_lak_cognigy: '/data/dev/gi/storage/retention/lake/d_gi_lak_cognigy'
+    d_gi_hub_communication: '/data/dev/gi/storage/retention/hub/d_gi_hub_communication'

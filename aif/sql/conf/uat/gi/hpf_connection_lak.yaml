@@ -1,0 +1,15 @@
+UAT:
+  db_host: 'AALSQPPDC006:1433'
+  db_user: 'svc_idp_sql'
+  credential_file: 'jceks://hdfs/data/shared/uat/gi/svc_idp_sql.password.jceks'
+  db_pwd: 'svc_idp_sql.password.alias'
+  con_mgr: 'org.apache.sqoop.manager.SQLServerManager'
+  driver: 'net.sourceforge.jtds.jdbc.Driver'
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_notloaded'
+  lob: 'sanctions'
+  db:
+    u_gi_stg_hpf: '/data/uat/gi/staging/retention/stage/u_gi_stg_hpf'
+    u_gi_lak_hpf: '/data/uat/gi/storage/retention/lake/u_gi_lak_hpf'

@@ -1,0 +1,16 @@
+DBADM_POTCLAVCA_ADHOC:
+    UAT:
+        CONFIG_FILE: 'potclavca_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'u_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'u_gi_lak_dwh'
+        TARGET_TBL: 'potclavca'
+DIRECT_POTCLAVCA_ADHOC:
+    UAT:
+        CONFIG_FILE: 'potclavca_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'u_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'u_gi_lak_dwh'
+        TARGET_TBL: 'potclavca'

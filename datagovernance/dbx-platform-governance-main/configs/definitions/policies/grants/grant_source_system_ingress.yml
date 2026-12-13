@@ -1,0 +1,9 @@
+definitions:
+  policies:
+    grants|source_system|ingress:
+      name: grant_source_system_ingress
+      comment: Full ingestion access on source-system schemas and their contents.
+      type: grant
+      privileges:
+        - all_privileges
+      to: $defs/principals/source_ingress

@@ -1,0 +1,22 @@
+{
+  "GL.PICS.DAILY.": [
+    "Module_Year STRING",
+    "Claim_Number STRING",
+    "Date_Of_Injury STRING",
+    "Transaction_Date STRING",
+    "CPC STRING",
+    "Sequence_Number STRING",
+    "Payment_Code STRING",
+    "Type STRING",
+    "Payee_Name STRING",
+    "Status STRING",
+    "GST DECIMAL(13|2)",
+    "ITC DECIMAL(13|2)",
+    "DAM DECIMAL(13|2)",
+    "PYG DECIMAL(13|2)",
+    "Gross_Amount DECIMAL(13|2)",
+    "Estimate_Movement DECIMAL(13|2)",
+    "SwissFedFlag STRING",
+    "Withholding_Tax DECIMAL(13|2)"
+  ]
+}

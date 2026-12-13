@@ -1,0 +1,64 @@
+POTCLAVCU_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavcu'
+POTCLAVCT_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavct'
+POTCLAVGP_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavgp'
+POTCLAVLD_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavld'
+POTCLAVMD_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavmd'
+POTCLAVSP_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potclavsp'
+POTCLDEAL_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potcldeal'
+POTVEHC_ADHOC:
+    QA:
+        CONFIG_FILE: 'dbadm_adhoc.dic'
+        SOURCE_DB_LAK_DWH: 'q_gi_lak_dwh'
+        SCHEMA_DBADM: 'dbadm'
+        SCHEMA_DIRECT: 'direct'
+        TARGET_DB: 'q_gi_lak_dwh'
+        TARGET_TBL: 'potvehc'

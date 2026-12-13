@@ -1,0 +1,1419 @@
+VDN,VDN Name,Skill,Skill Name,Report,Queue,Partner Name,Active,Include in SL Calculation,VDN Type,Last Updated By
+4809302,1300 CVN-Tr-MtrC Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Landing VDN,
+4731198,1300 CVN-Tr-MtrC Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Holding VDN,
+4732198,1300 CVN-Tr-MtrC Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Callback VDN,
+4809296,1300 Ins-CLUB NB,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Landing VDN,
+4809295,1300 Ins-Life Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Landing VDN,
+4731426,1300 Ins-Life Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Holding VDN,
+4732426,1300 Ins-Life Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Callback VDN,
+4809293,1300 Ins-NB SBD,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Landing VDN,
+4731275,1300 Ins-NB SBD,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Holding VDN,
+4732275,1300 Ins-NB SBD,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Callback VDN,
+4809294,1300 Ins-Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Landing VDN,
+4731196,1300 Ins-Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Holding VDN,
+4732196,1300 Ins-Sales,,,1300 Insurance Service Level Report,a - 1300 Insurance Sales,1300 Insurance,Yes,Yes,Callback VDN,
+4809303,1300 CVN-Tr-MtrC Servi,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4731088,1300 CVN-Tr-MtrC Servi,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Holding VDN,
+4732088,1300 CVN-Tr-MtrC Servi,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Callback VDN,
+4809298,1300 Ins-Add Risk,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4731197,1300 Ins-Add Risk,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Holding VDN,
+4732197,1300 Ins-Add Risk,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Callback VDN,
+4809301,1300 Ins-CLUB Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4809300,1300 Ins-Life Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4731427,1300 Ins-Life Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Holding VDN,
+4732427,1300 Ins-Life Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Callback VDN,
+4809299,1300 Ins-Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4731087,1300 Ins-Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Holding VDN,
+4732087,1300 Ins-Service,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Callback VDN,
+4809297,1300 Ins-Service SBD,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Landing VDN,
+4731336,1300 Ins-Service SBD,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Holding VDN,
+4732336,1300 Ins-Service SBD,,,1300 Insurance Service Level Report,b - 1300 Insurance Service,1300 Insurance,Yes,Yes,Callback VDN,
+4807430,Aust Unity Payment,48,Rdec eSales SR,Aust Unity Service Level Report,a- Payment,Aust Unity,Yes,Yes,Landing VDN,TJVB
+4731491,Aust Unity Payment,48,Rdec eSales SR,Aust Unity Service Level Report,a- Payment,Aust Unity,Yes,Yes,Holding VDN,TJVB
+4732491,VHT Aust Unity Payment,48,Rdec eSales SR,Aust Unity Service Level Report,a- Payment,Aust Unity,Yes,Yes,Callback VDN,TJVB
+4807431,Aust Unity Enquiry,48,Rdec eSales SR,Aust Unity Service Level Report,b- Enquiry,Aust Unity,Yes,Yes,Landing VDN,TJVB
+4732492,VHT Aust Unity Enquiry,48,Rdec eSales SR,Aust Unity Service Level Report,b- Enquiry,Aust Unity,Yes,Yes,Callback VDN,TJVB
+4731492,Aust Unity Enquiry,48,Rdec eSales SR,Aust Unity Service Level Report,b- Enquiry,Aust Unity,Yes,Yes,Holding VDN,TJVB
+4731493,Aust Unity Service,48,Rdec eSales SR,Aust Unity Service Level Report,c- Service,Aust Unity,Yes,Yes,Holding VDN,TJVB
+4732493,VHT Aust Unity Service,48,Rdec eSales SR,Aust Unity Service Level Report,c- Service,Aust Unity,Yes,Yes,Callback VDN,TJVB
+4807432,Aust Unity Service,48,Rdec eSales SR,Aust Unity Service Level Report,c- Service,Aust Unity,Yes,Yes,Landing VDN,TJVB
+4806012,Bank VIC Service,51,RD FI S&S (FI & Dealer),Bank Vic Service Level Report,a - Service,Bank Vic,Yes,Yes,Landing VDN,JKGC
+4732540,Bank Vic Svc,51,RD FI Service ( FI & Dealer),Bank Vic Service Level Report,a - Service,Bank Vic,Yes,Yes,Callback VDN,TJVB
+4731540,Bank VIC Svc,51,RD FI Service ( FI & Dealer),Bank Vic Service Level Report,a - Service,Bank Vic,Yes,Yes,Holding VDN,TJVB
+4803821,CathChurch Ins SAL,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Landing VDN,
+4731172,CathChurch Ins SAL,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Holding VDN,
+4732172,CathChurch Ins SAL,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Callback VDN,
+3823,CCIL CC SALES TOP Int,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Landing VDN,
+4731149,CCIL CC SALES TOP Int,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Holding VDN,
+4732149,CCIL CC SALES TOP Int,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Callback VDN,
+4809032,CCIL SALES RONA TO,31,RDf CCIL CC Sales,CCIL Service Level Report,a - CCIL Sales,CCIL,Yes,Yes,Landing VDN,
+4803822,CathChurch Ins Serv,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Landing VDN,
+4731046,CathChurch Ins Serv,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Holding VDN,
+4732046,CathChurch Ins Serv,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Callback VDN,
+4893824,CCIL CC SRV TOP PR,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Landing VDN,
+4731101,CCIL CC SRV TOP PR,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Holding VDN,
+4732101,CCIL CC SRV TOP PR,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Callback VDN,
+3824,CCIL CC SRV TOP PR Int,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Landing VDN,
+4731030,CCIL CC SRV TOP PR Int,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Holding VDN,
+4732030,CCIL CC SRV TOP PR Int,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Callback VDN,
+4809033,CCIL SRV RONA TOP,32,RDf CCIL CC Service,CCIL Service Level Report,b - CCIL Service,CCIL,Yes,Yes,Landing VDN,
+7064,Allianz Dealer Que,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731103,Allianz Dealer Que,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732103,Allianz Dealer Que,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4899172,ASIC Cancellations,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731146,ASIC Cancellations,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732146,ASIC Cancellations,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4897526,Dealer ALL,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731144,Dealer ALL,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732144,Dealer ALL,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+7526,Dealer All Int Trf,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731104,Dealer All Int Trf,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732104,Dealer All Int Trf,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+7063,Dlr From Adelaid,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731032,Dlr From Adelaid,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732032,Dlr From Adelaid,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4807440,Ford Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731112,Ford Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732112,Ford Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4807125,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4807127,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731110,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4731111,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732110,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4732111,Honda Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4897040,iGNITION SVC,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731143,iGNITION SVC,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732143,iGNITION SVC,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+7532,Lambourghini Insur,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731105,Lambourghini Insur,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732105,Lambourghini Insur,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4890001,Macquarie Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731138,Macquarie Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732138,Macquarie Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4807779,Renault Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731121,Renault Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732121,Renault Insurance,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4809153,RONA RDec DLR,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4870055,SVC Bentley,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731136,SVC Bentley,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732136,SVC Bentley,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4807784,T'fer to StGrge Au,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731122,T'fer to StGrge Au,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732122,T'fer to StGrge Au,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+7565,Toyota Queuing,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731106,Toyota Queuing,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732106,Toyota Queuing,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4808405,WA Dealer Motor Ve,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Landing VDN,
+4731128,WA Dealer Motor Ve,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Holding VDN,
+4732128,WA Dealer Motor Ve,53,Rdec DLR,CTP Dealer Service Level Report,a - CTP Dealer,CTP Dealer,Yes,Yes,Callback VDN,
+4870031,AR-Dealer,,,CTP Dealer Service Level Report,b - CTP Dealer Add Risk,CTP Dealer,Yes,Yes,Landing VDN,
+4731200,AR-Dealer,,,CTP Dealer Service Level Report,b - CTP Dealer Add Risk,CTP Dealer,Yes,Yes,Holding VDN,
+4732200,AR-Dealer,,,CTP Dealer Service Level Report,b - CTP Dealer Add Risk,CTP Dealer,Yes,Yes,Callback VDN,
+7062,Allianz CTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731341,Allianz CTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732341,Allianz CTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+7065,Allianz CTP Direct,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731342,Allianz CTP Direct,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732342,Allianz CTP Direct,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4897581,CTP Covernote Enq Q,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731352,CTP Covernote Enq Q,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732352,CTP Covernote Enq Q,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+7068,CTP Pay Fail,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731344,CTP Pay Fail,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732344,CTP Pay Fail,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+7066,CTP Payments,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731343,CTP Payments,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732343,CTP Payments,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4800425,NSW CTP BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731349,NSW CTP BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732349,NSW CTP BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+7512,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800411,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731347,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4731348,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732347,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4732348,NSW CTP EXIST,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4805008,NSW_CTP_BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731350,NSW_CTP_BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732350,NSW_CTP_BlueSlip,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4809177,RONA NSW CTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+7431,RTA Assist,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731345,RTA Assist,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732345,RTA Assist,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4809010,T'fer to A NCTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731351,T'fer to A NCTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732351,T'fer to A NCTP,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+7442,Unknown NSW CTP Br,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731346,Unknown NSW CTP Br,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,
+4732346,Unknown NSW CTP Br,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,
+4732499,VHT RD CTP UNK UWQ,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Callback VDN,IFAP
+4731499,RD CTP UNK UWQ,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Holding VDN,IFAP
+4800427,RD CTP UNK UWQ,77,RD CTP Service,CTP Dealer Service Level Report,c - CTP Dealer NSW CTP,CTP Dealer,Yes,Yes,Landing VDN,IFAP
+7582,Allianz Qld CTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800311,Allianz Qld CTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4807058,Allianz Qld CTP 1.,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800304,D_QLD_CTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4807582,D_QLD_CTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+7610,QLD CTP 131000 (old v6,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4870181,RONA RDbl QCTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4809163,RONA RDnb QCTP,63,RDnb QCTP,CTP Dealer Service Level Report,d - CTP Dealer QLD CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800642,131000 SA CTP,267,Rdd SA CTP,CTP Dealer Service Level Report,e - CTP Dealer SA CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800268,RONA SA CTP,267,Rdd SA CTP,CTP Dealer Service Level Report,e - CTP Dealer SA CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4800026,SA CTP,267,Rdd SA CTP,CTP Dealer Service Level Report,e - CTP Dealer SA CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4807085,CTP Web Support Qu,,,CTP Dealer Service Level Report,f - CTP Dealer WEB CTP,CTP Dealer,Yes,Yes,Landing VDN,
+4731142,QLD Alphera,53,RD Dealer Service,Dealer Service Level Report,a - Alphera,Dealer,Yes,Yes,Holding VDN,TBZH
+4732142,VHT QLD Alphera,53,RD Dealer Service,Dealer Service Level Report,a - Alphera,Dealer,Yes,Yes,Callback VDN,TBZH
+4897022,QLD Alphera,53,RD Dealer Service,Dealer Service Level Report,a - Alphera,Dealer,Yes,Yes,Landing VDN,TBZH
+4870006,RDbl Audi SVC,53,RD Dealer Service,Dealer Service Level Report,b - Audi,Dealer,Yes,Yes,Landing VDN,TBZH
+4732134,VHT RDbl Audi SVC,53,RD Dealer Service,Dealer Service Level Report,b - Audi,Dealer,Yes,Yes,Callback VDN,TBZH
+4731134,RDbl Audi SVC,53,RD Dealer Service,Dealer Service Level Report,b - Audi,Dealer,Yes,Yes,Holding VDN,TBZH
+4731140,SVC BMW Insurance,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Holding VDN,TBZH
+4731123,BMW MARSH Q,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Holding VDN,TBZH
+4732123,VHT BMW MARSH Q,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Callback VDN,TBZH
+4732140,VHT SVC BMW Insurance,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Callback VDN,TBZH
+4807872,BMW MARSH Q,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Landing VDN,TBZH
+4897020,SVC BMW Insurance,53,RD Dealer Service,Dealer Service Level Report,c - BMW,Dealer,Yes,Yes,Landing VDN,TBZH
+4897526,Dealer ALL,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Landing VDN,TBZH
+4732144,VHT Dealer ALL,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Callback VDN,TBZH
+7064,Allianz Dealer Que,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Landing VDN,TBZH
+4731144,Dealer ALL,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Holding VDN,TBZH
+4732103,VHT Allianz Dealer Que,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Callback VDN,TBZH
+4731103,Allianz Dealer Que,53,RD Dealer Service,Dealer Service Level Report,d - Dealer General ,Dealer,Yes,Yes,Holding VDN,TBZH
+4731104,Dealer All Int Trf,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731105,Lambourghini Insur,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731106,Toyota Queuing,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731107,Partners RTS ACIS,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4732104,VHT Dealer All Int Trf,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732105,VHT Lambourghini Insur,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732106,VHT Toyota Queuing,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732107,VHT Partners RTS ACIS,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732113,VHT P_Saab,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4731143,iGNITION SVC,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731146,ASIC Cancellations,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731122,T'fer to StGrge Au,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4732124,VHT MINI MARSH,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732130,VHT Rdec GMAC SR,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732131,VHT Bank Mel DLR Opt 3,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732132,VHT ALPH AUST,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732116,VHT St George Automoti,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732122,VHT T'fer to StGrge Au,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4731124,MINI MARSH,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731116,St George Automoti,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731113,P_Saab,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731138,Macquarie Insurance,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731136,SVC Bentley,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731128,WA Dealer Motor Ve,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731130,Rdec GMAC SR,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731131,Bank Mel DLR Opt 3,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+4731132,ALPH AUST,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Holding VDN,TBZH
+7526,Dealer All Int Trf,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+7532,Lambourghini Insur,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+7565,Toyota Queuing,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4806971,Partners RTS ACIS,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4807481,P_Saab,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4807528,St George Automoti,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4732146,VHT ASIC Cancellations,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732143,VHT iGNITION SVC,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732128,VHT WA Dealer Motor Ve,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732136,VHT SVC Bentley,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4732138,VHT Macquarie Insuranc,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Callback VDN,TBZH
+4897040,iGNITION SVC,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4890001,Macquarie Insurance,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4899172,ASIC Cancellations,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4807784,T'fer to StGrge Au,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4809153,RONA RDec DLR,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4807873,MINI MARSH,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4808405,WA Dealer Motor Ve,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4870055,SVC Bentley,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4809019,Rdec GMAC SR,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4809028,Bank Mel DLR Opt 3,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4809114,ALPH AUST,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4800059,RONA Volvo Insurance,53,RD Dealer Service,Dealer Service Level Report,e - Dealer Other,Dealer,Yes,Yes,Landing VDN,TBZH
+4870038,SVC Esanda C,53,RD Dealer Service,Dealer Service Level Report,f - Esanda,Dealer,Yes,Yes,Landing VDN,TBZH
+4732135,VHT SVC Esanda C,53,RD Dealer Service,Dealer Service Level Report,f - Esanda,Dealer,Yes,Yes,Callback VDN,TBZH
+4731135,SVC Esanda C,53,RD Dealer Service,Dealer Service Level Report,f - Esanda,Dealer,Yes,Yes,Holding VDN,TBZH
+4731112,Ford Insurance,53,RD Dealer Service,Dealer Service Level Report,g - Ford,Dealer,Yes,Yes,Holding VDN,TBZH
+4732112,VHT Ford Insurance,53,RD Dealer Service,Dealer Service Level Report,g - Ford,Dealer,Yes,Yes,Callback VDN,TBZH
+4807440,Ford Insurance,53,RD Dealer Service,Dealer Service Level Report,g - Ford,Dealer,Yes,Yes,Landing VDN,TBZH
+4732488,VHT Genesis Service,53,RD Dealer Service,Dealer Service Level Report,h - Genesis,Dealer,Yes,Yes,Callback VDN,TBZH
+4899184,Genesis Service,53,RD Dealer Service,Dealer Service Level Report,h - Genesis,Dealer,Yes,Yes,Landing VDN,TBZH
+4731488,Genesis Service,53,RD Dealer Service,Dealer Service Level Report,h - Genesis,Dealer,Yes,Yes,Holding VDN,TBZH
+4732114,VHT P_GMAC - Holden,53,RD Dealer Service,Dealer Service Level Report,i - Holden,Dealer,Yes,Yes,Callback VDN,TBZH
+4731114,P_GMAC - Holden,53,RD Dealer Service,Dealer Service Level Report,i - Holden,Dealer,Yes,Yes,Holding VDN,TBZH
+4807515,P_GMAC - Holden,53,RD Dealer Service,Dealer Service Level Report,i - Holden,Dealer,Yes,Yes,Landing VDN,TBZH
+4807127,Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Landing VDN,TBZH
+4731110,Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Holding VDN,TBZH
+4731111,Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Holding VDN,TBZH
+4732110,VHT Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Callback VDN,TBZH
+4732111,VHT Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Callback VDN,TBZH
+4807125,Honda Insurance,53,RD Dealer Service,Dealer Service Level Report,j - Honda,Dealer,Yes,Yes,Landing VDN,TBZH
+4731145,Hyundai,53,RD Dealer Service,Dealer Service Level Report,k - Hyundai,Dealer,Yes,Yes,Holding VDN,TBZH
+4732145,VHT Hyundai,53,RD Dealer Service,Dealer Service Level Report,k - Hyundai,Dealer,Yes,Yes,Callback VDN,TBZH
+4899166,Hyundai,53,RD Dealer Service,Dealer Service Level Report,k - Hyundai,Dealer,Yes,Yes,Landing VDN,TBZH
+4807990,Jaguar Ins -  1300 730,53,RD Dealer Service,Dealer Service Level Report,l - Jaguar,Dealer,Yes,Yes,Landing VDN,TBZH
+4732125,VHT Jaguar Ins -  1300,53,RD Dealer Service,Dealer Service Level Report,l - Jaguar,Dealer,Yes,Yes,Callback VDN,TBZH
+4731125,Jaguar Ins -  1300 730,53,RD Dealer Service,Dealer Service Level Report,l - Jaguar,Dealer,Yes,Yes,Holding VDN,TBZH
+4731133,KIA Insurance,53,RD Dealer Service,Dealer Service Level Report,m - Kia,Dealer,Yes,Yes,Holding VDN,TBZH
+4732133,VHT KIA Insurance,53,RD Dealer Service,Dealer Service Level Report,m - Kia,Dealer,Yes,Yes,Callback VDN,TBZH
+4809134,KIA Insurance,53,RD Dealer Service,Dealer Service Level Report,m - Kia,Dealer,Yes,Yes,Landing VDN,TBZH
+4807991,LandRover Ins 13007309,53,RD Dealer Service,Dealer Service Level Report,n - Landrover,Dealer,Yes,Yes,Landing VDN,TBZH
+4732126,VHT LandRover Ins 1300,53,RD Dealer Service,Dealer Service Level Report,n - Landrover,Dealer,Yes,Yes,Callback VDN,TBZH
+4731126,LandRover Ins 13007309,53,RD Dealer Service,Dealer Service Level Report,n - Landrover,Dealer,Yes,Yes,Holding VDN,TBZH
+4731129,Mazda Insurance,53,RD Dealer Service,Dealer Service Level Report,o - Mazda,Dealer,Yes,Yes,Holding VDN,TBZH
+4808911,Mazda Insurance,53,RD Dealer Service,Dealer Service Level Report,o - Mazda,Dealer,Yes,Yes,Landing VDN,TBZH
+4732129,VHT Mazda Insurance,53,RD Dealer Service,Dealer Service Level Report,o - Mazda,Dealer,Yes,Yes,Callback VDN,TBZH
+4732147,VHT Mercedes Benz Serv,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Callback VDN,TBZH
+4732148,VHT Mercedes Benz Othe,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Callback VDN,TBZH
+4899173,Mercedes Benz Service,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Landing VDN,TBZH
+4899174,Mercedes Benz Other,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Landing VDN,TBZH
+4731147,Mercedes Benz Service,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Holding VDN,TBZH
+4731148,Mercedes Benz Other,53,RD Dealer Service,Dealer Service Level Report,p - Mercedes,Dealer,Yes,Yes,Holding VDN,TBZH
+4731141,SVC Mini Insurance,53,RD Dealer Service,Dealer Service Level Report,q - Mini,Dealer,Yes,Yes,Holding VDN,TBZH
+4897021,SVC Mini Insurance,53,RD Dealer Service,Dealer Service Level Report,q - Mini,Dealer,Yes,Yes,Landing VDN,TBZH
+4732141,VHT SVC Mini Insurance,53,RD Dealer Service,Dealer Service Level Report,q - Mini,Dealer,Yes,Yes,Callback VDN,TBZH
+4807014,QU_Nissan_Enquirie,53,RD Dealer Service,Dealer Service Level Report,r - Nissan,Dealer,Yes,Yes,Landing VDN,TBZH
+4732108,VHT QU_Nissan_Enquirie,53,RD Dealer Service,Dealer Service Level Report,r - Nissan,Dealer,Yes,Yes,Callback VDN,TBZH
+4731108,QU_Nissan_Enquirie,53,RD Dealer Service,Dealer Service Level Report,r - Nissan,Dealer,Yes,Yes,Holding VDN,TBZH
+4731139,Peugeot Citroen Servic,53,RD Dealer Service,Dealer Service Level Report,s - Peugeot Citroen,Dealer,Yes,Yes,Holding VDN,TBZH
+4732139,VHT Peugeot Citroen Se,53,RD Dealer Service,Dealer Service Level Report,s - Peugeot Citroen,Dealer,Yes,Yes,Callback VDN,TBZH
+4897013,Peugeot Citroen Servic,53,RD Dealer Service,Dealer Service Level Report,s - Peugeot Citroen,Dealer,Yes,Yes,Landing VDN,TBZH
+4807779,Renault Insurance,53,RD Dealer Service,Dealer Service Level Report,t - Renault,Dealer,Yes,Yes,Landing VDN,TBZH
+4731121,Renault Insurance,53,RD Dealer Service,Dealer Service Level Report,t - Renault,Dealer,Yes,Yes,Holding VDN,TBZH
+4732121,VHT Renault Insurance,53,RD Dealer Service,Dealer Service Level Report,t - Renault,Dealer,Yes,Yes,Callback VDN,TBZH
+4732120,VHT SKODA INSURANCE,53,RD Dealer Service,Dealer Service Level Report,u - Skoda,Dealer,Yes,Yes,Callback VDN,TBZH
+4731120,SKODA INSURANCE,53,RD Dealer Service,Dealer Service Level Report,u - Skoda,Dealer,Yes,Yes,Holding VDN,TBZH
+4807650,SKODA INSURANCE,53,RD Dealer Service,Dealer Service Level Report,u - Skoda,Dealer,Yes,Yes,Landing VDN,TBZH
+4807999,EC Skyline Car - 13007,53,RD Dealer Service,Dealer Service Level Report,v - Skyline,Dealer,Yes,Yes,Landing VDN,TBZH
+4731127,EC Skyline Car - 13007,53,RD Dealer Service,Dealer Service Level Report,v - Skyline,Dealer,Yes,Yes,Holding VDN,TBZH
+4732127,VHT EC Skyline Car - 1,53,RD Dealer Service,Dealer Service Level Report,v - Skyline,Dealer,Yes,Yes,Callback VDN,TBZH
+4732115,VHT GMAC - SUBARU,53,RD Dealer Service,Dealer Service Level Report,w - Subaru,Dealer,Yes,Yes,Callback VDN,TBZH
+4731115,GMAC - SUBARU,53,RD Dealer Service,Dealer Service Level Report,w - Subaru,Dealer,Yes,Yes,Holding VDN,TBZH
+4807516,GMAC - SUBARU,53,RD Dealer Service,Dealer Service Level Report,w - Subaru,Dealer,Yes,Yes,Landing VDN,TBZH
+4807019,Suzuki Insurance,53,RD Dealer Service,Dealer Service Level Report,x - Suzuki,Dealer,Yes,Yes,Landing VDN,TBZH
+4732109,VHT Suzuki Insurance,53,RD Dealer Service,Dealer Service Level Report,x - Suzuki,Dealer,Yes,Yes,Callback VDN,TBZH
+4731109,Suzuki Insurance,53,RD Dealer Service,Dealer Service Level Report,x - Suzuki,Dealer,Yes,Yes,Holding VDN,TBZH
+4731137,Volvo Insurance,53,RD Dealer Service,Dealer Service Level Report,y - Volvo,Dealer,Yes,Yes,Holding VDN,TBZH
+4732137,VHT Volvo Insurance,53,RD Dealer Service,Dealer Service Level Report,y - Volvo,Dealer,Yes,Yes,Callback VDN,TBZH
+4879116,Volvo Insurance,53,RD Dealer Service,Dealer Service Level Report,y - Volvo,Dealer,Yes,Yes,Landing VDN,TBZH
+4807530,VolksWagon Insuran,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Landing VDN,TBZH
+4807534,Volkswagen Insurance,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Landing VDN,TBZH
+4807535,VolksWagon Warranty,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Landing VDN,TBZH
+4731117,VolksWagon Insuran,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Holding VDN,TBZH
+4731118,Volkswagen Insurance,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Holding VDN,TBZH
+4731119,VolksWagon Warranty,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Holding VDN,TBZH
+4732117,VHT VolksWagon Insuran,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Callback VDN,TBZH
+4732118,VHT Volkswagen Insuran,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Callback VDN,TBZH
+4732119,VHT VolksWagon Warrant,53,RD Dealer Service,Dealer Service Level Report,yy - VW,Dealer,Yes,Yes,Callback VDN,TBZH
+4809303,1300 CVN-Tr-MtrC Servi,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731088,1300 CVN-Tr-MtrC Servi,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732088,1300 CVN-Tr-MtrC Servi,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809299,1300 Ins-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731087,1300 Ins-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732087,1300 Ins-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809055,1Cvr OtherEnq Spot,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731082,1Cvr OtherEnq Spot,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732082,1Cvr OtherEnq Spot,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809053,1Cvr Spot Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731081,1Cvr Spot Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732081,1Cvr Spot Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4893045,Ansvar Insurance,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731100,Ansvar Insurance,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732100,Ansvar Insurance,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+3045,Ansvar Insurance Int T,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731029,Ansvar Insurance Int T,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732029,Ansvar Insurance Int T,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807706,Ansvar Renewal,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731058,Ansvar Renewal,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732058,Ansvar Renewal,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809026,Arab Bank S&R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731073,Arab Bank S&R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732073,Arab Bank S&R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807462,Bankvic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731053,Bankvic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732053,Bankvic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7448,Citi Bank Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731035,Citi Bank Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732035,Citi Bank Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807010,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4807449,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731048,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4731052,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732048,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4732052,Citibank Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4801681,Cluey Home Loans Add R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731044,Cluey Home Loans Add R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732044,Cluey Home Loans Add R,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4897418,CommInsure CVN/Mar,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731102,CommInsure CVN/Mar,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732102,CommInsure CVN/Mar,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7418,CommInsure CVN/Mar Int,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731034,CommInsure CVN/Mar Int,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732034,CommInsure CVN/Mar Int,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4801446,EC LoanMkt,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731042,EC LoanMkt,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732042,EC LoanMkt,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4890020,EC Select Enc CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731095,EC Select Enc CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732095,EC Select Enc CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870061,eSales All Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731091,eSales All Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732091,eSales All Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809017,eSales SVC Home,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731071,eSales SVC Home,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732071,eSales SVC Home,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870057,eSales SVC Motor,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731090,eSales SVC Motor,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732090,eSales SVC Motor,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809012,FI Spot & Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731067,FI Spot & Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732067,FI Spot & Refer Se,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809015,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4809016,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731069,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4731070,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732069,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4732070,FI SpotRefer Claim,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809014,FI SpotRefer Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731068,FI SpotRefer Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732068,FI SpotRefer Other,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807708,Harcourts,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731059,Harcourts,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732059,Harcourts,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807021,Insurance_Market_E,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731050,Insurance_Market_E,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732050,Insurance_Market_E,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7037,KFS/FloodCover,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731031,KFS/FloodCover,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732031,KFS/FloodCover,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4801449,McGrath S&R Servic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731043,McGrath S&R Servic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732043,McGrath S&R Servic,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809110,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4809263,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731083,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4731085,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732083,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4732085,NEWC EC,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870007,NSA Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731089,NSA Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732089,NSA Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807936,Our Auto Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731062,Our Auto Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732062,Our Auto Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809192,Outstanding EP,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731084,Outstanding EP,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732084,Outstanding EP,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7410,P_St George Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731033,P_St George Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732033,P_St George Int Trf,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807860,PCU/IBIS Indial,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731061,PCU/IBIS Indial,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732061,PCU/IBIS Indial,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800055,PLAN Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731037,PLAN Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732037,PLAN Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807525,Qantas CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731057,Qantas CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732057,Qantas CU,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4808502,RD_InsMarket CC641,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731065,RD_InsMarket CC641,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732065,RD_InsMarket CC641,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809148,RONA RDec eSales SR,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4807724,RSA Enquiry,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731060,RSA Enquiry,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732060,RSA Enquiry,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809277,SBF-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731086,SBF-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732086,SBF-Service,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4801682,Service Cluey Home Loa,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731045,Service Cluey Home Loa,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732045,Service Cluey Home Loa,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809007,Suburu P/C Selector,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731066,Suburu P/C Selector,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732066,Suburu P/C Selector,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870090,SVC St George FID,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731094,SVC St George FID,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732094,SVC St George FID,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870071,SVC Steadfast,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731093,SVC Steadfast,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732093,SVC Steadfast,48,Rdec eSales SR,eSales Spot and Refer Service Level Report,a - eSales Spot and Refer Retention,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809302,1300 CVN-Tr-MtrC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731198,1300 CVN-Tr-MtrC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732198,1300 CVN-Tr-MtrC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809294,1300 Ins-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731196,1300 Ins-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732196,1300 Ins-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7584,AdvantEdge ALL Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731155,AdvantEdge ALL Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732155,AdvantEdge ALL Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807583,AdvantEdge Queuing,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731180,AdvantEdge Queuing,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732180,AdvantEdge Queuing,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809027,Arab Bank S&R,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731188,Arab Bank S&R,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732188,Arab Bank S&R,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4897579,BHP Staff,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731258,BHP Staff,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732258,BHP Staff,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7579,BHP Staff Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731153,BHP Staff Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732153,BHP Staff Int Trf,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807009,Citibank Broker,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731173,Citibank Broker,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732173,Citibank Broker,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807448,Citibank Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731178,Citibank Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732178,Citibank Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800072,CUA CVN & MC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731161,CUA CVN & MC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732161,CUA CVN & MC Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800062,CUA CVN & MC Sales int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731158,CUA CVN & MC Sales int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732158,CUA CVN & MC Sales int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800067,CUA MC int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731160,CUA MC int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732160,CUA MC int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800079,CUA MC Service,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731164,CUA MC Service,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732164,CUA MC Service,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4800150,CUA OUTBND Priority,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731165,CUA OUTBND Priority,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732165,CUA OUTBND Priority,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809052,CUA Spot&Refer SA,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731189,CUA Spot&Refer SA,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732189,CUA Spot&Refer SA,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7449,Direct Con 1300 20,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731151,Direct Con 1300 20,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732151,Direct Con 1300 20,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7606,Esanda Finance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731156,Esanda Finance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732156,Esanda Finance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7580,FI Spot & Refer Int Tr,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731154,FI Spot & Refer Int Tr,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732154,FI Spot & Refer Int Tr,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4897580,FI Spot and Refer,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731259,FI Spot and Refer,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732259,FI Spot and Refer,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809013,FI SpotRefer Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731187,FI SpotRefer Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732187,FI SpotRefer Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4801448,McGrath S&R Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731169,McGrath S&R Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732169,McGrath S&R Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4897408,Motorcycle Insuran,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731256,Motorcycle Insuran,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732256,Motorcycle Insuran,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807408,Motorcycle Insurance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731177,Motorcycle Insurance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732177,Motorcycle Insurance,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+7408,Motorcycle Insure Int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731150,Motorcycle Insure Int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732150,Motorcycle Insure Int,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809268,NEWC EC MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731193,NEWC EC MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732193,NEWC EC MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809120,NEWC NB Mcycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4809260,NEWC NB MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731190,NEWC NB Mcycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4731191,NEWC NB MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732190,NEWC NB Mcycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4732191,NEWC NB MCycle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807934,Our Auto Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731185,Our Auto Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732185,Our Auto Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807524,Qantas CU,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731179,Qantas CU,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732179,Qantas CU,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809154,RONA SpotRefer Sal,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4801680,Sales Cluey Home Loans,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731171,Sales Cluey Home Loans,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732171,Sales Cluey Home Loans,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4809273,SBF-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731194,SBF-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732194,SBF-Sales,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4807590,T'fer to Lifestyle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Landing VDN,
+4731181,T'fer to Lifestyle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Holding VDN,
+4732181,T'fer to Lifestyle,54,RDf SpotRfer Sales,eSales Spot and Refer Service Level Report,b - eSales Spot and Refer Sales,eSales Spot and Refer,Yes,Yes,Callback VDN,
+4870035,AR-GMAC C,,,GMAC Service Level Report,a - GMAC Add Risk,GMAC,Yes,Yes,Landing VDN,
+4731204,AR-GMAC C,,,GMAC Service Level Report,a - GMAC Add Risk,GMAC,Yes,Yes,Holding VDN,
+4732204,AR-GMAC C,,,GMAC Service Level Report,a - GMAC Add Risk,GMAC,Yes,Yes,Callback VDN,
+4807516,GMAC - SUBARU,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Landing VDN,
+4731115,GMAC - SUBARU,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Holding VDN,
+4732115,GMAC - SUBARU,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Callback VDN,
+4807515,P_GMAC - Holden,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Landing VDN,
+4731114,P_GMAC - Holden,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Holding VDN,
+4732114,P_GMAC - Holden,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Callback VDN,
+4809019,Rdec GMAC SR,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Landing VDN,
+4731130,Rdec GMAC SR,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Holding VDN,
+4732130,Rdec GMAC SR,,,GMAC Service Level Report,b - GMAC PST Dealer,GMAC,Yes,Yes,Callback VDN,
+4800075,CUA AR HOME,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Landing VDN,
+4731163,CUA AR HOME,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Holding VDN,
+4732163,CUA AR HOME,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Callback VDN,
+4800073,CUA AR MTR CVN,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Landing VDN,
+4731162,CUA AR MTR CVN,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Holding VDN,
+4732162,CUA AR MTR CVN,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Callback VDN,
+4800063,RDmb AR CUA / RDexb AR,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Landing VDN,
+4731159,RDmb AR CUA / RDexb AR,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Holding VDN,
+4732159,RDmb AR CUA / RDexb AR,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Callback VDN,
+4890187,RONA AR CUA,187,RDnb AR CUA,Great Southern Bank Service Level Report,a - Add Risk,Great Southern Bank,Yes,Yes,Landing VDN,
+4800069,CUA eSupport,,,Great Southern Bank Service Level Report,b - eSupport,Great Southern Bank,Yes,Yes,Landing VDN,
+4800071,CUA Marine Sales,,,Great Southern Bank Service Level Report,c - Marine Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4800061,CUA Marine Sales int,,,Great Southern Bank Service Level Report,c - Marine Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4800066,CUA Marine Serive int,,,Great Southern Bank Service Level Report,d - Marine Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4800078,CUA Marine Service,,,Great Southern Bank Service Level Report,d - Marine Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4800072,CUA CVN & MC Sales,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731161,CUA CVN & MC Sales,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732161,CUA CVN & MC Sales,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800062,CUA CVN & MC Sales int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731158,CUA CVN & MC Sales int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732158,CUA CVN & MC Sales int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800067,CUA MC int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731160,CUA MC int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732160,CUA MC int,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800079,CUA MC Service,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731164,CUA MC Service,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732164,CUA MC Service,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800150,CUA OUTBND Priority,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731165,CUA OUTBND Priority,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732165,CUA OUTBND Priority,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4809052,CUA Spot&Refer SA,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731189,CUA Spot&Refer SA,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732189,CUA Spot&Refer SA,,,Great Southern Bank Service Level Report,e - Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800064,CUA GI Service int,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731038,CUA GI Service int,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732038,CUA GI Service int,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4808079,CUA RETURN CALL ADEL,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731063,CUA RETURN CALL ADEL,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732063,CUA RETURN CALL ADEL,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+9121,CUA RETURN CALL QLD In,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731036,CUA RETURN CALL QLD In,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732036,CUA RETURN CALL QLD In,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4800076,CUA SVC HOME,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731040,CUA SVC HOME,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732040,CUA SVC HOME,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4800074,CUA SVC MTR CVN,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731039,CUA SVC MTR CVN,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732039,CUA SVC MTR CVN,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4807406,Rdec CUA Callback,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731051,Rdec CUA Callback,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732051,Rdec CUA Callback,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4809088,RONA RDec CUA,188,Rdec CUA,Great Southern Bank Service Level Report,f - Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4800070,CUA SBD Sales,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731264,CUA SBD Sales,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732264,CUA SBD Sales,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+4800060,CUA SBD Sales Int,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Landing VDN,
+4731263,CUA SBD Sales Int,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Holding VDN,
+4732263,CUA SBD Sales Int,,,Great Southern Bank Service Level Report,g - Small Business Sales,Great Southern Bank,Yes,Yes,Callback VDN,
+9109,CUA PT TFR,,,Great Southern Bank Service Level Report,h - Small Business Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4800077,CUA SBD Service,,,Great Southern Bank Service Level Report,h - Small Business Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4731324,CUA SBD Service,,,Great Southern Bank Service Level Report,h - Small Business Service,Great Southern Bank,Yes,Yes,Holding VDN,
+4732324,CUA SBD Service,,,Great Southern Bank Service Level Report,h - Small Business Service,Great Southern Bank,Yes,Yes,Callback VDN,
+4809103,RONA CUA PT TFR,,,Great Southern Bank Service Level Report,h - Small Business Service,Great Southern Bank,Yes,Yes,Landing VDN,
+4807509,Heritage IVR Endpoint,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Landing VDN,
+4731055,Heritage IVR Endpoint,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Holding VDN,
+4732055,Heritage IVR Endpoint,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Callback VDN,
+4807508,Heritage Private L,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Landing VDN,
+4731054,Heritage Private L,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Holding VDN,
+4732054,Heritage Private L,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Callback VDN,
+4807510,Heritage Transfer,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Landing VDN,
+4731056,Heritage Transfer,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Holding VDN,
+4732056,Heritage Transfer,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Callback VDN,
+4809152,RONA RDec Heritage,52,Rdec Heritage,Heritage Service Level Report,a - Heritage,Heritage,Yes,Yes,Landing VDN,
+4870064,AR-Hrtge IVR,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Landing VDN,
+4731227,AR-Hrtge IVR,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Holding VDN,
+4732227,AR-Hrtge IVR,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Callback VDN,
+4870063,AR-Hrtge PRV L,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Landing VDN,
+4731226,AR-Hrtge PRV L,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Holding VDN,
+4732226,AR-Hrtge PRV L,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Callback VDN,
+4870065,AR-Hrtge TFer,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Landing VDN,
+4731228,AR-Hrtge TFer,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Holding VDN,
+4732228,AR-Hrtge TFer,,,Heritage Service Level Report,b - Heritage Add Risk,Heritage,Yes,Yes,Callback VDN,
+4807591,HSBC Spot and Refer,60,RDg Broker Sales,HSBC Service Level Report,a - Sales,HSBC,Yes,Yes,Landing VDN,TBZH
+4731497,HSBC Spot and Refer,60,RDg Broker Sales,HSBC Service Level Report,a - Sales,HSBC,Yes,Yes,Holding VDN,TBZH
+4732497,VHT HSBC Spot and Refe,60,RDg Broker Sales,HSBC Service Level Report,a - Sales,HSBC,Yes,Yes,Callback VDN,TBZH
+4870068,AR-HSBC,54,RD Partner Sales,HSBC Service Level Report,b - Add Risk,HSBC,Yes,Yes,Landing VDN,TBZH
+4732231,VHT AR-HSBC,54,RD Partner Sales,HSBC Service Level Report,b - Add Risk,HSBC,Yes,Yes,Callback VDN,TBZH
+4731231,AR-HSBC,54,RD Partner Sales,HSBC Service Level Report,b - Add Risk,HSBC,Yes,Yes,Holding VDN,TBZH
+4809036,HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Landing VDN,TBZH
+4732074,VHT HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Callback VDN,TBZH
+4731074,HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Holding VDN,TBZH
+4870069,SVC HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Landing VDN,TBZH
+4732092,VHT SVC HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Callback VDN,TBZH
+4731092,SVC HSBC,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Holding VDN,TBZH
+4732047,VHT Tfer to HSBC Insu,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Callback VDN,TBZH
+4804722,Tfer to HSBC Insu,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Landing VDN,TBZH
+4731047,Tfer to HSBC Insu,51,RD Partner Service,HSBC Service Level Report,c - Service,HSBC,Yes,Yes,Holding VDN,TBZH
+4805755,IMB Service,51,RD FI Service ( FI & Dealer),IMB Service Level Report,a- Service,IMB,Yes,Yes,Landing VDN,JTVB
+4731584,IMB Service,51,RD FI Service ( FI & Dealer),IMB Service Level Report,a- Service,IMB,Yes,Yes,Holding VDN,JTVB
+4732584,IMB Service,51,RD FI Service ( FI & Dealer),IMB Service Level Report,a- Service,IMB,Yes,Yes,Callback VDN,JTVB
+4800182,Broker Tfer Life,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731365,Broker Tfer Life,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732365,Broker Tfer Life,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4899100,LBroker ret. Call Q,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731373,LBroker ret. Call Q,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732373,LBroker ret. Call Q,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4803994,MTG ADV Bureau Life Sa,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731370,MTG ADV Bureau Life Sa,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732370,MTG ADV Bureau Life Sa,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4800193,RONA RDc Life Broker,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4800183,Smartline Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731366,Smartline Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732366,Smartline Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4800184,Smartline Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731367,Smartline Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732367,Smartline Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4800190,VOW Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731368,VOW Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732368,VOW Life Sales,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4800192,VOW Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Landing VDN,
+4731369,VOW Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Holding VDN,
+4732369,VOW Life SVC,114,Rdc Life Broker,Life Service Level Report,a - Life Broker,Life,Yes,Yes,Callback VDN,
+4800908,ACT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731010,ACT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732010,ACT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800045,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4800409,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731000,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4731005,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732000,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4732005,NSW Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800808,NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731009,NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732009,NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4897263,PCS Life Sales - S,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731012,PCS Life Sales - S,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732012,PCS Life Sales - S,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800051,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4800309,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731003,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4731004,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732003,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4732004,QLD Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800044,RONA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4800608,SA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731007,SA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732007,SA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800049,SA NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731002,SA NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732002,SA NT Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4801008,TAS Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731011,TAS Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732011,TAS Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800508,VIC Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731006,VIC Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732006,VIC Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800047,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4800708,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Landing VDN,
+4731001,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4731008,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Holding VDN,
+4732001,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4732008,WA Life Sales,7,RDc Life Sales,Life Service Level Report,b - Life Sales,Life,Yes,Yes,Callback VDN,
+4800052,.,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731405,.,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732405,.,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4809300,1300 Ins-Life Service,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731427,1300 Ins-Life Service,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732427,1300 Ins-Life Service,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800914,ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731412,ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732412,ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4807008,Click To Call LIFE,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731417,Click To Call LIFE,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732417,Click To Call LIFE,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4847424,FI Life,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731428,FI Life,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732428,FI Life,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4803997,MTG ADV Bureau,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731414,MTG ADV Bureau,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732414,MTG ADV Bureau,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800416,NSW Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731407,NSW Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732407,NSW Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+7464,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4807053,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731401,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4731418,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732401,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4732418,NSW/ACT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4807060,NSW/ACT Life RTN 1,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731419,NSW/ACT Life RTN 1,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732419,NSW/ACT Life RTN 1,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800814,NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731411,NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732411,NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800316,QLD Life SVC,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731406,QLD Life SVC,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732406,QLD Life SVC,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4809039,RONA Life Ins,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4800614,SA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731409,SA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732409,SA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800050,SA NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731404,SA NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732404,SA NT Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4801014,TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731413,TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732413,TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800514,VIC Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731408,VIC Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732408,VIC Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+7466,VIC/TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731402,VIC/TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732402,VIC/TAS Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4800048,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4800714,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Landing VDN,
+4731403,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4731410,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Holding VDN,
+4732403,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4732410,WA Life RTN,39,RDc Life RTN,Life Service Level Report,c - Life Service,Life,Yes,Yes,Callback VDN,
+4807118,NAB Sales All Other,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731361,NAB Sales All Other,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732361,NAB Sales All Other,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4807114,NAB Sales CTP,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731358,NAB Sales CTP,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732358,NAB Sales CTP,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4807116,NAB Sales HOM,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731360,NAB Sales HOM,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732360,NAB Sales HOM,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4807444,NAB Sales Internal,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731362,NAB Sales Internal,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732362,NAB Sales Internal,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4807115,NAB Sales MTR,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731359,NAB Sales MTR,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732359,NAB Sales MTR,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4897771,NAB Travel Sales,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731364,NAB Travel Sales,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732364,NAB Travel Sales,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+7771,NAB Travel Sales Int T,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731357,NAB Travel Sales Int T,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732357,NAB Travel Sales Int T,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4807482,pSales Returned Line,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4731363,pSales Returned Line,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Holding VDN,IJVI
+4732363,pSales Returned Line,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Callback VDN,IJVI
+4870109,RONA_NAB,109,RDf NAB Sales,NAB GIST Report Service Level Report,a - NAB GIST Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4807179,NAB DPI10 Warm Transfe,264,RDf NAB Transfer,NAB GIST Report Service Level Report,b - NAB GIST RM Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4897168,NAB DPI11 Callback CCC,264,RDf NAB Transfer,NAB GIST Report Service Level Report,b - NAB GIST RM Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4800264,RONA NAB Banker Line,264,RDf NAB Transfer,NAB GIST Report Service Level Report,b - NAB GIST RM Inbound,NAB GIST Report,No,No,Landing VDN,IJVI
+4870073,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,TBZH
+4870075,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,TBZH
+4731234,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,TBZH
+4731236,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,TBZH
+4732234,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,TBZH
+4732236,AR-NAB HOM,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,TBZH
+4870072,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,TBZH
+4870074,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,TBZH
+4731233,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,TBZH
+4731235,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,TBZH
+4732233,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,TBZH
+4732235,AR-NAB MTR,241,RDnb Add Risk 8020,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,TBZH
+4807118,NAB Sales All Other,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731361,NAB Sales All Other,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732361,NAB Sales All Other,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4807114,NAB Sales CTP,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731358,NAB Sales CTP,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732358,NAB Sales CTP,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4807116,NAB Sales HOM,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731360,NAB Sales HOM,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732360,NAB Sales HOM,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4807444,NAB Sales Internal,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731362,NAB Sales Internal,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732362,NAB Sales Internal,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4807115,NAB Sales MTR,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731359,NAB Sales MTR,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732359,NAB Sales MTR,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4897771,NAB Travel Sales,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731364,NAB Travel Sales,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732364,NAB Travel Sales,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+7771,NAB Travel Sales Int T,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731357,NAB Travel Sales Int T,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732357,NAB Travel Sales Int T,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4807482,pSales Returned Line,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4731363,pSales Returned Line,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Holding VDN,
+4732363,pSales Returned Line,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Callback VDN,
+4870109,RONA_NAB,109,RDf NAB Sales,NAB Service Level Report,b - NAB Sales,NAB,Yes,Yes,Landing VDN,
+4417122,FREEroadsde Assist,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731019,FREEroadsde Assist,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732019,FREEroadsde Assist,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800170,NAB 7413 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731318,NAB 7413 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732318,NAB 7413 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800171,NAB 7413 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731021,NAB 7413 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732021,NAB 7413 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800173,NAB 7414 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731022,NAB 7414 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732022,NAB 7414 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800174,NAB 7415 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731320,NAB 7415 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732320,NAB 7415 SVC HOM,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800176,NAB 7423 OTH AA MT,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731024,NAB 7423 OTH AA MT,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732024,NAB 7423 OTH AA MT,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800177,NAB 7423 SVC HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731321,NAB 7423 SVC HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732321,NAB 7423 SVC HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800178,NAB 7423 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731025,NAB 7423 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732025,NAB 7423 SVC NoPre,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+7654,NAB PreRNL Letters,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731317,NAB PreRNL Letters,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732317,NAB PreRNL Letters,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4807119,NAB Sales Non Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731027,NAB Sales Non Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732027,NAB Sales Non Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800198,NAB Service,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731026,NAB Service,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732026,NAB Service,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800159,NAB Service No Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731020,NAB Service No Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732020,NAB Service No Press,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800175,NAB Service NoPres,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731023,NAB Service NoPres,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732023,NAB Service NoPres,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4800172,NAB SVC TF HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731319,NAB SVC TF HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732319,NAB SVC TF HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4807652,OutB Callbk 1300205040,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4731028,OutB Callbk 1300205040,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Holding VDN,
+4732028,OutB Callbk 1300205040,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Callback VDN,
+4807423,P_NAB Bankers,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4807413,RONA RDec NAB HOME,64,RDec NAB HOME,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4809144,RONA RDec NAB MOTOR,44,RDec NAB MOTOR,NAB Service Level Report,c - NAB Service,NAB,Yes,Yes,Landing VDN,
+4897168,NAB DPI11 Callback CCC,52,RD SpotRefer OB Rtn,NAB Service Level Report,d - NAB Referral,NAB,Yes,Yes,Landing VDN,IJVI
+4809258,NEWC CLUB NB,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809117,NEWC Life,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731422,NEWC Life,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732422,NEWC Life,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809259,NEWC LIFE NB,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731423,NEWC LIFE NB,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732423,NEWC LIFE NB,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809120,NEWC NB Mcycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809260,NEWC NB MCycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731190,NEWC NB Mcycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Holding VDN,
+4731191,NEWC NB MCycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732190,NEWC NB Mcycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Callback VDN,
+4732191,NEWC NB MCycle,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809257,NEWC NB SBD,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731273,NEWC NB SBD,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732273,NEWC NB SBD,,,Newcastle Permanent Service Level Report,a - Newcastle Permanent Sales,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809261,NEWC AR,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731192,NEWC AR,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732192,NEWC AR,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809266,NEWC CLUB Service,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809110,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809263,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731083,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4731085,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732083,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4732085,NEWC EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809268,NEWC EC MCycle,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731193,NEWC EC MCycle,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732193,NEWC EC MCycle,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809130,NEWC eSupport,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809267,NEWC LIFE EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731424,NEWC LIFE EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732424,NEWC LIFE EC,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809113,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4809265,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4731332,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4731334,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Holding VDN,
+4732332,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4732334,NEWC Service SBD,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Callback VDN,
+4809107,NEWC Support,,,Newcastle Permanent Service Level Report,b - Newcastle Permanent Service,Newcastle Permanent,Yes,Yes,Landing VDN,
+4800222,Over 50s Sales,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Landing VDN,
+4731166,Over 50s Sales,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Holding VDN,
+4732166,Over 50s Sales,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Callback VDN,
+4897578,Over50s,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Landing VDN,
+4731257,Over50s,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Holding VDN,
+4732257,Over50s,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Callback VDN,
+7578,Over50s Int Trf,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Landing VDN,
+4731152,Over50s Int Trf,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Holding VDN,
+4732152,Over50s Int Trf,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Callback VDN,
+4807054,P-sales Voicemail,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Landing VDN,
+4731174,P-sales Voicemail,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Holding VDN,
+4732174,P-sales Voicemail,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Callback VDN,
+4809170,RONA Over50s,70,RDf Over50s,OFI Service Level Report,a - OFI Sales,OFI,Yes,Yes,Landing VDN,
+4800223,Over 50s Service,370,RDf OFI Service,OFI Service Level Report,b - OFI Service,OFI,Yes,Yes,Landing VDN,
+4731041,Over 50s Service,370,RDf OFI Service,OFI Service Level Report,b - OFI Service,OFI,Yes,Yes,Holding VDN,
+4732041,Over 50s Service,370,RDf OFI Service,OFI Service Level Report,b - OFI Service,OFI,Yes,Yes,Callback VDN,
+4800369,RONA OFI Service,370,RDf OFI Service,OFI Service Level Report,b - OFI Service,OFI,Yes,Yes,Landing VDN,
+4731507,RD QRI Motor NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Holding VDN,TBZH
+4731508,RD QRI Home NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Holding VDN,TBZH
+4731509,RD QRI Other NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Holding VDN,TBZH
+4806014,RD QRI Motor NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Landing VDN,TBZH
+4806016,RD QRI Other NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Landing VDN,TBZH
+4732507,VHT RD QRI Motor NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Callback VDN,TBZH
+4732508,VHT RD QRI Home NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Callback VDN,TBZH
+4732509,VHT RD QRI Other NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Callback VDN,TBZH
+4806015,RD QRI Home NB,54,RD Partner Sales,QRI Service Level Report,a - QRI Sales,QRI,Yes,Yes,Landing VDN,TBZH
+4732512,VHT RD QRI Other Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Callback VDN,TBZH
+4731510,RD QRI Motor Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Holding VDN,TBZH
+4806017,RD QRI Motor Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Landing VDN,TBZH
+4806018,RD QRI Home Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Landing VDN,TBZH
+4806019,RD QRI Other Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Landing VDN,TBZH
+4731511,RD QRI Home Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Holding VDN,TBZH
+4731512,RD QRI Other Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Holding VDN,TBZH
+4732510,VHT RD QRI Motor Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Callback VDN,TBZH
+4732511,VHT RD QRI Home Serv,51,RD Partner Service,QRI Service Level Report,b - QRI Service,QRI,Yes,Yes,Callback VDN,TBZH
+4731513,RD QRI Motor CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Holding VDN,TBZH
+4731514,RD QRI Home CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Holding VDN,TBZH
+4731515,RD QRI Other CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Holding VDN,TBZH
+4732513,VHT RD QRI Motor CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Callback VDN,TBZH
+4732514,VHT RD QRI Home CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Callback VDN,TBZH
+4732515,VHT RD QRI Other CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Callback VDN,TBZH
+4806020,RD QRI Motor CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Landing VDN,TBZH
+4806021,RD QRI Home CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Landing VDN,TBZH
+4806022,RD QRI Other CNL,51,RD Partner Service,QRI Service Level Report,c - QRI Cancellations,QRI,Yes,Yes,Landing VDN,TBZH
+4731516,RD QRI All Other,51,RD Partner Service,QRI Service Level Report,d - QRI Other,QRI,Yes,Yes,Holding VDN,TBZH
+4732516,VHT RD QRI All Other,51,RD Partner Service,QRI Service Level Report,d - QRI Other,QRI,Yes,Yes,Callback VDN,TBZH
+4806023,RD QRI All Other,51,RD Partner Service,QRI Service Level Report,d - QRI Other,QRI,Yes,Yes,Landing VDN,TBZH
+4807524,Qantas CU,,,Qudos Mutual Bank Service Level Report,a - Qudos Mutual Bank Sales,Qudos Mutual Bank,Yes,Yes,Landing VDN,
+4731179,Qantas CU,,,Qudos Mutual Bank Service Level Report,a - Qudos Mutual Bank Sales,Qudos Mutual Bank,Yes,Yes,Holding VDN,
+4732179,Qantas CU,,,Qudos Mutual Bank Service Level Report,a - Qudos Mutual Bank Sales,Qudos Mutual Bank,Yes,Yes,Callback VDN,
+4807525,Qantas CU,,,Qudos Mutual Bank Service Level Report,b - Qudos Mutual Bank Service,Qudos Mutual Bank,Yes,Yes,Landing VDN,
+4731057,Qantas CU,,,Qudos Mutual Bank Service Level Report,b - Qudos Mutual Bank Service,Qudos Mutual Bank,Yes,Yes,Holding VDN,
+4732057,Qantas CU,,,Qudos Mutual Bank Service Level Report,b - Qudos Mutual Bank Service,Qudos Mutual Bank,Yes,Yes,Callback VDN,
+7432,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4800314,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731476,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4731478,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732476,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4732478,_SBD_Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4807036,Direct Service T'fer S,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731486,Direct Service T'fer S,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732486,Direct Service T'fer S,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4809643,RONA RDsbd Direct Serv,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4897454,SBD Callback Q,643,RDsbd Direct Sales,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731487,SBD Callback Q,643,RDsbd Direct Sales,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732487,SBD Callback Q,643,RDsbd Direct Sales,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800414,SBD RTN 131000,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731479,SBD RTN 131000,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732479,SBD RTN 131000,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800912,SBD RTN ACT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731484,SBD RTN ACT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732484,SBD RTN ACT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800812,SBD RTN NT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731483,SBD RTN NT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732483,SBD RTN NT,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800612,SBD RTN SA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731481,SBD RTN SA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732481,SBD RTN SA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4801012,SBD RTN TAS,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731485,SBD RTN TAS,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732485,SBD RTN TAS,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800512,SBD RTN VIC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731480,SBD RTN VIC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732480,SBD RTN VIC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4800712,SBD RTN WA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731482,SBD RTN WA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732482,SBD RTN WA,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+4809572,SBD Staff Service,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4800043,SBDOnline SVC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Landing VDN,
+4731477,SBDOnline SVC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Holding VDN,
+4732477,SBDOnline SVC,643,RDsbd Direct Service,SBD Service Level Report,a - SBD Direct Retention,SBD,Yes,Yes,Callback VDN,
+7434,Direct SBD EndPt,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731462,Direct SBD EndPt,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732462,Direct SBD EndPt,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4897537,Direct SBD Press Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731474,Direct SBD Press Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732474,Direct SBD Press Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+7433,Direct SBD Tfers,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731461,Direct SBD Tfers,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732461,Direct SBD Tfers,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4809639,RONA RDsbd Direct,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4893706,SBD Business Ideas Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731473,SBD Business Ideas Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732473,SBD Business Ideas Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800307,SBD Sales,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731465,SBD Sales,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732465,SBD Sales,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800906,SBD Sales ACT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731471,SBD Sales ACT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732471,SBD Sales ACT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800407,SBD Sales NSW,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731466,SBD Sales NSW,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732466,SBD Sales NSW,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800806,SBD Sales NT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731470,SBD Sales NT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732470,SBD Sales NT,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800606,SBD Sales SA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731468,SBD Sales SA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732468,SBD Sales SA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4801006,SBD Sales TAS,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731472,SBD Sales TAS,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732472,SBD Sales TAS,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800506,SBD Sales VIC,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731467,SBD Sales VIC,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732467,SBD Sales VIC,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800706,SBD Sales WA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731469,SBD Sales WA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732469,SBD Sales WA,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4809571,SBD Staff Sales,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4899064,SBD Website Enq Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731475,SBD Website Enq Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732475,SBD Website Enq Q,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+7498,SBD_Agent_diversio,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731463,SBD_Agent_diversio,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732463,SBD_Agent_diversio,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4800041,SBDOnline New Bus,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Landing VDN,
+4731464,SBDOnline New Bus,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Holding VDN,
+4732464,SBDOnline New Bus,639,RDsbd Direct Sales,SBD Service Level Report,b - SBD Direct Sales,SBD,Yes,Yes,Callback VDN,
+4809297,1300 Ins-Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731336,1300 Ins-Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732336,1300 Ins-Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4807433,Aust Unity SBD EC,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731494,Aust Unity SBD EC,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4870019,Choice SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731338,Choice SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732338,Choice SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4800077,CUA SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731324,CUA SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732324,CUA SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4800065,CUS SBD Service int,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731323,CUS SBD Service int,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732323,CUS SBD Service int,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4809116,EC HumeSBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731333,EC HumeSBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732333,EC HumeSBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4870094,FAST SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731339,FAST SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732339,FAST SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4807035,FI Service T'fer SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731330,FI Service T'fer SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732330,FI Service T'fer SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4807059,FID_SBD_Service 1.,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731331,FID_SBD_Service 1.,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732331,FID_SBD_Service 1.,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4807033,IBIS PCU TFR,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731329,IBIS PCU TFR,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732329,IBIS PCU TFR,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4803998,MTG ADV Bureau,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731328,MTG ADV Bureau,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732328,MTG ADV Bureau,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4809113,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4809265,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731332,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4731334,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732332,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4732334,NEWC Service SBD,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4870016,PLAN SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731337,PLAN SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732337,PLAN SBD Service,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4899065,Ray White Q,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731340,Ray White Q,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732340,Ray White Q,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4809167,RONA_SBD_Retention,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4809275,SBF- Service SB,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731335,SBF- Service SB,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732335,SBF- Service SB,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+7593,SpotRef_SBD_Servic,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,
+4731322,SpotRef_SBD_Servic,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,
+4732322,SpotRef_SBD_Servic,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4732494,VHT Aust Unity SBD EC,67,RDsbd FI Service,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,
+4731501,Connective SBD Service,67,RD SBD Partner Serv,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Holding VDN,TBZH
+4732501,VHT Connective SBD Ser,67,RD SBD Partner Serv,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Callback VDN,TBZH
+4800053,Connective SBD Service,67,RD SBD Partner Serv,SBD Service Level Report,c - SBD FI Retention,SBD,Yes,Yes,Landing VDN,TBZH
+4809293,1300 Ins-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731275,1300 Ins-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732275,1300 Ins-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4807434,Aust Unity SBD NB,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731495,Aust Unity SBD NB,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4870017,CHOICE SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731277,CHOICE SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732277,CHOICE SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4800070,CUA SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731264,CUA SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732264,CUA SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4800060,CUA SBD Sales Int,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731263,CUA SBD Sales Int,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732263,CUA SBD Sales Int,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4870056,FAST SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731278,FAST SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732278,FAST SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+9125,FI Return,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731262,FI Return,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732262,FI Return,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4807034,FI Sales T'fer SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731269,FI Sales T'fer SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732269,FI Sales T'fer SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4807063,FID_SBD_endpoint,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731270,FID_SBD_endpoint,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732270,FID_SBD_endpoint,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4801683,Heritage Bus Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731266,Heritage Bus Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732266,Heritage Bus Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4801684,Heritage Bus Service,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731267,Heritage Bus Service,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732267,Heritage Bus Service,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4803995,MTG ADV Bureau NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731268,MTG ADV Bureau NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732268,MTG ADV Bureau NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4809115,NB HumeSBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731271,NB HumeSBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732271,NB HumeSBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4809257,NEWC NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731273,NEWC NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732273,NEWC NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4870014,PLAN SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731276,PLAN SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732276,PLAN SBD Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4809157,RONA Small Bus Dir,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731272,RONA Small Bus Dir,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732272,RONA Small Bus Dir,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4897438,SBD CBA Commercial,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731279,SBD CBA Commercial,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732279,SBD CBA Commercial,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+7439,SBD Spot&Refer,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731261,SBD Spot&Refer,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732261,SBD Spot&Refer,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4809272,SBF-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731274,SBF-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732274,SBF-NB SBD,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4732495,VHT Aust Unity SBD NB,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4800202,YBR MB Comm Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Landing VDN,
+4731265,YBR MB Comm Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Holding VDN,
+4732265,YBR MB Comm Sales,57,RDsbd FI Sales,SBD Service Level Report,d - SBD FI Sales,SBD,Yes,Yes,Callback VDN,
+4801544,BMelb SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Landing VDN,
+4731438,BMelb SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Holding VDN,
+4732438,BMelb SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Callback VDN,
+4801508,BSA SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Landing VDN,
+4731435,BSA SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Holding VDN,
+4732435,BSA SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Callback VDN,
+4800267,RONA SBD Team Service,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Landing VDN,
+4801520,StG SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Landing VDN,
+4731436,StG SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Holding VDN,
+4732436,StG SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Callback VDN,
+4801532,Westp SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Landing VDN,
+4731437,Westp SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Holding VDN,
+4732437,Westp SBD Service Dir,167,Westp SBD Service,SBD Service Level Report,e - SBD Westpac Retention,SBD,Yes,Yes,Callback VDN,
+4801558,BMelb SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801543,BMelb SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4731456,BMelb SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Holding VDN,
+4732456,BMelb SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Callback VDN,
+4801559,BSA SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801507,BSA SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4731453,BSA SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Holding VDN,
+4732453,BSA SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Callback VDN,
+4801579,BT BMelb SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801580,BT BSA SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801577,BT StG SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801578,BT Westp SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4800297,RONA SBD Team Sales,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4731452,RONA SBD Team Sales,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Holding VDN,
+4732452,RONA SBD Team Sales,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Callback VDN,
+4801556,StG SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801519,StG SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4731454,StG SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Holding VDN,
+4732454,StG SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Callback VDN,
+4801557,Westp SBD Referral,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4801531,Westp SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Landing VDN,
+4731455,Westp SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Holding VDN,
+4732455,Westp SBD Sales Dir,197,Westp SBD Team,SBD Service Level Report,f - SBD Westpac Sales,SBD,Yes,Yes,Callback VDN,
+4809276,SBF-Add Risk,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Landing VDN,
+4731195,SBF-Add Risk,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Holding VDN,
+4732195,SBF-Add Risk,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Callback VDN,
+4809274,SBF-CLUB NB,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Landing VDN,
+4809272,SBF-NB SBD,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Landing VDN,
+4731274,SBF-NB SBD,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Holding VDN,
+4732274,SBF-NB SBD,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Callback VDN,
+4809273,SBF-Sales,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Landing VDN,
+4731194,SBF-Sales,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Holding VDN,
+4732194,SBF-Sales,,,Small Business First Service Level Report,a - Small Business First Sales,Small Business First,Yes,Yes,Callback VDN,
+4809275,SBF- Service SB,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Landing VDN,
+4731335,SBF- Service SB,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Holding VDN,
+4732335,SBF- Service SB,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Callback VDN,
+4809278,SBF-CLUB Service,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Landing VDN,
+4809277,SBF-Service,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Landing VDN,
+4731086,SBF-Service,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Holding VDN,
+4732086,SBF-Service,,,Small Business First Service Level Report,b - Small Business First Service,Small Business First,Yes,Yes,Callback VDN,
+4732549,FireFM Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4731549,FireFM Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4732550,Health Pro Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4731547,TMB Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4732548,Unibank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4809739,FireFM Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4809742,Health Pro Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4731550,Health Pro Bank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4809725,TMB Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4732547,TMB Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4809731,Unibank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4731548,Unibank Sales,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,a- Sales,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4731543,FireFM Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4732542,Unibank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4731541,TMB Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4731542,Unibank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4732543,FireFM Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4732544,Health Pro Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4805725,TMB Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4805739,FireFM Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4805752,Health Pro Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4731544,Health Pro Bank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Holding VDN,TJVB
+4732541,TMB Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Callback VDN,TJVB
+4805761,Unibank Svc,51,RD FI Service ( FI & Dealer),Teachers Mutual Bank Service Level Report,b- Service,Teachers Mutual Bank,Yes,Yes,Landing VDN,TJVB
+4800292,RONA eSupport Westpac,192,Westp eSupport,Westpac Service Level Report,a - Westpac eSupport,Westpac,Yes,Yes,Landing VDN,
+4801549,Westp eSupport,192,Westp eSupport,Westpac Service Level Report,a - Westpac eSupport,Westpac,Yes,Yes,Landing VDN,
+4801547,BMelb MAR Service Dir,169,Westp CM Service,Westpac Service Level Report,b - Westpac Marine Service,Westpac,Yes,Yes,Landing VDN,
+4801511,BSA MAR Service Dir,169,Westp CM Service,Westpac Service Level Report,b - Westpac Marine Service,Westpac,Yes,Yes,Landing VDN,
+4801523,StG MAR Service Dir,169,Westp CM Service,Westpac Service Level Report,b - Westpac Marine Service,Westpac,Yes,Yes,Landing VDN,
+4801535,Westp Mar Service Dir,169,Westp CM Service,Westpac Service Level Report,b - Westpac Marine Service,Westpac,Yes,Yes,Landing VDN,
+4801566,Bmelb MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801567,BSA MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801587,BT BMelb MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801589,BT BSA MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801585,BT StG MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801586,BT Westp MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801564,StG MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801565,Westp MAR Referral,199,Westp CC Marine,Westpac Service Level Report,c - Westpac Referral Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801554,Bmelb Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801555,BSA Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801575,BT BMelb Motor Referra,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801576,BT BSA Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801573,BT StG Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801574,BT Westp Motor Referra,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801552,StG Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801553,Westp Motor Referral,130,Westp CC Referral,Westpac Service Level Report,d - Westpac Referral Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801558,BMelb SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801559,BSA SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801579,BT BMelb SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801580,BT BSA SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801577,BT StG SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801578,BT Westp SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801556,StG SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801557,Westp SBD Referral,197,Westp SBD Team,Westpac Service Level Report,e - Westpac Referral Small Business,Westpac,Yes,Yes,Landing VDN,
+4801562,Bmelb Tvl  Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801563,BSA Tvl Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801583,BT BMelb TVL Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801584,BT BSA TVL Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801581,BT StG TVL Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801582,BT WestpTVL Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801560,StG Tvl Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801561,Westp Tvl Referral,198,Westp CC Travel,Westpac Service Level Report,f - Westpac Referral Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801546,BMelb MAR Sales Dir,199,Westp CC Marine,Westpac Service Level Report,g - Westpac Retail Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801510,BSA MAR Sales Dir,199,Westp CC Marine,Westpac Service Level Report,g - Westpac Retail Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801522,StG MAR Sales Dir,199,Westp CC Marine,Westpac Service Level Report,g - Westpac Retail Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801534,Westp MAR Sales Dir,199,Westp CC Marine,Westpac Service Level Report,g - Westpac Retail Marine Insurance,Westpac,Yes,Yes,Landing VDN,
+4801539,BMelb Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4731446,BMelb Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Holding VDN,
+4732446,BMelb Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Callback VDN,
+4801503,BSA Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4731440,BSA Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Holding VDN,
+4732440,BSA Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Callback VDN,
+4800294,RONA Westpac CC Motor,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4801515,StG Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4731442,StG Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Holding VDN,
+4732442,StG Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Callback VDN,
+4801527,Westp Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Landing VDN,
+4731444,Westp Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Holding VDN,
+4732444,Westp Motor Sales Dir,194,Westp CC Motor,Westpac Service Level Report,h - Westpac Retail Motor Sales,Westpac,Yes,Yes,Callback VDN,
+4801541,BMelb Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,
+4731451,BMelb Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,
+4732451,BMelb Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,
+4801505,BSA Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,
+4731448,BSA Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,
+4732448,BSA Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,
+4801517,StG Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,
+4731449,StG Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,
+4732449,StG Motor Service Dir,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,
+4801529,Westp Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,
+4731450,Westp Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,
+4732450,Westp Motor Service Di,195,Westp PLEC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,
+4801504,RD BankSA CNL Mtr,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,TBZH
+4731441,CNL BSA Motor Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,TBZH
+4732441,VHT CNL BSA Motor Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,TBZH
+4801540,RD BankMelb CNL Mtr,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,TBZH
+4731447,CNL Motor BMelb Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,TBZH
+4732447,VHT CNL Motor BMelb Di,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,TBZH
+4801516,RD StG CNL Mtr,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,TBZH
+4731443,CNL Motor StG Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,TBZH
+4732443,VHT CNL Motor StG Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,TBZH
+4801528,RD Westp CNL Mtr,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Landing VDN,TBZH
+4731445,CNL Motor Westpac Dir,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Holding VDN,TBZH
+4732445,VHT CNL Motor Westpac,195,RD FI_SS Wpac MTR EC,Westpac Service Level Report,i - Westpac Retail Motor Service,Westpac,Yes,Yes,Callback VDN,TBZH
+4801543,BMelb SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Landing VDN,
+4731456,BMelb SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Holding VDN,
+4732456,BMelb SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Callback VDN,
+4801507,BSA SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Landing VDN,
+4731453,BSA SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Holding VDN,
+4732453,BSA SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Callback VDN,
+4800297,RONA SBD Team Sales,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Landing VDN,
+4731452,RONA SBD Team Sales,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Holding VDN,
+4732452,RONA SBD Team Sales,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Callback VDN,
+4801519,StG SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Landing VDN,
+4731454,StG SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Holding VDN,
+4732454,StG SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Callback VDN,
+4801531,Westp SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Landing VDN,
+4731455,Westp SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Holding VDN,
+4732455,Westp SBD Sales Dir,197,Westp SBD Team,Westpac Service Level Report,j - Westpac Retail Small Business,Westpac,Yes,Yes,Callback VDN,
+4801545,BMelb Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4731460,BMelb Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Holding VDN,
+4732460,BMelb Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Callback VDN,
+4801509,BSA Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4731457,BSA Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Holding VDN,
+4732457,BSA Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Callback VDN,
+4800298,RONA Westpac CC Travel,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4801521,StG Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4731458,StG Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Holding VDN,
+4732458,StG Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Callback VDN,
+4801533,Westp Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Landing VDN,
+4731459,Westp Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Holding VDN,
+4732459,Westp Travel Dir,198,Westp CC Travel,Westpac Service Level Report,k - Westpac Retail Travel Insurance,Westpac,Yes,Yes,Callback VDN,
+4801544,BMelb SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Landing VDN,
+4731438,BMelb SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Holding VDN,
+4732438,BMelb SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Callback VDN,
+4801508,BSA SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Landing VDN,
+4731435,BSA SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Holding VDN,
+4732435,BSA SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Callback VDN,
+4800267,RONA SBD Team Service,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Landing VDN,
+4801520,StG SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Landing VDN,
+4731436,StG SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Holding VDN,
+4732436,StG SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Callback VDN,
+4801532,Westp SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Landing VDN,
+4731437,Westp SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Holding VDN,
+4732437,Westp SBD Service Dir,167,Westp SBD Service,Westpac Service Level Report,l - Westpac Small Business Service,Westpac,Yes,Yes,Callback VDN,
+4731496,Westpac EDM,194,Westp CC Motor,Westpac Service Level Report,m - Westpac EDM,Westpac,Yes,Yes,Holding VDN,TBZH
+4732496,VHT Westpac EDM,194,Westp CC Motor,Westpac Service Level Report,m - Westpac EDM,Westpac,Yes,Yes,Callback VDN,TBZH
+4801590,Westpac EDM,194,Westp CC Motor,Westpac Service Level Report,m - Westpac EDM,Westpac,Yes,Yes,Landing VDN,TBZH
+4800433,MF WC Claims,642,RDwc NSW 131000,Workers Compensation Service Level Report,a - Workers Compensation - 131000,Workers Compensation,Yes,Yes,Landing VDN,
+4800429,Nat'l_WC_UWrite,642,RDwc NSW 131000,Workers Compensation Service Level Report,a - Workers Compensation - 131000,Workers Compensation,Yes,Yes,Landing VDN,
+4809642,RONA RDwc NSW 131000,642,RDwc NSW 131000,Workers Compensation Service Level Report,a - Workers Compensation - 131000,Workers Compensation,Yes,Yes,Landing VDN,
+4842181,Claim # Not Recognised,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800105,Clm Wage HSP NSW,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+2182,CRN_WC_Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4897167,Department Health Ser,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4846600,Mkt WC TIM Route,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800101,New Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800432,New Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4809368,New Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800117,no Clm# All Oth Cl,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800169,NO CUST DETAILS,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+5420,RD_W/Comp Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4800127,RDwc Gallagher,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4809180,RONA WComp Claims,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+8330,SA + QLD 130013066,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+8718,SA/QLD WORKERS COM,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4842180,TIM Rte Prod,80,RDwc WcompClms,Workers Compensation Service Level Report,b - Workers Compensation - Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4801108,I_Policy Quote NSW,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4805107,InsAssis_Bus_Hm_Mt,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4805106,InsAssis_WC_NSW_Sa,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4865106,InsurAssist_WC_NSW,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4800108,New Policy Quote,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+7468,RD_WC_New_Business,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4809037,RONA SBD Wcomp,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+4800042,SBDOnline WC New B,37,RDsbd Wcomp,Workers Compensation Service Level Report,c - Workers Compensation - SBD,Workers Compensation,Yes,Yes,Landing VDN,
+2014,CRN_WC_TMF_Claims,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4846601,Mkt WC TMF Route,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4895421,RD_IFN Claims Q,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+5421,RD_TMF Claims,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4809166,RONA TMF Claims,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4842104,TMF Rte Prod,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+4842240,TMF Rte Prod,66,Rdwc TMF Claims,Workers Compensation Service Level Report,d - Workers Compensation - TMF Claims,Workers Compensation,Yes,Yes,Landing VDN,
+5840,Credit 132664,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+2184,CRN_WC_Uwrite,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4802184,CRN_WC_UWrite_Cove,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4802185,CRN_WC_UWrite_RONA,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4801109,I_Pol IPF WD NSW,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4899822,IFN Web   - club Q,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4800109,Nat'l_WC_UWrite,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4807983,RD WC Return,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4803020,RONA Wcomp Tax,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,
+4809586,WComp Tax,1659,RDwc WCompUW,Workers Compensation Service Level Report,e - Workers Compensation - Underwriting,Workers Compensation,Yes,Yes,Landing VDN,

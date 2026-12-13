@@ -1,0 +1,7 @@
+QA:
+  meta_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    q_gi_lak_car: '/data/qa/gi/storage/retention/lake/q_gi_lak_car'
+    q_gi_stg_car: '/data/qa/gi/staging/retention/stage/q_gi_stg_car'

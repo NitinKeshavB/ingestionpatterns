@@ -1,0 +1,153 @@
+# Role-based access policies for business domains.
+#
+# Core catalog schemas are named <domain_slug>_{silver,gold}; groups use
+# <domain_grp_slug> (may be abbreviated for the 65-char cap). Comments on those schemas
+# use the full business-domain display name.
+# Business domains use aal_business_domain values (defined in aal platform-services).
+#
+# Dual model per domain: schema-driven (attached to the domain schema by name)
+# and tag-driven (attached to the catalog, matched on tags). Tag-driven readers
+# are enabled (aal_core.yml).
+#
+#   policy                          group                                       match                                   attached  privileges
+#   grants|domain|contributor-write OE-AAL-ADPDBX-<env>-<domain>-contributor    domain schema                           schema    use/read/write/create/apply_tag
+#   grants|domain|contributor-read  same contributor group                   selected source schema                  schema    use/read
+#   grants|domain|reader            OE-AAL-ADPDBX-<env>-<domain>-<tier>-reader  schema name (<domain>_<tier>)           schema    use_schema + read
+#   grants|domain_tagged|<tier>_reader same reader group            aal_quality_tier=<tier> + aal_business_domain=<value>  catalog   use_schema + read
+#
+# <env> is dev|test|prod|uat. <domain> is the GIAM slug (GIAM 65-char cap).
+#
+# Schema-driven policies attach to the schema and tables inherit. Tag-driven readers
+# attach to the catalog and match each schema / table by its own tags (no tag
+# inheritance); a matched table also gets USE SCHEMA on its parent. use_schema (not use)
+# keeps USE CATALOG out of these policies — grants|domain|traverse / self-service own it.
+#
+# The abstract privileges expand to concrete UC privileges (uc-declarative-abac):
+#   read   -> execute, read_volume, select
+#   write  -> modify, refresh, write_volume
+#   create -> create_function, create_materialized_view, create_model,
+#             create_model_version, create_table, create_volume
+#             (create_schema is dropped at schema level)
+#
+# Groups are declared per environment in resources/catalogs/<workspace>/groups_<env>.yaml
+# (templates: definitions/groups/aal_domain_groups.yml).
+definitions:
+  policies:
+    grants|domain|contributor-read:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+      name: grant_${env}_${domain_slug}_contributor_read
+      comment: Contributor read access for ${domain_slug} in ${env}.
+      type: grant
+      privileges:
+        - use_schema
+        - read
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-contributor
+
+    grants|domain|contributor-write:
+      $ref: $defs/policies/grants|domain|contributor-read
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        quality_tier:
+      name: grant_${env}_${domain_slug}_contributor_write_${quality_tier}
+      comment: Contributor write on schema ${domain_slug}_${quality_tier} in ${env} (schema name, no tag).
+      privileges:
+        - write
+        - create
+        - apply_tag
+
+    # Schema-driven reader, attached to schema <domain_slug>_<quality_tier>.
+    grants|domain|reader:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_name:
+        quality_tier:
+      name: grant_${env}_${domain_slug}_${quality_tier}_reader
+      comment: ${domain_name} ${quality_tier}-tier read on schema ${domain_slug}_${quality_tier} in ${env} (schema name, no tag).
+      type: grant
+      privileges:
+        - use_schema
+        - read
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-${quality_tier}-reader
+
+    # Tag-driven readers, attached at catalog level.
+    grants|domain_tagged|silver_reader:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_value:
+        domain_name:
+      name: grant_${env}_${domain_slug}_silver_reader_tagged
+      comment: ${domain_name} silver-tier read on objects tagged aal_quality_tier=silver and aal_business_domain=${domain_value} in ${env}.
+      type: grant
+      has_tags:
+        aal_quality_tier: silver
+        aal_business_domain: '${domain_value}'
+      privileges:
+        - use_schema
+        - read
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-silver-reader
+
+    grants|domain_tagged|gold_reader:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_value:
+        domain_name:
+      name: grant_${env}_${domain_slug}_gold_reader_tagged
+      comment: ${domain_name} gold-tier (curated) read on objects tagged aal_quality_tier=gold and aal_business_domain=${domain_value} in ${env}.
+      type: grant
+      has_tags:
+        aal_quality_tier: gold
+        aal_business_domain: '${domain_value}'
+      privileges:
+        - use_schema
+        - read
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-gold-reader
+
+    # ------------------------------------------------------------------------
+    # IDP readers (no tag match), generated per table from the hub / mart CSVs in scripts/data
+    # by scripts/generate_idp_reader_policies.py. Tier comes from the table's
+    # aal_quality_tier (silver/gold -reader). A table-attached grant cannot reach its parent
+    # schema, so idp|schema_reader adds USE SCHEMA; USE CATALOG is self-service.
+    grants|idp|table_reader:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_name:
+        quality_tier:
+      name: grant_${env}_${domain_slug}_${quality_tier}_reader
+      comment: ${domain_name} ${quality_tier}-tier read on this IDP table in ${env}.
+      type: grant
+      privileges:
+        - read
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-${quality_tier}-reader
+
+    grants|idp|schema_reader:
+      $vars:
+        env:
+        domain_slug:
+        domain_grp_slug:
+        domain_name:
+        quality_tier:
+      name: grant_${env}_${domain_slug}_${quality_tier}_reader_use_schema
+      comment: USE SCHEMA for ${domain_name} ${quality_tier}-tier readers of tables in this IDP schema in ${env}.
+      type: grant
+      privileges:
+        - use_schema
+      to:
+        - OE-AAL-ADPDBX-${env}-${domain_grp_slug}-${quality_tier}-reader

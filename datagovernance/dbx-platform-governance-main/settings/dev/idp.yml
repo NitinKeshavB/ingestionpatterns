@@ -1,0 +1,9 @@
+# uc-abac settings for the idp catalog (aal_dev_idp) in the dev GitHub environment.
+# Used by .github/workflows/deploy-uc-abac.yml; tune lifecycle scopes per catalog here.
+catalog_name: aal_dev_idp
+tag_assignment_scopes: "aal_dev_idp.*"
+tag_management_scopes: "aal_dev_idp.*"
+privilege_management_scopes: "aal_dev_idp.*"
+securable_modification_scopes: "aal_dev_idp.*"
+policy_deletion_scopes: "aal_dev_idp.*"
+securable_creation_scopes: ""

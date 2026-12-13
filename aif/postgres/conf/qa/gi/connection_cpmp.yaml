@@ -1,0 +1,18 @@
+QA:
+  db_user: 'idp_cpmsys1'
+  json_cred_file: 'jceks://hdfs/data/shared/qa/gi/iam_idp_aws_db_key.password.jceks'
+  json_cred_key: 'iam_idp_aws_db_key.password.alias'
+  driver: 'org.postgresql.Driver'
+  db_host: 'cpmp-npd1-enta-ext.proxy-cpk242yo60q6.ap-southeast-2.rds.amazonaws.com'
+  port: '5432'
+  queue: 'default'
+  region: 'ap-southeast-2'
+  role_arn: 'arn:aws:iam::860537366709:role/app-cpmp-npd1-idp-dbaccess'
+  session_name: 'rds-proxy-session'
+  umask: '000'
+  meta_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/qa/gi/storage/retention/aud/q_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    q_gi_stg_cpm: '/data/qa/gi/staging/retention/stage/q_gi_stg_cpm'
+    q_gi_lak_cpm: '/data/qa/gi/storage/retention/lake/q_gi_lak_cpm'

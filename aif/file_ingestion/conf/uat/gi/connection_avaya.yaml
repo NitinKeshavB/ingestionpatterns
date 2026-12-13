@@ -1,0 +1,67 @@
+UAT:
+  queue: 'default'
+  umask:  '000'
+  meta_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_meta'
+  not_loaded_path: '/data/uat/gi/storage/retention/aud/u_gi_aif_meta/aif_notloaded'
+  lob: 'gi'
+  db:
+    u_gi_lak_echi: '/data/uat/gi/storage/retention/lake/u_gi_lak_echi'
+    u_gi_stg_echi: '/data/uat/gi/staging/retention/stage/u_gi_stg_echi'
+    u_gi_lak_avaya: '/data/uat/gi/storage/retention/lake/u_gi_lak_avaya'
+    u_gi_stg_avaya: '/data/uat/gi/staging/retention/stage/u_gi_stg_avaya'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

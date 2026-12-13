@@ -1,0 +1,105 @@
+# Workspace target: prod-default. Instantiates the reusable core-domain model.
+definitions:
+  principals:
+    automation_admin: Data Platform-OE-AAL-ADPDBX-dflt-prod-automation-wsadmin
+    users_admin: OE-AAL-ADPDBX-default-prod-users-wsadmin
+    schema_managers:
+      - Data Platform-OE-AAL-ADPDBX-dflt-prod-automation-wsadmin
+      - OE-AAL-ADPDBX-default-prod-users-wsadmin
+    source_ingress:
+      - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prod-platform-ingress"
+  policy_functions:
+    pii_mask: aal_prod_core.platform_governance.pii_mask
+    classification_filter: aal_prod_core.platform_governance.classification_filter
+resources:
+  catalogs:
+    aal_prod_core:
+      $ref: $defs/catalogs/core|with_source_systems
+      $vars:
+        env: prod
+      name: aal_prod_core
+      policies:
+        # TODO: temporarily disabled in prod. The deployer SP has no MANAGE on the orphan
+        # schema ml_temp_demo, so catalog-wide (tagless) schema managers cannot be applied.
+        # Schema managers are granted per declared schema below instead; remove this
+        # override once ml_temp_demo permissions are reassigned. A past expiry_date makes the
+        # inherited policy inactive (the shared core template cannot drop it per environment).
+        - $ref: $defs/policies/grants|platform|all_schemas_manage
+          expiry_date: 2000-01-01
+        - $ref: $defs/policies/grants|platform|compute_traverse
+          $vars: {env: prod}
+          to: &compute_users
+            - OE-AAL-ADPDBX-prod-ingress
+            - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prod-platform-ingress" # TODO: check without the trailing space
+      schemas:
+        - $ref: $defs/schemas/core|platform_compute
+          $vars: {env: prod}
+          policies:
+            - $ref: $defs/policies/grants|platform|compute_users
+              $vars: {env: prod}
+              to: *compute_users
+            - $ref: $defs/policies/grants|platform|compute_volume_reader
+              $vars: {env: prod}
+              to: *compute_users
+            - $ref: $defs/policies/grants|platform|compute_wsadmin
+              $vars: {env: prod}
+              to:
+                - OE-AAL-ADPDBX-default-prod-users-wsadmin
+                - Data Platform-OE-AAL-ADPDBX-dflt-prod-automation-wsadmin
+        # TODO: remove when completed testing, as it's the testing access grants only
+        - name: claim_pbi_test
+          policies:
+            # MANAGE for schema managers, replacing the disabled catalog-wide grant.
+            - &schema_managers_manage
+              name: grant_schema_managers_manage
+              type: grant
+              privileges:
+                - manage
+              to: $defs/principals/schema_managers
+            - name: grant_prod_claim_pbi_test_wsadmin
+              type: grant
+              privileges:
+                - all_privileges
+                - manage
+                - read_metadata
+              to:
+                - OE-AAL-ADPDBX-default-prod-users-wsadmin
+            - name: grant_prod_claim_pbi_test_shared_pbi
+              type: grant
+              privileges:
+                - use_schema
+                - select
+              to:
+                - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prod-shared-pbi"
+        # TODO: remove when completed testing, as it's the testing access grants only
+        - name: sas_pricing
+          policies:
+            - *schema_managers_manage
+            - name: grant_prod_sas_pricing_wsadmin
+              type: grant
+              privileges:
+                - all_privileges
+                - manage
+                - read_metadata
+              to:
+                - OE-AAL-ADPDBX-default-prod-users-wsadmin
+            - name: grant_prod_sas_pricing_shared_sas
+              type: grant
+              privileges:
+                - all_privileges
+              to:
+                - "Allianz Australia Insurance Limited_sp-adp-dbx-aal-prod-shared-sas"
+        # Existing prod schemas without a reusable template, declared so schema managers
+        # are granted MANAGE per schema. information_schema is a system schema and is not
+        # declared. ml_temp_demo is deliberately excluded (no deployer MANAGE yet).
+        - {name: bmp_raw, policies: [*schema_managers_manage]}
+        - {name: bmp_bronze, policies: [*schema_managers_manage]}
+        - {name: bmp_quarantine, policies: [*schema_managers_manage]}
+        - {name: finops_bronze, policies: [*schema_managers_manage]}
+        - {name: finops_silver, policies: [*schema_managers_manage]}
+        - {name: finops_gold, policies: [*schema_managers_manage]}
+        - {name: gdw_raw, policies: [*schema_managers_manage]}
+        - {name: gdw_bronze, policies: [*schema_managers_manage]}
+        - {name: gdw_quarantine, policies: [*schema_managers_manage]}
+        - {name: platform_metadata, policies: [*schema_managers_manage]}
+        - {name: platform_monitoring, policies: [*schema_managers_manage]}

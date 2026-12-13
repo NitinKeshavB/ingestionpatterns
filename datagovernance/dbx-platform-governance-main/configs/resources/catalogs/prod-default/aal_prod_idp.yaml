@@ -1,0 +1,9 @@
+# Workspace target: prod-default. Instantiates the IDP profiling and DQ mapping.
+resources:
+  catalogs:
+    aal_prod_idp:
+      $ref: $defs/catalogs/idp
+      $vars:
+        env: prod
+        schema_prefix: p_
+      name: aal_prod_idp
