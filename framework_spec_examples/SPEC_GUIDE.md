@@ -31,11 +31,10 @@ Settings come from four places. The nearest one wins: **table spec > profile (`e
 
 | Kind | Status | How the data gets to the framework | The table spec's `source:` takes |
 | --- | --- | --- | --- |
-| `sftp_files` | built | Another process puts files in the raw volume. The framework reads them | file fields (section 2), optionally `zip` |
-| `sharepoint_files` | built | Same: files in a raw volume | file fields, optionally `zip` |
-| `database` | built | Lakehouse Federation: a **foreign catalog** over PostgreSQL, Azure SQL, SQL Server or DB2. No JDBC is configured here | `table`, `mode` (section 7) |
+| `sftp_files` | built | No `fetch`: files are already in the raw volume. `fetch.connector: sftp` copies each file into that volume unchanged, then bronze reads it | file fields (section 2), optionally `zip` |
+| `sharepoint_files` | built | Same, with `fetch.connector: sharepoint` | file fields, optionally `zip` |
+| `database` | built | No `fetch`: a foreign catalog (`postgresql`, `azure_sql`, `sql_server`, `db2`). `fetch` for `sql_server`, `azure_sql`, `postgresql`, `mysql`, or `oracle` is Lakeflow Connect into bronze. `jdbc` or `db2` is a JDBC task into bronze. No volume on a fetch | `table`, `mode` (section 7) |
 | `cloud_files` | **frozen**: validation rejects `autoloader`, `copy_into`, `ctas` | ADLS or S3 | do not use |
-| Lakeflow Connect (managed SFTP, SharePoint, JDBC and other connectors) | **not built**. `fetch` in `source.yaml` is refused with "fetch is not built" | ROADMAP phase 1, item 1 | will be named by `fetch`; document it here when it lands |
 
 ### `source.yaml`
 
@@ -46,7 +45,7 @@ Settings come from four places. The nearest one wins: **table spec > profile (`e
 | `owner` | **required** | email |
 | `kind` | **required** | `sftp_files` `sharepoint_files` `database` (`cloud_files` frozen) |
 | `raw_volume` | **required for file kinds**: `schema` required, `volume` optional | A table may name its own `volume`; this is the default |
-| `foreign_catalog` | **required for `database`** | identifier of the federated catalog |
+| `foreign_catalog` | **required for `database` when `fetch` is omitted** | identifier of the federated catalog |
 | `engine` | optional, `database` only | `postgresql` `azure_sql` `sql_server` `db2` |
 | `deliveries` | **required**, at least one | name -> exactly one of `schedule` (cron) or `trigger: file_arrival`. A database delivery is a schedule only. A `file_arrival` delivery watches one volume, so its tables must share it |
 | `run_as` | optional | service principal application id or name; grant it only this source's volume, foreign catalog, bronze schema |
@@ -683,8 +682,7 @@ recon record, row-count recon, and quarantine rules.
 
 ## 7. Database tables (`kind: database`)
 
-Data comes through a foreign catalog (Lakehouse Federation), so there is no raw layer and no file.
-`source.yaml` needs `foreign_catalog` (and optionally `engine`). The table spec's `source:` is only:
+With no `fetch`, data comes through a foreign catalog (Lakehouse Federation). With `fetch`, Lakeflow Connect or JDBC reads the source table straight into bronze. Either way there is no raw layer and no file. A foreign-catalog source needs `foreign_catalog` (and optionally `engine`). A fetched source names `watermark_column` and does not need `foreign_catalog`. The table spec's `source:` is only:
 
 | Field | Mandatory? | Values | Use it when |
 | --- | --- | --- | --- |
@@ -708,20 +706,22 @@ raw_to_bronze:
 
 ## 8. Adding a connector: keep this guide current
 
-Lakeflow Connect ingestions (managed SFTP, SharePoint, JDBC and other connectors) are not built.
-When one is, a contributor changes the code and this guide in the same pull request. The tests in
-`framework_tests/test_spec_guide.py` enforce it: they read the allowed values from `config.py`,
-`sources.py` and `.schemas/table-spec.v1.json`, and fail while the guide, the JSON schema, or an
-example lacks one.
+`fetch` is built for `sftp`, `sharepoint`, `sql_server`, `azure_sql`, `postgresql`, `mysql`,
+`oracle`, `jdbc`, and `db2`. Commented specs are under `framework_spec_examples/connections/sources/`.
+A new connector is a class registered in `connectors/registry.py`. `generate` calls
+`get_connector`. The tests in `framework_tests/test_spec_guide.py` read the allowed values from
+`config.py`, `sources.py` and `.schemas/table-spec.v1.json`, and fail while the guide, the JSON
+schema, or an example lacks one.
 
 Checklist for a new kind or option:
 
-1. Code: the load strategy in `pipeline/load.py`, the kind in `KINDS` and `LOAD_METHODS_BY_KIND`
-   (`source/sources.py`), the validation in `config.py`. Remove the `fetch` refusal only for the connector built.
+1. Code: the connector's `validate` and `resource`, registered in `connectors/registry.py`. A new
+   kind also needs `KINDS` and `LOAD_METHODS_BY_KIND` in `source/sources.py` and validation in `config.py`.
 2. `.schemas/table-spec.v1.json`: add every new field, with its values and default.
 3. This guide: a row in the kinds table (section 0), the `source.yaml` fields, a section like
    section 7 with mandatory fields, defaults and a minimal spec, and the errors it raises.
-4. An example spec under `framework_spec_examples/ingestion/sources/<new_system>/`, and
+4. A fetch example under `framework_spec_examples/connections/sources/<name>/`. A new kind that is
+   not a fetch goes under `framework_spec_examples/ingestion/sources/<new_system>/`, and into
    `test_examples.py`'s expected kinds.
 5. `.claude/skills/build-ingestion-spec/SKILL.md`: the questions to ask for the new kind.
 6. Run `venv/bin/python -m pytest framework_tests/test_spec_guide.py`.

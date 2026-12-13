@@ -77,9 +77,8 @@ Then run `./run.sh projects:generate`. It checks every reference and rewrites th
 
 A project's tables will be registered with `owner_kind = project` and `owner = <project>`, and `registry_sync`'s one-owner check applies to them as it does to bronze. Bronze tables stay owned by their source system, so a project that reads `erp.orders` never owns it.
 
-## Not built yet (final phase)
+## Parked
 
-- The silver, gold, and product transforms. The framework does not yet build a pipeline or a job from these tables, so a project's `resources/` is empty and its `databricks.yml` only declares targets. This structure, the ownership checks, and the maps are in place so those transforms can be added to it.
-- Triggering a job from the tables it waits on (a table-update trigger), and the deadline behaviour. Both are untested on a workspace.
+Silver and gold transforms are parked. Do not build a pipeline or a job from these tables. A project's `resources/` stays empty and its `databricks.yml` only declares targets. The maps, the ownership checks, and this `project.yaml` shape stay. Triggering a job from the tables it waits on, and the deadline behaviour, are parked with the transforms.
 
 The design and the scenarios are in [framework_docs/PROJECTS.md](../framework_docs/PROJECTS.md), and the plan is in the [roadmap](../framework_docs/ROADMAP.md).

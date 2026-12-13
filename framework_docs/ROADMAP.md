@@ -23,7 +23,7 @@ What is built, what phase 1 covers, and what has not been verified.
 
 ## Phase 1
 
-**1. Lakeflow Connect ingestions.** Today the framework reads files from the raw volume and does not put them there. Phase 1 adds the managed ingestions that do: SharePoint first, then the others in scope, and SFTP with a copy job or a connector. A file connector copies each source file, unchanged, into the raw volume the source already names. The file that lands is the same format the table names under `source.format`. A database connector reads the source table straight into the bronze table. There is no landing volume and no landing schema. The `fetch` setting in `source.yaml` is rejected until a connector is registered. A connector is a class in `lakeflow_framework/connectors/`, not a change to the bronze load strategy. See [MAINTAINERS.md](MAINTAINERS.md#adding-a-source-kind).
+**1. Lakeflow Connect ingestions. Built.** `fetch` on `source.yaml` is registered. SFTP and SharePoint copy each source file, unchanged, into the raw volume the source already names, and bronze then reads that volume. SQL Server, Azure SQL, PostgreSQL, MySQL, and Oracle write the source table straight into bronze through a Lakeflow Connect ingestion pipeline. JDBC, including DB2, writes bronze from a wheel task and does not use a volume or a landing schema. A database fetch names `watermark_column`. Commented specs for every connector are under `framework_spec_examples/connections/sources/`. What remains is the workspace setup in item 2, and a run of these jobs on a workspace.
 
 **2. Deliberately outside the framework (owned by each domain).** Schemas and the raw volume exist before a deploy. The framework does not create them. The catalog, the foreign catalogs, and the external locations also exist already.
 
@@ -31,14 +31,7 @@ What is built, what phase 1 covers, and what has not been verified.
 
 **1. Publish the wheel, then let a team repo hold its own specs.** Publish the framework wheel once to a Unity Catalog volume so another repo can pin it and call `lakeflow-framework generate`. Splitting `framework_ingestion` into per-source bundles is part of that step, when a team needs its own deploy.
 
-**2. Silver, gold, and data products, last.** The structure exists: projects under `framework_curation`, references, ownership, deadlines, and maps. What does not exist is the config for a transform and a builder:
-
-- how a silver table states its transform (SQL, columns, keys, history with Auto CDC);
-- how a gold table or data product does;
-- the pipeline and job generated per project, with triggers on the tables it waits for (`table_update` with `ALL_UPDATED`), and what happens at a `deadline`;
-- the registry rows for project-owned tables (`owner_kind` is already `project`).
-
-Bronze `dedup`, `scd1`, `scd2`, and database `merge` stay where they are. Auto CDC for silver and gold is this last step. Start with one silver and one gold example and review the shape before building. A Claude Code skill, `.claude/skills/build-ingestion-spec`, already guides users through bronze specs; extend it with the silver and gold format once it exists.
+**2. Silver, gold, and data products. Parked.** The structure stays: projects under `framework_curation`, references, ownership, deadlines, and maps. Do not build the transform, the pipeline, or the job. That includes Auto CDC for those layers, a `table_update` trigger, deadline behaviour, and registry rows for project-owned tables. Bronze `dedup`, `scd1`, `scd2`, and database `merge` stay where they are. A project's `resources/` stays empty.
 
 ## Write-path redesign (after append-only job runs)
 
@@ -81,7 +74,7 @@ Listed in [END_TO_END.md](END_TO_END.md#checked-on-a-real-workspace). The append
 - A delivery is one pipeline and one job. A second schedule is a second delivery in `source.yaml`.
 - A table has one owner. Another project or team reads it.
 - Specs carry no catalog; jobs pass the environment's.
-- Silver, gold, and data-product transforms, including Auto CDC, are the last work of the final phase.
+- Silver, gold, and data-product transforms, including Auto CDC, are parked. The `framework_curation` maps and checks stay. Do not build the pipelines or jobs.
 - Each source is read once, into a private staging table. Bronze holds only clean rows; quarantine keeps the failing rows with `failed_rules`.
 - Row counts and pipeline update states come from pipeline event logs, job runs from the Jobs API, and cost, where granted, from the system tables. The registry holds definitions, owners, and job steps.
 - Unity Catalog tags are plain tags, and column comments are applied with `ALTER` by `registry_sync` at deploy.

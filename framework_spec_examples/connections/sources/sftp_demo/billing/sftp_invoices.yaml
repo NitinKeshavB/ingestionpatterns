@@ -1,26 +1,26 @@
-# The file that lands is this csv. The fetch does not change the format.
-pipeline_id: sftp_demo_invoices
-domain: finance
-data_domain: invoices
-requested_by: billing
-delivery: daily
+# The landed file is this csv. The fetch does not parse it and does not change the format.
+pipeline_id: sftp_demo_invoices      # REQUIRED. Starts with the source system name.
+domain: finance                      # REQUIRED. Identifier. Inherited from source.yaml when omitted.
+data_domain: invoices                # REQUIRED. Identifier.
+requested_by: billing                # REQUIRED when the spec is in a folder. Must equal that folder name.
+delivery: daily                      # REQUIRED when source.yaml has a delivery. A name under deliveries.
 
 data:
-  classification: confidential
+  classification: confidential       # REQUIRED. internal | confidential | highly_confidential.
 
 source:
-  raw_path: invoices/
-  format: csv
-  delimiter: ","
-  header: true
+  raw_path: invoices/                # Folder inside the volume. Empty means the files sit in the volume itself.
+  format: csv                        # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel | yaml.
+  delimiter: ","                     # csv and delimited. The character between columns.
+  header: true                       # csv, delimited, and text. true | false.
 
 raw_to_bronze:
   bronze:
-    schema: billing_bronze
-    table: invoices
+    schema: billing_bronze           # Optional. Default <source>_bronze.
+    table: invoices                  # Optional. Default is the pipeline_id.
   columns:
-    - name: invoice_id
-      type: string
+    - name: invoice_id               # REQUIRED when columns are listed.
+      type: string                   # Optional. Spark type. Default string.
       description: Invoice identifier
     - name: amount
       type: decimal(18,2)

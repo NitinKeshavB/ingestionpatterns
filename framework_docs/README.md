@@ -52,12 +52,12 @@ deliveries:
 
 | Field | Rule |
 | --- | --- |
-| `kind` | `sftp_files` and `sharepoint_files` need `raw_volume.schema`. `raw_volume.volume` is optional: each table can name its own `source.volume`, and one that does not uses this one. `database` needs `foreign_catalog` and takes an optional `engine` of `postgresql`, `azure_sql`, `sql_server`, or `db2`. `cloud_files` is the original raw-table path (frozen methods). |
+| `kind` | `sftp_files` and `sharepoint_files` need `raw_volume.schema`. `raw_volume.volume` is optional: each table can name its own `source.volume`, and one that does not uses this one. `database` needs `foreign_catalog` when `fetch` is omitted, and takes an optional `engine` of `postgresql`, `azure_sql`, `sql_server`, or `db2`. `cloud_files` is the original raw-table path (frozen methods). |
 | `run_as` | Optional service principal application id or name for the generated job and pipeline. |
 | `performance_target` | Optional. `STANDARD` (cheaper) or `PERFORMANCE_OPTIMIZED` (faster cold starts). The default is `PERFORMANCE_OPTIMIZED` until go-live, then `STANDARD`. It stays on the job. A serverless pipeline takes it from the job that runs it. |
 | `compute` | Optional. Omitted, or `mode: serverless`, keeps the current serverless pipeline. `mode: classic` needs `node_type_id`. `min_workers` defaults to 1, `max_workers` to 4, and `photon` to true. A delivery can set its own `compute`. Unpack, park, infer, and reconcile stay serverless. |
 | `deliveries` | At least one. Each has exactly one of `schedule` (a Quartz cron) or `trigger: file_arrival`. A database delivery has a schedule only. A file-arrival trigger watches one volume, so every table in that delivery must read the same volume; give another volume its own delivery, or use a schedule. A `cloud_files` file-arrival delivery needs a path that starts with `abfss://` or `s3://`, or a `/Volumes/<catalog>/<schema>/<volume>` path. |
-| `fetch` | Rejected. Copying files from SFTP or SharePoint into the raw volume is not built. |
+| `fetch` | Optional. `connector` is `sftp`, `sharepoint`, `sql_server`, `azure_sql`, `postgresql`, `mysql`, `oracle`, `jdbc`, or `db2`. A file fetch copies each source file into `raw_volume` unchanged, then bronze reads that volume. A database fetch writes the source table straight into bronze and does not use a volume. A database fetch names `watermark_column`, one column. The spec names the secret scope and key, never the value. A file fetch runs on a schedule, not `file_arrival`. Field-by-field examples are in [connections/README.md](../framework_spec_examples/connections/README.md). |
 
 A delivery is the unit of deployment: every table in it loads in one Lakeflow pipeline and one job. A source with different cadences has several deliveries.
 

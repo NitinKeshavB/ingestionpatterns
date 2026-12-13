@@ -1,6 +1,7 @@
-# JDBC for a database Lakeflow Connect does not cover. generate writes a fetch_jdbc task.
-# The password is not in this file. The jar is installed on the drivers volume and is not in git.
-# DB2 can omit driver_class and jar. This engine names both.
+# JDBC for a database Lakeflow Connect does not cover. Name the engine, the driver class, and the jar file.
+# The jar is installed at /Volumes/<catalog>/framework_meta/drivers/<jar> and is not committed.
+# sql_server, azure_sql, postgresql, mysql, and oracle are refused here. Use their own connector.
+# DB2 can use connector db2 and omit driver_class, jar, and url. See db2_demo.
 
 source_system: jdbc_demo
 domain: insurance
@@ -8,17 +9,18 @@ owner: policies.owner@jll.com
 kind: database
 
 fetch:
-  connector: jdbc
-  engine: informix
-  url: jdbc:informix-sqli://informix.example.com:9088/policies
-  user: policies_reader
-  driver_class: com.informix.jdbc.IfxDriver
-  jar: informix-jdbc.jar
-  watermark_column: updated_at
+  connector: jdbc                    # REQUIRED. jdbc.
+  engine: informix                   # REQUIRED. Identifier. Not sql_server, azure_sql, postgresql, mysql, or oracle.
+  url: jdbc:informix-sqli://informix.example.com:9088/policies   # REQUIRED unless the engine is db2. Must start with jdbc:. No password, quotes, or spaces.
+  # host, port, and database are required only when url is omitted. db2 can omit url and set those three instead.
+  user: policies_reader              # REQUIRED. Login name. Not a secret by itself.
+  driver_class: com.informix.jdbc.IfxDriver   # REQUIRED unless the engine is db2. A Java class name, at least two parts.
+  jar: informix-jdbc.jar             # REQUIRED unless the engine is db2. File name ending in .jar. No path and no '..'.
+  watermark_column: updated_at       # REQUIRED. One column.
   secrets:
     scope: aal-fdh
     keys:
-      password: informix-password
+      password: informix-password    # REQUIRED. secret('aal-fdh', 'informix-password').
 
 deliveries:
   nightly:

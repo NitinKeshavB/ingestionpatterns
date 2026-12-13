@@ -1,27 +1,28 @@
 # The source table is written straight into the bronze table. There is no volume.
-pipeline_id: jdbc_demo_policies
-domain: insurance
-data_domain: policies
-requested_by: policies
-delivery: nightly
+pipeline_id: jdbc_demo_policies      # REQUIRED. Starts with the source system name.
+domain: insurance                    # REQUIRED. Identifier.
+data_domain: policies                # REQUIRED. Identifier.
+requested_by: policies               # REQUIRED when the spec is in a folder. Must equal that folder name.
+delivery: nightly                    # REQUIRED when source.yaml has a delivery.
 
 data:
-  classification: confidential
+  classification: confidential       # REQUIRED. internal | confidential | highly_confidential.
 
 source:
-  table: pol.policy
-  mode: merge
+  table: pol.policy                  # REQUIRED. schema.table on the server. Not a three-part name.
+  mode: merge                        # REQUIRED. snapshot | merge. snapshot reads the whole table. merge reads rows past the watermark.
 
 raw_to_bronze:
   bronze:
-    schema: policies_bronze
-    table: policies
-  primary_keys:
+    schema: policies_bronze          # Optional. Default <source>_bronze.
+    table: policies                  # Optional. Default is the pipeline_id.
+  primary_keys:                      # REQUIRED for a fetched database table.
     - policy_id
+  watermark_column: updated_at       # Optional here. When set, it must equal fetch.watermark_column and be a declared column.
   columns:
     - name: policy_id
       type: string
       description: Policy identifier
     - name: updated_at
       type: timestamp
-      description: Cursor column
+      description: Watermark. Bumped on every insert and update.

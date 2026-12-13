@@ -1,0 +1,27 @@
+pipeline_id: azure_sql_demo_customers
+domain: finance
+data_domain: customers
+requested_by: erp
+delivery: nightly
+
+data:
+  classification: confidential       # internal | confidential | highly_confidential.
+
+source:
+  table: dbo.customers               # REQUIRED. schema.table on Azure SQL.
+  mode: merge                        # snapshot | merge.
+
+raw_to_bronze:
+  bronze:
+    schema: azure_sql_bronze
+    table: customers
+  primary_keys:
+    - customer_id
+  watermark_column: updated_at       # Must match fetch.watermark_column and be declared below.
+  columns:
+    - name: customer_id
+      type: string
+      description: Customer identifier
+    - name: updated_at
+      type: timestamp
+      description: Watermark column

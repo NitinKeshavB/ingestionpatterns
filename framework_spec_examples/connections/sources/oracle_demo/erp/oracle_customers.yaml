@@ -1,0 +1,27 @@
+pipeline_id: oracle_demo_customers
+domain: finance
+data_domain: customers
+requested_by: erp
+delivery: nightly
+
+data:
+  classification: confidential
+
+source:
+  table: HR.CUSTOMERS                # REQUIRED. schema.table. generate uppercases both parts for the ingestion pipeline.
+  mode: merge                        # snapshot | merge.
+
+raw_to_bronze:
+  bronze:
+    schema: oracle_bronze
+    table: customers
+  primary_keys:
+    - CUSTOMER_ID
+  watermark_column: UPDATED_AT       # Must match fetch.watermark_column.
+  columns:
+    - name: CUSTOMER_ID
+      type: string
+      description: Customer identifier
+    - name: UPDATED_AT
+      type: timestamp
+      description: Watermark column

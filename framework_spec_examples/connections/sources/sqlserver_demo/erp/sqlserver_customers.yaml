@@ -1,0 +1,28 @@
+# source.table is schema.table on the server. bronze is the table in this catalog. There is no volume.
+pipeline_id: sqlserver_demo_customers
+domain: finance
+data_domain: customers
+requested_by: erp                    # Must equal this folder name.
+delivery: nightly
+
+data:
+  classification: confidential       # internal | confidential | highly_confidential.
+
+source:
+  table: dbo.customers               # REQUIRED. schema.table. Not catalog.schema.table.
+  mode: merge                        # REQUIRED. snapshot | merge. snapshot reads the whole table. merge reads rows past the watermark.
+
+raw_to_bronze:
+  bronze:
+    schema: sqlserver_bronze               # Optional. Default <source>_bronze.
+    table: customers                 # Optional. Default is the pipeline_id.
+  primary_keys:                      # REQUIRED for a fetched database table.
+    - customer_id
+  watermark_column: updated_at       # Optional here. When set, it must equal fetch.watermark_column, and it must be a declared column.
+  columns:
+    - name: customer_id
+      type: string
+      description: Customer identifier
+    - name: updated_at
+      type: timestamp
+      description: Watermark. Bumped on every insert and update. Nulls are not the cursor.

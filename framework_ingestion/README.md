@@ -13,7 +13,7 @@ flowchart LR
   staged --> quarantine
 ```
 
-What each option does, drawn: [FLOWS.md](../framework_docs/FLOWS.md). Editable Lucid: [4. Ingestion kinds](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N7dpZT3ez#) · [5. Quarantine](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N9IbMke~5#) · [6. Backfill](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5NVfZfteiD#) · [9. File ingestion](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=6ohTbBue8BBc#) · [10. Quarantine and schema evolution](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=vphThBGYZ7GC#).
+What each option does, drawn: [FLOWS.md](../framework_docs/FLOWS.md). Editable Lucid: [4. Ingestion kinds](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N7dpZT3ez#) · [8. Fetch](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5NPkHjCGo8#) · [5. Quarantine](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N9IbMke~5#) · [6. Backfill](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5NVfZfteiD#) · [9. File ingestion](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=6ohTbBue8BBc#) · [10. Quarantine and schema evolution](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=vphThBGYZ7GC#).
 
 ## Three bundles
 

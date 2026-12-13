@@ -1,0 +1,21 @@
+# Lakeflow Connect, Oracle. fetch.database is the Oracle database and becomes source_catalog.
+# generate uppercases the schema and table from source.table. Rows go straight to bronze. No volume.
+
+source_system: oracle_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database
+
+fetch:
+  connector: oracle                  # REQUIRED. oracle.
+  connection_name: erp_oracle        # REQUIRED. Identifier. Unity Catalog connection.
+  database: ERP                      # REQUIRED. Identifier. The Oracle database service name used as source_catalog.
+  watermark_column: UPDATED_AT       # REQUIRED. One column. Match the case declared on the table.
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: erp-oracle-password  # REQUIRED. secret('aal-fdh', 'erp-oracle-password').
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"

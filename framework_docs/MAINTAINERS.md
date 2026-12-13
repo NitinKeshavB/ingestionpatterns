@@ -83,7 +83,7 @@ The library is grouped by subject under `framework_lff_lib/lakeflow_framework/`.
 | `jobs/` | Backfill, failed files, inferred columns, run history |
 | `connectors/` | Source connectors. `generate` calls `get_connector` for a source that sets `fetch` |
 | `registry/` | `framework_meta`, column comments, definition rows |
-| `curation/` | Project maps. Silver and gold transforms are not built here |
+| `curation/` | Project maps. Silver and gold transforms are parked |
 | `support/` | SQL names, logging, Spark type checks |
 
 `config.py`, `cli.py`, and `ingestion.py` stay at the package root. `framework_ingestion/src` stays the job entry points; only their imports point into these folders.

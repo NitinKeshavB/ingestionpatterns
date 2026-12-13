@@ -23,8 +23,14 @@ flowchart TD
 
   one["1 Source"]
   one --> kind{"source.yaml kind"}
-  kind -->|sftp_files or sharepoint_files| files["Files in a Unity Catalog volume"]
-  kind -->|database| db["Foreign catalog table"]
+  kind -->|sftp_files or sharepoint_files| filefetch{"fetch set?"}
+  filefetch -->|no| files["Files already in the raw volume"]
+  filefetch -->|sftp or sharepoint| copy["fetch_files copies each file into the volume, unchanged"]
+  copy --> files
+  kind -->|database| dbfetch{"fetch set?"}
+  dbfetch -->|no| db["Foreign catalog table"]
+  dbfetch -->|sql_server, azure_sql, postgresql, mysql, oracle| connect["Lakeflow Connect writes the source table into bronze. watermark_column is the cursor"]
+  dbfetch -->|jdbc or db2| jdbc["JDBC task writes bronze. merge uses max of watermark_column. No volume"]
   kind -->|cloud_files| frozen["Refused: not in the MVP"]
 
   files --> two["2 What the file is"]
@@ -90,7 +96,7 @@ flowchart TD
 
 | Option | When you set it | When you leave it out |
 | --- | --- | --- |
-| `source.yaml` `kind` | `sftp_files` or `sharepoint_files` read a volume. `database` reads a foreign table. `cloud_files` is refused | Required on the source |
+| `source.yaml` `kind` | `sftp_files` or `sharepoint_files` read a volume. With `fetch`, the job copies the files in first. `database` with no `fetch` reads a foreign table. With `fetch`, Lakeflow Connect or JDBC writes bronze. `cloud_files` is refused | Required on the source |
 | `format` | How the bytes are read | Required for a file |
 | `delimiter` | Separator for `csv` and `delimited`. A `.dat` is delimited only when you say so | Required for those two formats |
 | `header` | `false`: the first line is data | `true` |

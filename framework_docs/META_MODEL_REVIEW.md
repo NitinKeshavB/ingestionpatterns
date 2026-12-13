@@ -92,5 +92,5 @@ Then `./run.sh bundle:deploy framework_bundle …` so `framework_ddl` recreates 
 
 ## Lucid
 
-- Deploy vs Run (7 tabs — Deploy, Run + event-hook ledgers, What writes what, Ingestion kinds, Quarantine, Backfill, Future): https://lucid.app/lucidchart/3bfb81a4-d831-46b1-9f9f-6950ade7d5dc/edit
-- ERD + catalog + team process + ingestion features (8 tabs — ERD, catalog NOW, Team process, kinds, quarantine, backfill, metadata via configs, Future Connect/SFTP/SharePoint): https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit
+- Deploy vs Run (Deploy, Run, What writes what): https://lucid.app/lucidchart/3bfb81a4-d831-46b1-9f9f-6950ade7d5dc/edit
+- ERD, catalog, team process, ingestion kinds, quarantine, backfill, metadata, fetch, file ingestion, schema evolution: https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit

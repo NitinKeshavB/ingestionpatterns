@@ -2,17 +2,21 @@
 
 How a source names a Unity Catalog connection, and how the password or PEM stays in Azure Key Vault.
 
-`generate framework_spec_examples/connections` loads `sources/sftp_demo` and `sources/jdbc_demo`. A source under `ingestion/` that omits `fetch` still reads the raw volume. `fetch.connector` may be `sftp`, `sharepoint`, `sql_server`, `azure_sql`, `postgresql`, `mysql`, `oracle`, `jdbc`, or `db2`.
+`generate framework_spec_examples/connections` loads every folder under `sources/`. Each field in those files is commented with what it is and which values it allows. A source under `ingestion/` that omits `fetch` still reads the raw volume.
 
 | You have | Copy |
 | --- | --- |
 | Files already in the raw volume | [ingestion/sources/billing](../ingestion/sources/billing/source.yaml) or [policies](../ingestion/sources/policies/source.yaml). No `fetch`. |
-| SFTP, files copied into that volume, then bronze | [sftp/source.yaml](sftp/source.yaml) |
-| SharePoint, files copied into that volume, then bronze | [sharepoint/source.yaml](sharepoint/source.yaml) |
+| SFTP, files copied into that volume, then bronze | [sources/sftp_demo](sources/sftp_demo/source.yaml) |
+| SharePoint, files copied into that volume, then bronze | [sources/sharepoint_demo](sources/sharepoint_demo/source.yaml) |
 | Database already in a foreign catalog, straight to bronze | [ingestion/sources/claims_db](../ingestion/sources/claims_db/source.yaml) or [erp](../ingestion/sources/erp/source.yaml). No `fetch`, no volume. |
-| SQL Server, Azure SQL, PostgreSQL, MySQL, or Oracle through Lakeflow Connect, straight to bronze | [sqlserver/source.yaml](sqlserver/source.yaml). Change `connector` to `azure_sql`, `postgresql`, `mysql`, or `oracle`. |
-| DB2 through JDBC, straight to bronze | [db2/source.yaml](db2/source.yaml). The driver class and jar name are known. |
-| Any other database Lakeflow Connect does not cover, through JDBC, straight to bronze | [sources/jdbc_demo/source.yaml](sources/jdbc_demo/source.yaml). Set `connector: jdbc`, `engine`, `driver_class`, and `jar`. |
+| SQL Server through Lakeflow Connect | [sources/sqlserver_demo](sources/sqlserver_demo/source.yaml) |
+| Azure SQL through Lakeflow Connect | [sources/azure_sql_demo](sources/azure_sql_demo/source.yaml) |
+| PostgreSQL through Lakeflow Connect | [sources/postgresql_demo](sources/postgresql_demo/source.yaml) |
+| MySQL through Lakeflow Connect. No `fetch.database` | [sources/mysql_demo](sources/mysql_demo/source.yaml) |
+| Oracle through Lakeflow Connect | [sources/oracle_demo](sources/oracle_demo/source.yaml) |
+| DB2 through JDBC. The driver and jar name are known | [sources/db2_demo](sources/db2_demo/source.yaml) |
+| Any other database Lakeflow Connect does not cover, through JDBC | [sources/jdbc_demo](sources/jdbc_demo/source.yaml) |
 
 A database never lands in a volume. The source table is read into the bronze table. A volume is only for files.
 

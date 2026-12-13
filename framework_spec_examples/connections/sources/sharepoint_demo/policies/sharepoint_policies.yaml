@@ -1,0 +1,24 @@
+# The landed file is this workbook. The fetch does not turn it into a table.
+pipeline_id: sharepoint_demo_policies
+domain: insurance
+data_domain: policies
+requested_by: policies               # Must equal this folder name.
+delivery: daily
+
+data:
+  classification: confidential       # internal | confidential | highly_confidential.
+
+source:
+  raw_path: policies/                # Folder inside the volume.
+  format: excel                      # csv | delimited | text | fixed_width | json | parquet | avro | excel | yaml.
+  header_rows: 1                     # excel only. 0 | 1.
+  data_address: "'Policies'!A1"      # REQUIRED for excel. Sheet and cell where the table starts.
+
+raw_to_bronze:
+  bronze:
+    schema: sharepoint_bronze
+    table: policies
+  columns:
+    - name: policy_id
+      type: string
+      description: Policy identifier

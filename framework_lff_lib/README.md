@@ -12,7 +12,7 @@ flowchart LR
   jobs["jobs: runs · backfill · failed_files · infer_columns"] --> ledger
 ```
 
-The package is grouped by subject. `source/` reads specs and writes the job. `landing/` lists the volume and unpacks zips. `pipeline/` builds bronze. `jobs/` is backfill, parked files, inferred columns, and run history. `registry/` writes `framework_meta`. `connectors/` holds the connector families; none are registered, so `fetch` stays rejected. `curation/` maps projects; silver and gold transforms are not built there. `support/` is names, logging, and Spark type checks. `config.py`, `cli.py`, and `ingestion.py` stay at the package root.
+The package is grouped by subject. `source/` reads specs and writes the job. `landing/` lists the volume and unpacks zips. `pipeline/` builds bronze. `jobs/` is backfill, parked files, inferred columns, and run history. `registry/` writes `framework_meta`. `connectors/` is what `generate` calls for a source that sets `fetch`: SFTP and SharePoint copy files into the volume, Lakeflow Connect writes SQL Server, Azure SQL, PostgreSQL, MySQL, and Oracle straight into bronze, and JDBC, including DB2, writes bronze from a wheel task. `curation/` maps projects. Silver and gold transforms are parked. `support/` is names, logging, and Spark type checks. `config.py`, `cli.py`, and `ingestion.py` stay at the package root.
 
 Data model and view usage: [root README](../README.md#framework_meta-data-model) · [Lucid ERD](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit).
 

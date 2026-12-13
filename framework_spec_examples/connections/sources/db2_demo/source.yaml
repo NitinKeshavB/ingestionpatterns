@@ -1,0 +1,25 @@
+# DB2 through JDBC. The driver and the jar name are known, so this spec does not repeat them.
+# Driver com.ibm.db2.jcc.DB2Driver. Jar /Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar. The jar is not in git.
+# The source table is written straight into bronze. No volume. Another engine uses jdbc_demo.
+
+source_system: db2_demo
+domain: insurance
+owner: policies.owner@jll.com
+kind: database
+
+fetch:
+  connector: db2                     # REQUIRED. db2. The known JDBC engine. Do not also set driver_class or jar.
+  host: db2.example.com              # REQUIRED when url is omitted. No spaces. Not a secret.
+  port: 50000                        # REQUIRED when url is omitted. Integer 1-65535.
+  database: POLICIES                 # REQUIRED when url is omitted. Identifier. The DB2 database.
+  user: policies_reader              # REQUIRED. Login name. Letters, digits, underscore, @, dot, hyphen. Not a secret by itself.
+  # url: jdbc:db2://db2.example.com:50000/POLICIES   # Optional. When set, host, port, and database may be omitted. No password in the url.
+  watermark_column: UPDATED_AT       # REQUIRED. One column. The read uses max of this column on the bronze table.
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: db2-password         # REQUIRED. secret('aal-fdh', 'db2-password').
+
+deliveries:
+  nightly:
+    schedule: "0 0 3 * * ?"

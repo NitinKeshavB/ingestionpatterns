@@ -38,7 +38,7 @@ The library is grouped by subject under `framework_lff_lib/lakeflow_framework/`.
 | `jobs/infer_columns` | `registry.metadata`, `registry.registry`, `support.sqlnames`; `jobs.backfill` on first use | Registers the columns of a table whose spec declares none, from bronze, after a load (`source = inferred`) |
 | `source/expand` | `config`, `pipeline.load`, `pipeline.pipeline`, `pipeline.pipeline_metrics`, `pipeline.quality` | Writes out the Python and SQL one append table's pipeline builds, for review (`lakeflow-framework expand`); not deployed |
 | `source/rule_check` | `config`, `support.sqlnames` | Runs every quality rule on a SQL warehouse before deploy (`check:rules`) |
-| `curation/silver_reader` | `config`, `support.sqlnames` | Reads only what is new from a source; appends SUCCEEDED to `flow_checkpoint` after commit. Silver and gold transforms are not built here |
+| `curation/silver_reader` | `config`, `support.sqlnames` | Reads only what is new from a source; appends SUCCEEDED to `flow_checkpoint` after commit. Silver and gold transforms are parked |
 | `registry/metadata` | `config`, `pipeline.load`, `pipeline.quality`; `support.sqlnames` on first use | Registry rows (including inferred column rows), ownership-refusal payloads, DDL text (package data), and SQL lookups |
 | `registry/registry` | `support.logs`, `registry.metadata`; `support.spark_types`, `support.sqlnames` on first use | The only registry writer: definitions, ownership refusals, retirement, and DDL apply. `registry_sync` and `infer_columns` call it |
 | `jobs/load_metrics` | `registry.metadata`, `support.sqlnames` on first use | The ledger's column list, the job's registered dataflows that catch-up reads, and the older event-log SQL; the pipeline now writes its own rows (`pipeline.pipeline_metrics`) |
@@ -182,7 +182,7 @@ flowchart LR
 
 ## Data model
 
-Editable Lucidchart ([Lakeflow framework_meta](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit)) — tabs: **1. ERD**, **2. catalog (NOW)**, **3. Team process**, **4. Ingestion kinds**, **5. Quarantine**, **6. Backfill**, **7. Metadata via configs**, **8. Future Connect/SFTP/SharePoint**. Deploy vs run flow: [Deploy vs Run](https://lucid.app/lucidchart/3bfb81a4-d831-46b1-9f9f-6950ade7d5dc/edit) (tabs: Deploy, Run, What writes what, kinds, quarantine, backfill, future). Purpose of every table and view: [framework_meta_data_dictionary.html](framework_meta_data_dictionary.html) (open in a browser; use **Download HTML** for an offline copy).
+Editable Lucidchart ([Lakeflow framework_meta](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit)) — tabs: **1. ERD**, **2. catalog**, **3. Team process**, **4. Ingestion kinds**, **5. Quarantine**, **6. Backfill**, **7. Metadata via configs**, **8. Fetch**, **9. File ingestion**, **10. Quarantine and schema evolution**. Deploy vs run: [Deploy vs Run](https://lucid.app/lucidchart/3bfb81a4-d831-46b1-9f9f-6950ade7d5dc/edit) (Deploy, Run, What writes what). Purpose of every table and view: [framework_meta_data_dictionary.html](framework_meta_data_dictionary.html) (open in a browser; use **Download HTML** for an offline copy). Silver and gold transforms are parked and are not a chart.
 
 ### Every table, by owner
 

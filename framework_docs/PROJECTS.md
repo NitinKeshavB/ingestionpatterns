@@ -1,6 +1,6 @@
 # Curation: silver, gold, and data products
 
-The built structure is described in [framework_curation/README.md](../framework_curation/README.md) and the `project.yaml` contract in [README.md](README.md#projectyaml). This page records the design behind it and the part that is not built.
+The built structure is described in [framework_curation/README.md](../framework_curation/README.md) and the `project.yaml` contract in [README.md](README.md#projectyaml). This page records the design behind it. The transforms are parked.
 
 ## Model
 
@@ -33,12 +33,14 @@ A table is registered once. Two requests for the same file share one bronze tabl
 - `new-project` and the generated per-project `databricks.yml` with targets
 - `bundle:validate` and `bundle:deploy` regenerate the maps first
 
-## What is not built (final phase)
+## Parked
 
-- The transform for a silver, gold, or product table. There is no config for it yet.
+Silver and gold transforms are parked. Do not add the transform config, a pipeline, or a job. A project's `resources/` stays empty. The parked pieces are:
+
+- The transform for a silver, gold, or product table.
 - A pipeline and job generated per project from `project.yaml`.
-- The trigger. The plan is a job `table_update` trigger with `ALL_UPDATED` on the tables a table waits for. It is untested on a workspace, as is its limit on watched tables.
-- The deadline behaviour: at the deadline, `alert` or `run_stale`.
+- A job `table_update` trigger with `ALL_UPDATED` on the tables a table waits for.
+- Deadline behaviour: at the deadline, `alert` or `run_stale`.
 
 ## Scenarios the design has to cover
 

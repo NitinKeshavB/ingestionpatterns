@@ -1,0 +1,27 @@
+pipeline_id: mysql_demo_customers
+domain: finance
+data_domain: customers
+requested_by: erp
+delivery: nightly
+
+data:
+  classification: confidential
+
+source:
+  table: sales.customers             # REQUIRED. database.table. sales is the MySQL database. There is no fetch.database.
+  mode: merge                        # snapshot | merge.
+
+raw_to_bronze:
+  bronze:
+    schema: mysql_bronze
+    table: customers
+  primary_keys:
+    - customer_id
+  watermark_column: updated_at
+  columns:
+    - name: customer_id
+      type: string
+      description: Customer identifier
+    - name: updated_at
+      type: timestamp
+      description: Watermark column

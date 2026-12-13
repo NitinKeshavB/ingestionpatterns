@@ -1,24 +1,27 @@
 pipeline_id: db2_demo_policies
+domain: insurance
 data_domain: policies
 requested_by: policies
+delivery: nightly
 
 data:
   classification: confidential
 
 source:
-  table: POL.POLICY                       # REQUIRED. schema.table on DB2
-  mode: merge
+  table: POL.POLICY                  # REQUIRED. schema.table on DB2.
+  mode: merge                        # snapshot | merge. snapshot reads the whole table. merge reads rows past the watermark.
 
 raw_to_bronze:
   bronze:
-    schema: policies_bronze
+    schema: db2_bronze
     table: policies
   primary_keys:
     - policy_id
+  watermark_column: UPDATED_AT
   columns:
     - name: policy_id
       type: string
       description: Policy identifier
     - name: UPDATED_AT
       type: timestamp
-      description: Cursor column
+      description: Watermark column

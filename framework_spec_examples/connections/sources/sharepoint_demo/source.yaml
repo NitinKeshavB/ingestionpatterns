@@ -1,0 +1,24 @@
+# SharePoint. generate adds a fetch_files task and copies each file into raw_volume unchanged.
+# Create the connection in Catalog Explorer (OAuth). This file names the connection and the key, never the secret.
+
+source_system: sharepoint_demo
+domain: insurance
+owner: policies.owner@jll.com
+kind: sharepoint_files               # REQUIRED. sharepoint_files.
+
+raw_volume:
+  schema: policies_raw               # REQUIRED. Schema that holds the volume.
+  volume: landing                    # Optional default volume.
+
+fetch:
+  connector: sharepoint              # REQUIRED. sharepoint.
+  connection_name: policies_sharepoint   # REQUIRED. Identifier. The Unity Catalog connection.
+  url: https://contoso.sharepoint.com/sites/policies   # REQUIRED. https URL of the site, a folder, or one file.
+  secrets:
+    scope: aal-fdh                   # REQUIRED. The scope, even when the connection stores the OAuth secret itself.
+    keys:
+      client_secret: policies-sharepoint-secret   # Optional. Omit the key when the connection wizard stores no extra secret.
+
+deliveries:
+  daily:
+    schedule: "0 0 7 * * ?"          # REQUIRED. Quartz cron, UTC. file_arrival is refused: the job copies the files in.

@@ -52,11 +52,11 @@ Config → generate (`.build/` + `lff.manifest`) → deploy (DDL / `registry_syn
 
 | Kind | Data arrives as | Raw layer | Bronze load |
 | --- | --- | --- | --- |
-| `sftp_files`, `sharepoint_files` | Many files | A Unity Catalog volume of files as delivered | Auto Loader reads the volume into bronze |
-| `database` | Tables in PostgreSQL, Azure SQL, SQL Server, or DB2 | None. A foreign catalog exposes the database | Each table loads into bronze: `snapshot` or `merge` |
+| `sftp_files`, `sharepoint_files` | Many files | A Unity Catalog volume. With `fetch`, the job copies each file in unchanged. Without `fetch`, the files are already there | Auto Loader reads the volume into bronze |
+| `database` | Tables in SQL Server, Azure SQL, PostgreSQL, MySQL, Oracle, DB2, or another JDBC engine | None. No volume | Without `fetch`, a foreign catalog, `snapshot` or `merge`. With `fetch`, Lakeflow Connect or JDBC writes bronze directly |
 | `cloud_files` | Files on ADLS or S3 | A raw table | Auto Loader, COPY INTO, or CTAS, then bronze. Not in the MVP: validation rejects these methods |
 
-Rows that fail a quality rule go to a quarantine table, unless the rule's `on_fail` says to drop them, only warn, or fail the load ([quality rules](framework_docs/README.md#quality-rules)). A table with no rules and no `quarantine` block has no quarantine table. Getting SFTP and SharePoint files into the raw volume is not built; it is the first phase 1 item ([ROADMAP](framework_docs/ROADMAP.md)).
+Rows that fail a quality rule go to a quarantine table, unless the rule's `on_fail` says to drop them, only warn, or fail the load ([quality rules](framework_docs/README.md#quality-rules)). A table with no rules and no `quarantine` block has no quarantine table. A source with `fetch` copies SFTP or SharePoint files into the raw volume unchanged, or reads a database table straight into bronze. Without `fetch`, files are already in the volume and a database is a foreign catalog. Worked specs are in [framework_spec_examples/connections](framework_spec_examples/connections/README.md).
 
 ## Who owns what
 
@@ -85,7 +85,7 @@ The generated pipeline file is one line (`build_pipelines([...])`), because the 
 ./run.sh projects:generate
 ```
 
-`projects:generate` checks every reference against the ingestion bundle and the other projects, then writes `PROJECT_MAP.md` and `PROJECTS_INDEX.md`. Details are in [framework_curation/README.md](framework_curation/README.md). The transforms themselves are the final phase.
+`projects:generate` checks every reference against the ingestion bundle and the other projects, then writes `PROJECT_MAP.md` and `PROJECTS_INDEX.md`. Details are in [framework_curation/README.md](framework_curation/README.md). The silver and gold transforms are parked: this command checks references and rewrites maps, and it does not build a pipeline or a job.
 
 ## Prerequisites before a deploy
 

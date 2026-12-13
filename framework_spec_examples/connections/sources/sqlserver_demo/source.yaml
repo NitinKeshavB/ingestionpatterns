@@ -1,0 +1,22 @@
+# Lakeflow Connect, SQL Server. The source table is written straight into the bronze table. No volume.
+# azure_sql and postgresql use this same block. Change connector, and for mysql see mysql_demo.
+# Omit fetch and set foreign_catalog when bronze should read a foreign catalog instead.
+
+source_system: sqlserver_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database                       # REQUIRED. database.
+
+fetch:
+  connector: sql_server              # REQUIRED. sql_server | azure_sql | postgresql. mysql and oracle have their own specs.
+  connection_name: erp_sqlserver     # REQUIRED. Identifier. Unity Catalog connection. The password is secret() on that connection.
+  database: erp                      # REQUIRED except mysql. Identifier. Becomes source_catalog on the ingestion pipeline.
+  watermark_column: updated_at       # REQUIRED. One column, bumped on every insert and update. Not a list. cursor_columns is refused.
+  secrets:
+    scope: aal-fdh                   # REQUIRED. Databricks secret scope.
+    keys:
+      password: erp-sql-password     # REQUIRED. secret('aal-fdh', 'erp-sql-password'). The value stays in Key Vault.
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"          # REQUIRED. Quartz cron, UTC. A database delivery cannot use file_arrival.

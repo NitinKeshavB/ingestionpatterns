@@ -7,7 +7,7 @@ The whole path in this repository, from a spec to a registry row. A team adding 
 1. Add a table spec under `framework_ingestion/sources/<source_system>/<project>/`, or directly under `sources/<source_system>/` when no project is bringing it in. `./run.sh new-table` writes it from a template. A new source system needs its `source.yaml` first (`./run.sh new-source`).
 2. Replace every `TODO`, then run `./run.sh generate`.
 3. Open a pull request. The source system's owner reviews it, since every table in a delivery shares one pipeline.
-4. Silver, gold, or a data product: add it to a project's `project.yaml` under `framework_curation` and run `./run.sh projects:generate`.
+4. Silver, gold, and data-product transforms are parked. A project may still declare what it reads in `project.yaml` under `framework_curation`. `./run.sh projects:generate` checks those references and rewrites the maps. It does not build a pipeline or a job.
 
 CI runs `./run.sh lint:ci` (Ruff `E,F,I,B,S,UP` plus hygiene and local generate hooks), mypy on `framework_lff_lib/lakeflow_framework/`, `test:quick`, `generate:check`, and `projects:check`. See [MAINTAINERS.md](MAINTAINERS.md#pre-commit). None of them start a cluster.
 
@@ -38,11 +38,13 @@ Every framework job task writes timestamped log lines to its run's output: the a
 
 ## What a delivery job does
 
-A delivery job's main task is **refresh_pipeline**. `generate` adds another task only when a table in the delivery needs it, so a job may have just this one:
+A delivery job refreshes its pipeline, unless `fetch` is `jdbc` or `db2`, in which case the JDBC task writes bronze and there is no pipeline refresh. `generate` adds another task only when a table in the delivery needs it.
 
 | Task | Added when | What it does |
 | --- | --- | --- |
-| `refresh_pipeline` | Always | Runs one update of the delivery's pipeline. |
+| `fetch_files` | `fetch.connector` is `sftp` or `sharepoint` | Copies each source file into the raw volume, unchanged, then the refresh reads that volume. The delivery is a schedule. |
+| `fetch_jdbc` | `fetch.connector` is `jdbc` or `db2` | Reads the source table and writes bronze. This job has no `refresh_pipeline`. |
+| `refresh_pipeline` | The delivery is not a JDBC fetch | Runs one update of the delivery's pipeline. For SQL Server, Azure SQL, PostgreSQL, MySQL, and Oracle that pipeline is a Lakeflow Connect ingestion. |
 | `park_failed_files` | A file table has a `fail` rule, or `schema_evolution: fail` | Runs even when the refresh failed (`run_if: ALL_DONE`). It first writes this update's ledger rows if the event hook was cut off, then moves each blocked or drifted file to `<volume>/_failed/` (see [Blocked and parked files](#blocked-and-parked-files)). |
 | `infer_columns` | A table declares no `columns` | Registers bronze's columns in the registry after the first load, marked `source = inferred`. It never fails the job; a table already registered costs one `SELECT`. |
 | `infer_columns_refresh` | A table declares no `columns` and sets `schema_evolution: add_new_columns` | The same, after every run, so the registry follows the columns bronze gains. |
@@ -84,9 +86,11 @@ Each rule is also a warn expectation on the staging table, `NOT array_contains(_
 
 | Kind and method | Reads | Quarantine | Bronze |
 | --- | --- | --- | --- |
-| Files, `volume_files` | Auto Loader on the raw volume path, once, into a private staging streaming table. No checkpoint or `schemaLocation` is set; the pipeline owns that state. | Streaming table of failing rows | Streaming table of passing rows, or Auto CDC on the keys when `dedup: true` |
-| Database, `snapshot` | The foreign-catalog table, in batch, once, into a private staging materialized view | Materialized view of failing rows | Materialized view of passing rows |
-| Database, `merge` | The same | Materialized view of failing rows | Streaming table updated by `create_auto_cdc_from_snapshot_flow` on `primary_keys` |
+| Files, `volume_files` | Auto Loader on the raw volume path, once, into a private staging streaming table. No checkpoint or `schemaLocation` is set; the pipeline owns that state. A file `fetch` has already copied the source file into that path. | Streaming table of failing rows | Streaming table of passing rows, or Auto CDC on the keys when `dedup: true` |
+| Database, `snapshot` | The foreign-catalog table, in batch, once, into a private staging materialized view. Used when `fetch` is omitted | Materialized view of failing rows | Materialized view of passing rows |
+| Database, `merge` | The same foreign catalog | Materialized view of failing rows | Streaming table updated by `create_auto_cdc_from_snapshot_flow` on `primary_keys` |
+| Database, Lakeflow Connect | `fetch` is `sql_server`, `azure_sql`, `postgresql`, `mysql`, or `oracle`. The ingestion pipeline reads the source table into bronze. `watermark_column` is sent as `cursor_columns` | The Connect pipeline's own handling | The bronze table named on the spec |
+| Database, JDBC | `fetch` is `jdbc` or `db2`. A wheel task reads through JDBC and writes bronze. `merge` reads rows past `max(watermark_column)` on bronze. There is no Spark pipeline | The task does not write a quarantine table | Overwrite for `snapshot`. Delta MERGE for `merge` |
 | Cloud files, `autoloader` | Auto Loader once into a raw streaming table. The projection, including `_src_file_path`, `_src_file_name`, `_src_row_hash` and `_ingest_timestamp`, is applied on that read. | Streaming table, read from the raw table | Streaming table read from the valid view, or Auto CDC from that view when `dedup: true` |
 | Cloud files, `copy_into` | `COPY INTO` a raw table (`force = false`) before the pipeline | Streaming table | Streaming table |
 | Cloud files, `ctas` | `CREATE OR REPLACE TABLE` raw | Materialized view | Materialized view |

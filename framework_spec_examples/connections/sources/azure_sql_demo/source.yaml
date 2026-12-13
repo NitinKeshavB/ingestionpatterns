@@ -1,0 +1,21 @@
+# Lakeflow Connect, Azure SQL. Same fields as sqlserver_demo. Only the connector value changes.
+# The source table is written straight into bronze. No volume. The password is a Key Vault key name.
+
+source_system: azure_sql_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database
+
+fetch:
+  connector: azure_sql               # REQUIRED. azure_sql.
+  connection_name: erp_azure_sql     # REQUIRED. Identifier. Unity Catalog connection.
+  database: erp                      # REQUIRED. Identifier. The Azure SQL database. Becomes source_catalog.
+  watermark_column: updated_at       # REQUIRED. One column. cursor_columns is refused.
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: erp-azure-sql-password   # REQUIRED. secret('aal-fdh', 'erp-azure-sql-password').
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"          # Quartz cron, UTC. Not file_arrival.

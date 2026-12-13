@@ -1,0 +1,21 @@
+# Lakeflow Connect, MySQL. There is no fetch.database. The database is the schema half of source.table.
+# Rows go straight to bronze. No volume.
+
+source_system: mysql_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database
+
+fetch:
+  connector: mysql                   # REQUIRED. mysql.
+  connection_name: erp_mysql         # REQUIRED. Identifier. Unity Catalog connection.
+  # database: refused. Name the MySQL database as the schema in source.table, for example sales.customers.
+  watermark_column: updated_at       # REQUIRED. One column.
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: erp-mysql-password   # REQUIRED. secret('aal-fdh', 'erp-mysql-password').
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"

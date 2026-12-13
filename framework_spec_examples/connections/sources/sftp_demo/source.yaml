@@ -1,28 +1,29 @@
-# SFTP fetch. generate reads this and adds a fetch_files task before the bronze pipeline.
-# The password and the PEM are not in this file. The connection holds secret('<scope>', '<key>').
+# SFTP. generate adds a fetch_files task, copies each file into raw_volume unchanged, then bronze reads that volume.
+# The file that lands keeps source.format. A secret value is never written here. Name the Key Vault key.
 
-source_system: sftp_demo
-domain: finance
-owner: billing.owner@jll.com
-kind: sftp_files
+source_system: sftp_demo             # REQUIRED. Must equal this folder name.
+domain: finance                      # REQUIRED. Identifier.
+owner: billing.owner@jll.com         # REQUIRED. Email. Becomes technical_owner when a table omits it.
+kind: sftp_files                     # REQUIRED for this connector. sftp_files | sharepoint_files | database.
 
-raw_volume:
-  schema: billing_raw
-  volume: landing
+raw_volume:                          # REQUIRED for a file kind. The copy lands here.
+  schema: billing_raw                # REQUIRED. Identifier. The schema that holds the volume.
+  volume: landing                    # Optional default. A table may name its own source.volume instead.
 
 fetch:
-  connector: sftp
-  connection_name: billing_sftp
-  host: sftp.example.com
-  port: 22
-  path: /inbound/invoices
+  connector: sftp                    # REQUIRED. sftp.
+  connection_name: billing_sftp      # REQUIRED. Identifier. The Unity Catalog connection. The user is not in the URI.
+  host: sftp.example.com             # REQUIRED. No spaces. Not a secret.
+  port: 22                           # Optional. Integer 1-65535. Default 22.
+  path: /inbound/invoices            # REQUIRED. Absolute path on the server. The copy keeps each file name under this path.
   secrets:
-    scope: aal-fdh
-    keys:
-      user: billing-sftp-user
-      pem_private_key: billing-sftp-pem
-      pem_key_passphrase: billing-sftp-passphrase
+    scope: aal-fdh                   # REQUIRED. Databricks secret scope backed by Key Vault. Hyphens allowed. No spaces or quotes.
+    keys:                            # REQUIRED. Key names only. user, and pem_private_key or password.
+      user: billing-sftp-user        # REQUIRED. Login name, stored as secret('<scope>', '<key>').
+      pem_private_key: billing-sftp-pem          # PEM auth. Use this or password, not the PEM text. A value containing BEGIN is refused.
+      pem_key_passphrase: billing-sftp-passphrase # Optional. Only when the PEM has a passphrase.
+      # password: billing-sftp-password          # Password auth instead of the two PEM keys. Leave the PEM keys out.
 
 deliveries:
-  daily:
-    schedule: "0 0 6 * * ?"
+  daily:                             # Identifier. One pipeline and one job: sftp_demo_daily.
+    schedule: "0 0 6 * * ?"          # REQUIRED here. Quartz cron, UTC. file_arrival is refused: the job copies the files in.

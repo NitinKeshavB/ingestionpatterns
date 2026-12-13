@@ -100,6 +100,5 @@ When a connector or option is added (Lakeflow Connect SFTP, SharePoint, JDBC and
 ## Scope
 
 This skill covers bronze ingestion specs, which are built. Silver, gold, and data products
-are the last work of the final phase and have no config format yet; when they do, add a
-section here rather than a second skill. Cluster size is `compute` on `source.yaml`
+are parked. Do not add a transform, a pipeline, or a job for them. Cluster size is `compute` on `source.yaml`
 (omit it and the pipeline stays serverless). It is not a field of the table spec.

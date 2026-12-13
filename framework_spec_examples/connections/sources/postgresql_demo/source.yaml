@@ -1,0 +1,21 @@
+# Lakeflow Connect, PostgreSQL. Same fields as sqlserver_demo. The database name is fetch.database.
+# Rows go straight to bronze. No volume.
+
+source_system: postgresql_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database
+
+fetch:
+  connector: postgresql              # REQUIRED. postgresql.
+  connection_name: erp_postgresql    # REQUIRED. Identifier. Unity Catalog connection.
+  database: erp                      # REQUIRED. Identifier. The PostgreSQL database. Becomes source_catalog.
+  watermark_column: updated_at       # REQUIRED. One column.
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: erp-postgresql-password  # REQUIRED. secret('aal-fdh', 'erp-postgresql-password').
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"
