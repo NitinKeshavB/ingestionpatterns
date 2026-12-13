@@ -6,8 +6,8 @@ import logging
 
 import pytest
 
-from lakeflow_framework.logs import job_logging, statement_summary, step
-from lakeflow_framework.registry import apply_ddl
+from lakeflow_framework.registry.registry import apply_ddl
+from lakeflow_framework.support.logs import job_logging, statement_summary, step
 
 
 @pytest.fixture(autouse=True)

@@ -11,8 +11,15 @@ import pytest
 from lakeflow_framework import ConfigValidationError, build_pipeline, validate_configs
 from lakeflow_framework.cli import main
 from lakeflow_framework.config import config_from_document, email_notifications
-from lakeflow_framework.load import get_strategy
-from lakeflow_framework.metadata import (
+from lakeflow_framework.pipeline.load import get_strategy
+from lakeflow_framework.pipeline.pipeline import (
+    MetadataNotFound,
+    UnityMetadata,
+    assemble,
+    build_pipelines,
+)
+from lakeflow_framework.pipeline.quality import compile_rules
+from lakeflow_framework.registry.metadata import (
     LEDGER_COLUMNS,
     OBJECT_COLUMNS,
     SCD_COLUMNS,
@@ -26,9 +33,7 @@ from lakeflow_framework.metadata import (
     step_keys_sql,
     step_payload,
 )
-from lakeflow_framework.pipeline import MetadataNotFound, UnityMetadata, assemble, build_pipelines
-from lakeflow_framework.quality import compile_rules
-from lakeflow_framework.registry import (
+from lakeflow_framework.registry.registry import (
     _cast,
     append_definitions,
     apply_ddl,
@@ -36,7 +41,11 @@ from lakeflow_framework.registry import (
 
 INGESTION = Path(__file__).resolve().parents[1] / "framework_ingestion"
 EXAMPLES = (
-    Path(__file__).resolve().parents[1] / "framework_examples" / "consumer" / "configs" / "bronze"
+    Path(__file__).resolve().parents[1]
+    / "framework_spec_examples"
+    / "consumer"
+    / "configs"
+    / "bronze"
 )
 
 
@@ -185,7 +194,7 @@ def test_one_domain_holds_many_projects_and_jobs_mail_their_owners():
     assert notes["on_success"] == ["billing.owner@jll.com"]
     job = (
         Path(__file__).resolve().parents[1]
-        / "framework_examples"
+        / "framework_spec_examples"
         / "consumer"
         / "resources"
         / "finance_ingest.job.yml"
@@ -283,7 +292,7 @@ def test_dedup_needs_a_declared_type_to_sequence_on():
 
 
 def test_the_valid_view_casts_the_sequence_column_for_auto_cdc():
-    from lakeflow_framework.pipeline import _typed_sequence
+    from lakeflow_framework.pipeline.pipeline import _typed_sequence
 
     class Frame:
         columns = ["invoice_id", "updated_at", "_source_file"]
@@ -413,7 +422,7 @@ def test_rule_compilation_treats_null_as_failure():
 
 
 def test_rule_expressions_are_constrained_to_columns_and_approved_functions():
-    from lakeflow_framework.quality import assert_safe_rule_expression
+    from lakeflow_framework.pipeline.quality import assert_safe_rule_expression
 
     errors: list[str] = []
     assert_safe_rule_expression(
@@ -534,9 +543,11 @@ def test_one_line_pipeline_file_uses_the_running_session(monkeypatch: pytest.Mon
         def get_pipeline(self, pipeline_id):
             return _billing()
 
-    monkeypatch.setattr("lakeflow_framework.pipeline._cluster_session", lambda: spark)
-    monkeypatch.setattr("lakeflow_framework.pipeline._cluster_pipelines", lambda: pipelines)
-    monkeypatch.setattr("lakeflow_framework.pipeline.UnityMetadata", Registry)
+    monkeypatch.setattr("lakeflow_framework.pipeline.pipeline._cluster_session", lambda: spark)
+    monkeypatch.setattr(
+        "lakeflow_framework.pipeline.pipeline._cluster_pipelines", lambda: pipelines
+    )
+    monkeypatch.setattr("lakeflow_framework.pipeline.pipeline.UnityMetadata", Registry)
     build_pipeline("billing_invoices")
     assert pipelines.names
     assert pipelines.cdc[0]["keys"] == ["invoice_id"]
@@ -896,8 +907,8 @@ def test_repeated_definition_is_inserted_once(monkeypatch: pytest.MonkeyPatch):
         inserted.append(rows)
         return len(rows)
 
-    monkeypatch.setattr("lakeflow_framework.registry._scd2_merge", fake_merge)
-    monkeypatch.setattr("lakeflow_framework.registry._merge_current", lambda *a, **k: None)
+    monkeypatch.setattr("lakeflow_framework.registry.registry._scd2_merge", fake_merge)
+    monkeypatch.setattr("lakeflow_framework.registry.registry._merge_current", lambda *a, **k: None)
     row = {
         "asset_id": "e" * 64,
         "object_kind": "pipeline",
@@ -947,7 +958,7 @@ def _owned_row(**changes):
 
 
 def test_asset_id_survives_a_pipeline_id_rename():
-    from lakeflow_framework.metadata import pipeline_stable_key
+    from lakeflow_framework.registry.metadata import pipeline_stable_key
 
     original = config_from_document(_billing())
     renamed = config_from_document(_billing(pipeline_id="billing_invoice_v2"))
@@ -993,7 +1004,7 @@ def test_a_name_held_by_another_owner_is_refused_and_the_same_owner_may_update()
 
 
 def test_owner_lookup_joins_staged_names_and_rejects_unsafe_ones():
-    from lakeflow_framework.metadata import require_safe_names
+    from lakeflow_framework.registry.metadata import require_safe_names
 
     sql = owners_sql("framework_dev")
     assert "framework_dev.framework_meta.v_asset_registry_current c" in sql
@@ -1048,8 +1059,8 @@ def test_collector_records_a_failed_check_instead_of_writing_another_owners_tabl
     def fake_merge(_spark, table, rows):
         return fake_insert(_spark, table, rows, None)
 
-    monkeypatch.setattr("lakeflow_framework.registry._insert", fake_insert)
-    monkeypatch.setattr("lakeflow_framework.registry._scd2_merge", fake_merge)
+    monkeypatch.setattr("lakeflow_framework.registry.registry._insert", fake_insert)
+    monkeypatch.setattr("lakeflow_framework.registry.registry._scd2_merge", fake_merge)
     taken = _owned_row(owner="erp", content_hash="d" * 64)
     fine = _owned_row(
         full_name="framework_dev.erp_bronze.orders", owner="erp", content_hash="e" * 64
@@ -1169,7 +1180,7 @@ def test_refusal_lookup_dedupes_by_content_hash():
 
 
 def test_one_merge_closes_the_changed_version_and_inserts_the_new_one():
-    from lakeflow_framework.registry import scd2_merge_sql
+    from lakeflow_framework.registry.registry import scd2_merge_sql
 
     sql = scd2_merge_sql("c.framework_meta.asset_registry", "SELECT * FROM staged")
     assert sql.startswith("MERGE INTO c.framework_meta.asset_registry t")
@@ -1185,7 +1196,7 @@ def test_one_merge_closes_the_changed_version_and_inserts_the_new_one():
 
 
 def test_a_removed_definition_gets_a_deletion_version_and_leaves_asset_registry_current():
-    from lakeflow_framework.registry import retire_definitions, retire_statements
+    from lakeflow_framework.registry.registry import retire_definitions, retire_statements
 
     close, delete = retire_statements("c", "_deployed", "source_system", ["billing"])
     assert "LEFT ANTI JOIN _deployed d" in close
@@ -1249,7 +1260,7 @@ def test_definitions_written_from_python_parse_config_to_variant():
         def sql(self, statement):
             statements.append(statement)
 
-    from lakeflow_framework.registry import OBJECT_DERIVED, _merge_current, _scd2_merge
+    from lakeflow_framework.registry.registry import OBJECT_DERIVED, _merge_current, _scd2_merge
 
     row = _owned_row()
     _scd2_merge(Spark(), "t", [row])

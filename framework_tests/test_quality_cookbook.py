@@ -11,7 +11,7 @@ import re
 
 import pytest
 
-from lakeflow_framework.quality import assert_safe_rule_expression
+from lakeflow_framework.pipeline.quality import assert_safe_rule_expression
 
 
 def case(name, expr, good, bad, types=None, pattern=None):

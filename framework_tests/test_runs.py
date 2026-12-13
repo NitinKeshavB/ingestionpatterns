@@ -7,7 +7,7 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from lakeflow_framework.runs import (
+from lakeflow_framework.jobs.runs import (
     PIPELINE_UPDATE_COLUMNS,
     event_log_jobs,
     framework_jobs,

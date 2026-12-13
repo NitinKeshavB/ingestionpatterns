@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from lakeflow_framework.load_catchup import catch_up_loads
-from lakeflow_framework.load_metrics import LEDGER_COLUMNS
+from lakeflow_framework.jobs.load_catchup import catch_up_loads
+from lakeflow_framework.jobs.load_metrics import LEDGER_COLUMNS
 from test_pipeline_metrics import BRONZE, QUARANTINE, loaded
 
 UPDATE_ID = "0f8fad5b-d9cb-469f-a165-70867728950e"

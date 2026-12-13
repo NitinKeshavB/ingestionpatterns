@@ -1,8 +1,8 @@
 """Public facade. Consumers import these names and nothing else."""
 
 from lakeflow_framework.config import ConfigValidationError, PipelineConfig, validate_configs
-from lakeflow_framework.load import get_strategy
-from lakeflow_framework.pipeline import MetadataNotFound, build_pipeline, build_pipelines
+from lakeflow_framework.pipeline.load import get_strategy
+from lakeflow_framework.pipeline.pipeline import MetadataNotFound, build_pipeline, build_pipelines
 
 __all__ = [
     "ConfigValidationError",

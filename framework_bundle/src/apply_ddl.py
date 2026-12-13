@@ -5,8 +5,8 @@ from pathlib import Path
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.logs import job_logging, step
-from lakeflow_framework.registry import apply_ddl
+from lakeflow_framework.registry.registry import apply_ddl
+from lakeflow_framework.support.logs import job_logging, step
 
 
 def main() -> None:

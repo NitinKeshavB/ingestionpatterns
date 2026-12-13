@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from lakeflow_framework.cli import main
-from lakeflow_framework.expand import ExpandError, expand
+from lakeflow_framework.source.expand import ExpandError, expand
 from test_sources import DATABASE_SOURCE, FILE_SOURCE, _config, _database_spec, _volume_spec
 
 

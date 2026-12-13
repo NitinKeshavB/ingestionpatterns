@@ -48,4 +48,4 @@ repos:
         entry: ./run.sh projects:check
         language: system
         pass_filenames: false
-        files: ^(framework_curation/|framework_examples/ingestion/|framework_lff_lib/)
+        files: ^(framework_curation/|framework_spec_examples/ingestion/|framework_lff_lib/)

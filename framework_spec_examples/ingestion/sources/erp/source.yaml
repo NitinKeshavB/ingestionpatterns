@@ -1,0 +1,21 @@
+source_system: erp  # REQUIRED. Must equal the folder name
+domain: finance  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+owner: erp.owner@jll.com  # REQUIRED. Email. The default technical_owner of every table
+kind: database  # REQUIRED. sftp_files | sharepoint_files | database. cloud_files is frozen
+# compute: optional. Omit it and the pipeline stays serverless. A delivery's compute overrides this.
+#   mode: serverless                 # serverless (default) | classic
+#   node_type_id: Standard_D4ds_v5   # REQUIRED when mode is classic
+#   min_workers: 1                   # optional. Default 1. Integer from 1 to 100
+#   max_workers: 4                   # optional. Default 4. Must be >= min_workers
+#   photon: true                     # optional. Default true. Classic pipeline only
+# performance_target: PERFORMANCE_OPTIMIZED  # optional. STANDARD | PERFORMANCE_OPTIMIZED. The job, not the pipeline
+# run_as: <service principal id>     # optional. The job and the pipeline run as this identity
+
+# The catalog that exposes the database (Lakehouse Federation).
+foreign_catalog: erp_federated  # REQUIRED for database. The federated catalog the bronze load reads
+engine: sql_server  # one of postgresql, azure_sql, sql_server, db2
+
+# A database delivery runs on a schedule. Every table in it loads in the same run.
+deliveries:  # REQUIRED. At least one. Each delivery is one pipeline and one job
+  nightly:  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+    schedule: "0 0 2 * * ?"  # Quartz cron, UTC. A delivery has exactly one of schedule or trigger

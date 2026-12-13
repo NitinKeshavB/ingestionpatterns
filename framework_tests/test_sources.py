@@ -10,8 +10,8 @@ import yaml
 
 from lakeflow_framework import ConfigValidationError, build_pipeline, validate_configs
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.metadata import object_rows
-from lakeflow_framework.pipeline import assemble
+from lakeflow_framework.pipeline.pipeline import assemble
+from lakeflow_framework.registry.metadata import object_rows
 
 COMMON = """\
 domain: finance
@@ -239,7 +239,7 @@ def _staged_select(spark) -> tuple[str, ...]:
 
 
 def test_every_file_row_is_stamped_with_the_audit_columns(tmp_path: Path) -> None:
-    from lakeflow_framework.pipeline import batch_id
+    from lakeflow_framework.pipeline.pipeline import batch_id
 
     _config_, spark, _pipelines = _build(tmp_path, _volume_spec())
     read = next(s for s in spark.readStream.selects if "current_timestamp()" in " ".join(s))
@@ -259,7 +259,7 @@ def test_every_file_row_is_stamped_with_the_audit_columns(tmp_path: Path) -> Non
 def test_the_batch_id_is_one_value_for_the_whole_run() -> None:
     import uuid
 
-    from lakeflow_framework.pipeline import batch_id
+    from lakeflow_framework.pipeline.pipeline import batch_id
 
     assert batch_id() == batch_id()
     assert str(uuid.UUID(batch_id())) == batch_id()
@@ -385,7 +385,7 @@ def test_table_descriptions_are_captured_and_become_the_table_comment(tmp_path: 
 
 
 def test_a_missing_description_is_a_warning_and_never_an_error(tmp_path: Path) -> None:
-    from lakeflow_framework.sources import SourceSystem, SourceTable, description_warnings
+    from lakeflow_framework.source.sources import SourceSystem, SourceTable, description_warnings
 
     def system(config) -> SourceSystem:
         table = SourceTable(config, Path("sources/files/things.yaml"), "daily", "reporting")
@@ -675,7 +675,7 @@ def test_a_cron_that_cannot_be_worked_out_has_no_interval(cron: str) -> None:
 
 
 def test_a_wait_that_fills_the_gap_between_runs_is_flagged_when_jobs_are_generated() -> None:
-    from lakeflow_framework.sources import schedule_warnings
+    from lakeflow_framework.source.sources import schedule_warnings
 
     # every 2h with a 2h wait: the next run would start while this one is still polling
     (advice,) = schedule_warnings([_polling_system("0 0 0/2 * * ?", 120)])

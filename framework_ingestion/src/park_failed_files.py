@@ -14,8 +14,8 @@ import logging
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.failed_files import park_failed_files
-from lakeflow_framework.load_catchup import catch_up_loads
+from lakeflow_framework.jobs.failed_files import park_failed_files
+from lakeflow_framework.jobs.load_catchup import catch_up_loads
 
 log = logging.getLogger("park_failed_files")
 

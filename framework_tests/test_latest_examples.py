@@ -1,4 +1,4 @@
-"""framework_examples/latest_examples: one valid spec for each way a file can arrive."""
+"""framework_spec_examples/latest_examples: one valid spec for each way a file can arrive."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import pytest
 from lakeflow_framework.config import validate_configs
 from lakeflow_framework.ingestion import BUILD_DIR, generate
 
-EXAMPLES = Path(__file__).resolve().parents[1] / "framework_examples" / "latest_examples"
+EXAMPLES = Path(__file__).resolve().parents[1] / "framework_spec_examples" / "latest_examples"
 SPECS = EXAMPLES / "sources" / "latest" / "finance"
 
 

@@ -1,6 +1,6 @@
 target-version = "py311"
 line-length = 100
-src = ["framework_lff_lib", "framework_tests", "framework_examples", "framework_bundle"]
+src = ["framework_lff_lib", "framework_tests", "framework_spec_examples", "framework_bundle"]
 extend-exclude = ["venv", ".venv", "dist"]
 
 [lint]
@@ -19,4 +19,4 @@ ignore = [
 
 [lint.per-file-ignores]
 "framework_tests/**" = ["S"]
-"framework_examples/**" = ["S"]
+"framework_spec_examples/**" = ["S"]

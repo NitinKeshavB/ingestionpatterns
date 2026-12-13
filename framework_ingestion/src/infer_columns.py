@@ -13,7 +13,7 @@ import logging
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.infer_columns import infer_columns
+from lakeflow_framework.jobs.infer_columns import infer_columns
 
 log = logging.getLogger("infer_columns")
 

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from lakeflow_framework.metadata import ddl_statements
+from lakeflow_framework.registry.metadata import ddl_statements
 
 BUNDLE = Path(__file__).resolve().parents[1] / "framework_bundle"
 

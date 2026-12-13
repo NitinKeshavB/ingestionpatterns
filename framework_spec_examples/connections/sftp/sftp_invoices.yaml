@@ -1,0 +1,25 @@
+# Bronze still describes the file. The fetch only fills the volume.
+pipeline_id: sftp_demo_invoices
+data_domain: invoices
+requested_by: billing
+
+data:
+  classification: confidential
+
+source:
+  raw_path: invoices/
+  format: csv
+  delimiter: ","
+  header: true
+
+raw_to_bronze:
+  bronze:
+    schema: billing_bronze
+    table: invoices
+  columns:
+    - name: invoice_id
+      type: string
+      description: Invoice identifier
+    - name: amount
+      type: decimal(18,2)
+      description: Invoice amount

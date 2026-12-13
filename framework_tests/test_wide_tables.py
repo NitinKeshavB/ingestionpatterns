@@ -12,7 +12,11 @@ from pathlib import Path
 
 import pytest
 
-from lakeflow_framework.pipeline import AUDIT_COLUMN_ROOM, DELTA_STATS_COLUMNS, _table_options
+from lakeflow_framework.pipeline.pipeline import (
+    AUDIT_COLUMN_ROOM,
+    DELTA_STATS_COLUMNS,
+    _table_options,
+)
 from test_all_formats import _spec
 from test_sources import FILE_SOURCE, _config
 

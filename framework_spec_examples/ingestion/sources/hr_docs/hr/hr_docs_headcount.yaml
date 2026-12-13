@@ -1,0 +1,38 @@
+pipeline_id: hr_docs_headcount  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: people  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+data_domain: headcount  # REQUIRED. Identifier
+team: hr_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: hr.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+job_name: hr_docs_daily  # optional. Defaults to <source_system>_<delivery>
+delivery: daily  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
+requested_by: hr  # optional. Who asked for the table. Equals the project folder when the spec is in one
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_basic
+
+# The files for this table, in the source system's raw volume.
+source:  # REQUIRED. Where the rows come from and how they are read
+  raw_path: headcount/  # folder inside the volume. Required with acknowledge or zip. Omitted: the volume itself
+  format: excel  # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+  header_rows: 1  # REQUIRED for excel. 0 | 1
+  data_address: "'Sheet1'!A1"  # REQUIRED for excel. Sheet and first cell, for example 'Sheet1'!A1
+  # optional, not set here:
+  #   quote, escape, escape_any: refused. parquet, avro, and excel already hold the value
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: hr_docs_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: headcount  # optional. Bronze table. Default is the pipeline_id
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: employee_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Employee identifier  # optional. Column comment
+    - name: department  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Department name  # optional. Column comment
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: hr_docs_quarantine  # quarantine schema. Default <source>_quarantine

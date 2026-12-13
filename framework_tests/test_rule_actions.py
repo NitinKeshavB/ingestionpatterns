@@ -8,14 +8,14 @@ import pytest
 
 from lakeflow_framework import ConfigValidationError, build_pipeline
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.metadata import object_rows
-from lakeflow_framework.quality import (
+from lakeflow_framework.pipeline.quality import (
     compile_rules,
     expectations,
     fail_expectations,
     quarantine_where,
     valid_where,
 )
+from lakeflow_framework.registry.metadata import object_rows
 from test_sources import FILE_SOURCE, _config, _Pipelines, _Spark, _volume_spec
 
 RULES = (
@@ -195,7 +195,7 @@ def test_a_table_with_no_fail_rule_gets_none_of_these_datasets(tmp_path: Path) -
 def test_a_table_that_drops_rows_gets_the_per_file_dataset_and_nothing_else(
     tmp_path: Path,
 ) -> None:
-    from lakeflow_framework.pipeline import assemble, has_blocking, has_file_counts
+    from lakeflow_framework.pipeline.pipeline import assemble, has_blocking, has_file_counts
 
     for text in (spec(rule_level="drop"), spec(table_level="drop")):
         config, _spark, pipelines = build(tmp_path, text)
@@ -212,7 +212,7 @@ def test_a_table_that_drops_rows_gets_the_per_file_dataset_and_nothing_else(
 
 
 def test_a_table_that_only_quarantines_gets_no_per_file_dataset(tmp_path: Path) -> None:
-    from lakeflow_framework.pipeline import has_file_counts
+    from lakeflow_framework.pipeline.pipeline import has_file_counts
 
     config, _spark, pipelines = build(tmp_path, spec(rule_level="quarantine"))
     assert not has_file_counts(config)
@@ -224,7 +224,7 @@ def test_a_table_with_a_warn_rule_gets_the_per_file_dataset_to_flag_the_rows_it_
 ) -> None:
     # A row a warn rule kept is in bronze, which does not say it broke the rule. Only the staged
     # rows do, so the file's ledger row can show WARNING.
-    from lakeflow_framework.pipeline import has_file_counts
+    from lakeflow_framework.pipeline.pipeline import has_file_counts
 
     for text in (spec(rule_level="warn"), spec(table_level="warn")):
         config, _spark, pipelines = build(tmp_path, text)
@@ -233,7 +233,7 @@ def test_a_table_with_a_warn_rule_gets_the_per_file_dataset_to_flag_the_rows_it_
 
 
 def test_a_rule_switched_off_does_not_make_a_table_a_dropping_one(tmp_path: Path) -> None:
-    from lakeflow_framework.pipeline import has_file_counts
+    from lakeflow_framework.pipeline.pipeline import has_file_counts
 
     text = _volume_spec(
         extra=(
@@ -275,7 +275,7 @@ def test_a_database_table_has_no_files_so_fail_still_fails_the_run(tmp_path: Pat
 
 
 def test_the_result_of_a_row_is_decided_once_and_stored_with_it(tmp_path: Path) -> None:
-    from lakeflow_framework.quality import result_sql
+    from lakeflow_framework.pipeline.quality import result_sql
 
     text = _volume_spec(
         extra=(
@@ -313,7 +313,7 @@ def test_the_registry_records_each_rules_action(tmp_path: Path) -> None:
 
 
 def test_a_new_column_never_blocks_a_file_even_on_a_table_set_to_fail(tmp_path: Path) -> None:
-    from lakeflow_framework.quality import blocking_rules
+    from lakeflow_framework.pipeline.quality import blocking_rules
 
     config = _config(tmp_path, FILE_SOURCE, "a.yaml", spec(table_level="fail"))
     actions = {r.name: r.action for r in compile_rules(config) if r.origin == "schema"}
@@ -324,14 +324,14 @@ def test_a_new_column_never_blocks_a_file_even_on_a_table_set_to_fail(tmp_path: 
 
 
 def test_the_two_schema_checks_split_the_rescued_keys_by_the_columns_the_data_has() -> None:
-    from lakeflow_framework.quality import schema_expressions, with_columns
+    from lakeflow_framework.pipeline.quality import schema_expressions, with_columns
 
     conforms, no_new = schema_expressions(["ride_id", "Started_At"])
     assert "array_intersect" in conforms and "array('ride_id', 'started_at')" in conforms
     assert "array_except" in no_new and "array('_file_path')" in no_new  # the file's own path
     assert "array('ride_id', 'started_at')" in no_new
     both = {"schema_conformance": "x", "new_columns": "y", "other": "z"}
-    from lakeflow_framework.quality import CompiledRule
+    from lakeflow_framework.pipeline.quality import CompiledRule
 
     rules = [CompiledRule(name, expression, "schema") for name, expression in both.items()]
     swapped = {r.name: r.expression for r in with_columns(rules, ["a", "b"])}
@@ -340,7 +340,7 @@ def test_the_two_schema_checks_split_the_rescued_keys_by_the_columns_the_data_ha
 
 
 def test_a_column_name_with_a_quote_cannot_break_the_check() -> None:
-    from lakeflow_framework.quality import schema_expressions
+    from lakeflow_framework.pipeline.quality import schema_expressions
 
     conforms, _ = schema_expressions(["o'brien"])
     assert "'o''brien'" in conforms

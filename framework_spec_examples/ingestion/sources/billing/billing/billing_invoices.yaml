@@ -1,0 +1,60 @@
+pipeline_id: billing_invoices  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: finance  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+data_domain: invoices  # REQUIRED. Identifier
+team: billing_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: billing.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+job_name: billing_daily  # optional. Defaults to <source_system>_<delivery>
+delivery: daily  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
+requested_by: billing  # optional. Who asked for the table. Equals the project folder when the spec is in one
+
+notify:  # optional. Emails for this table. on_failure and on_success are address lists
+  on_failure:  # optional. Emails when the load fails
+    - billing.owner@jll.com
+  on_success:  # optional. Emails when the load succeeds
+    - billing.owner@jll.com
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_finance
+    - pii_personal
+
+# The files for this table, in the source system's raw volume.
+source:  # REQUIRED. Where the rows come from and how they are read
+  raw_path: invoices/  # folder inside the volume. Required with acknowledge or zip. Omitted: the volume itself
+  format: csv  # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+  delimiter: ","  # REQUIRED for csv and delimited. At most 3 characters, no quote
+  header: true  # optional. true (default) | false
+  # optional, not set here:
+  #   quote: " | ' | none | double | single. Omit and the reader keeps its default
+  #   escape: one character, or none ("" or '' writes the quote twice)
+  #   escape_any: true | false (default false). That character escapes the next character
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: billing_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: invoices  # optional. Bronze table. Default is the pipeline_id
+  dedup: true  # optional. true keeps the latest row per primary key inside the batch
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - invoice_id
+  watermark_column: updated_at  # REQUIRED for scd1 and scd2. Moves forward on every change
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: invoice_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Invoice identifier from the billing system  # optional. Column comment
+    - name: amount  # REQUIRED. Column name
+      type: decimal(18,2)  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Invoice amount in the source currency  # optional. Column comment
+      pii:  # optional. Sensitivity tags for this column
+        - pii_finance
+    - name: updated_at  # REQUIRED. Column name
+      type: timestamp  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: When the source system last updated the invoice  # optional. Column comment
+  rules:  # optional list. Each: name required, expression required (true means a good row), on_fail, enabled
+    - name: amount_non_negative  # REQUIRED. Rule name, unique in the table
+      expression: amount >= 0  # REQUIRED. SQL that is true for a good row. Null counts as a failure
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: billing_quarantine  # quarantine schema. Default <source>_quarantine
+  classification: highly_confidential  # optional. Classification of the quarantine table

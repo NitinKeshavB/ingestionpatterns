@@ -1,0 +1,24 @@
+pipeline_id: db2_demo_policies
+data_domain: policies
+requested_by: policies
+
+data:
+  classification: confidential
+
+source:
+  table: POL.POLICY                       # REQUIRED. schema.table on DB2
+  mode: merge
+
+raw_to_bronze:
+  bronze:
+    schema: policies_bronze
+    table: policies
+  primary_keys:
+    - policy_id
+  columns:
+    - name: policy_id
+      type: string
+      description: Policy identifier
+    - name: UPDATED_AT
+      type: timestamp
+      description: Cursor column

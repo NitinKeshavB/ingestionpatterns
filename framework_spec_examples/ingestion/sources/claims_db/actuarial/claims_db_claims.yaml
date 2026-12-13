@@ -1,0 +1,39 @@
+pipeline_id: claims_db_claims  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: claims  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+data_domain: claims  # REQUIRED. Identifier
+team: actuarial  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: claims.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+job_name: claims_db_nightly  # optional. Defaults to <source_system>_<delivery>
+delivery: nightly  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
+requested_by: actuarial  # optional. Who asked for the table. Equals the project folder when the spec is in one
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_basic
+
+# merge keeps bronze in step with the source on primary_keys.
+source:  # REQUIRED. Where the rows come from and how they are read
+  table: dbo.claims  # REQUIRED for database. The source table to read
+  mode: merge  # REQUIRED for database. snapshot (full read) | merge (apply changes)
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: claims_db_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: claims  # optional. Bronze table. Default is the pipeline_id
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - claim_id
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: claim_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Claim identifier  # optional. Column comment
+    - name: status  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Claim status  # optional. Column comment
+  rules:  # optional list. Each: name required, expression required (true means a good row), on_fail, enabled
+    - name: known_status  # REQUIRED. Rule name, unique in the table
+      expression: status IN ('open', 'closed')  # REQUIRED. SQL that is true for a good row. Null counts as a failure
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: claims_db_quarantine  # quarantine schema. Default <source>_quarantine

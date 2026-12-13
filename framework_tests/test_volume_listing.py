@@ -6,9 +6,9 @@ import os
 from datetime import UTC, datetime
 from pathlib import Path
 
-from lakeflow_framework import backfill
-from lakeflow_framework.backfill import parse_selection
-from lakeflow_framework.volume_listing import list_volume_files
+from lakeflow_framework.jobs import backfill
+from lakeflow_framework.jobs.backfill import parse_selection
+from lakeflow_framework.landing.volume_listing import list_volume_files
 from test_sources import FILE_SOURCE, _config, _volume_spec
 
 

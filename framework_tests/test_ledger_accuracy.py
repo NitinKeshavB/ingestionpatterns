@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
-from lakeflow_framework.load_catchup import _batch_of
-from lakeflow_framework.pipeline_metrics import apply_arrivals, apply_files
+from lakeflow_framework.jobs.load_catchup import _batch_of
+from lakeflow_framework.pipeline.pipeline_metrics import apply_arrivals, apply_files
 
 PATH = "/Volumes/c/s/v/t/20261103/a.csv"
 
@@ -116,7 +116,7 @@ def test_a_run_that_read_nothing_is_still_judged_as_before() -> None:
 def test_the_three_lookups_of_the_arrivals_check_are_asked_together(monkeypatch) -> None:
     import threading
 
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
 
     together = threading.Barrier(3, timeout=5)  # fails the test if they are asked one by one
 
@@ -145,7 +145,7 @@ def test_the_recorders_lookups_are_asked_together_and_the_row_is_still_written(
 ) -> None:
     import threading
 
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
     from test_pipeline_metrics import _Spark as Warehouse
     from test_pipeline_metrics import loaded, recorder, run
 
@@ -170,7 +170,7 @@ def test_the_recorders_lookups_are_asked_together_and_the_row_is_still_written(
 def test_a_row_the_update_already_recorded_is_not_written_again_even_with_lookups_in_flight(
     monkeypatch,
 ) -> None:
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
     from test_pipeline_metrics import _Spark as Warehouse
     from test_pipeline_metrics import loaded, recorder, run
 
@@ -205,7 +205,7 @@ class _Tables:
 
 
 def test_a_file_read_by_an_update_with_no_ledger_row_is_not_called_empty() -> None:
-    from lakeflow_framework.pipeline_metrics import read_arrivals
+    from lakeflow_framework.pipeline.pipeline_metrics import read_arrivals
 
     seven, eight = "Tax_testing_schema_evol_7.csv", "Tax_testing_schema_evol_8.csv"
     row = {
@@ -236,7 +236,7 @@ def test_a_file_read_by_an_update_with_no_ledger_row_is_not_called_empty() -> No
 
 
 def test_a_file_nobody_read_is_still_called_empty_and_costs_no_lookup_when_all_are_known() -> None:
-    from lakeflow_framework.pipeline_metrics import read_arrivals
+    from lakeflow_framework.pipeline.pipeline_metrics import read_arrivals
 
     row = {"target_table": "c.b.t", "_expect_file": True, "_path": "/x/"}
     inputs = ([_arrived("zero.csv")], set())
@@ -265,7 +265,7 @@ def test_an_arrival_another_update_read_does_not_become_no_file_arrived() -> Non
 
 
 def test_the_checks_on_rows_a_backfill_just_wrote_only_look_at_recent_files() -> None:
-    from lakeflow_framework import backfill
+    from lakeflow_framework.jobs import backfill
 
     class Spark:
         def __init__(self) -> None:
@@ -289,7 +289,7 @@ def test_the_checks_on_rows_a_backfill_just_wrote_only_look_at_recent_files() ->
 
 
 def test_a_row_with_nothing_rescued_adds_nothing_to_the_rescued_keys_of_its_file() -> None:
-    from lakeflow_framework.pipeline import _rescued_keys
+    from lakeflow_framework.pipeline.pipeline import _rescued_keys
 
     sql = _rescued_keys("_rescued_data")
     # collect_list leaves out a NULL: a 100,000-row file builds a list of its rescued rows only
@@ -297,7 +297,7 @@ def test_a_row_with_nothing_rescued_adds_nothing_to_the_rescued_keys_of_its_file
 
 
 def test_a_replay_asks_nothing_about_a_row_the_ledger_already_has(monkeypatch) -> None:
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
     from test_pipeline_metrics import _Spark as Warehouse
     from test_pipeline_metrics import loaded, recorder, run
 
@@ -315,7 +315,7 @@ def test_a_replay_asks_nothing_about_a_row_the_ledger_already_has(monkeypatch) -
 
 
 def test_rows_kept_because_their_rules_only_warn_are_named_by_rule() -> None:
-    from lakeflow_framework.pipeline_metrics import warning_text
+    from lakeflow_framework.pipeline.pipeline_metrics import warning_text
 
     item = {
         "status": "WARNING",
@@ -329,7 +329,7 @@ def test_rows_kept_because_their_rules_only_warn_are_named_by_rule() -> None:
 
 
 def test_rows_that_broke_a_rule_and_carry_a_new_column_say_both() -> None:
-    from lakeflow_framework.pipeline_metrics import warning_text
+    from lakeflow_framework.pipeline.pipeline_metrics import warning_text
 
     item = {
         "status": "WARNING",
@@ -343,7 +343,7 @@ def test_rows_that_broke_a_rule_and_carry_a_new_column_say_both() -> None:
 
 
 def test_a_value_that_did_not_fit_is_said_after_the_rules() -> None:
-    from lakeflow_framework.pipeline_metrics import warning_text
+    from lakeflow_framework.pipeline.pipeline_metrics import warning_text
 
     item = {
         "status": "WARNING",
@@ -356,8 +356,8 @@ def test_a_value_that_did_not_fit_is_said_after_the_rules() -> None:
 
 
 def test_a_reload_with_on_fail_warn_names_the_files_whose_bad_rows_went_into_the_table() -> None:
-    from lakeflow_framework import backfill
-    from lakeflow_framework.backfill import Result
+    from lakeflow_framework.jobs import backfill
+    from lakeflow_framework.jobs.backfill import Result
 
     result = Result("abs_tax", "rescue", on_fail="warn")
     result.files = [
@@ -384,7 +384,7 @@ def test_a_reload_with_on_fail_warn_names_the_files_whose_bad_rows_went_into_the
 
 
 def test_a_file_that_landed_after_the_run_began_is_not_claimed_missing_by_it() -> None:
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
 
     began = datetime(2026, 11, 25, 8, 36, 15, tzinfo=UTC)
     row = {
@@ -424,7 +424,7 @@ def test_a_table_with_a_warn_rule_gets_the_per_file_dataset_so_its_files_can_sho
     from dataclasses import replace
 
     from lakeflow_framework.config import QualityRule
-    from lakeflow_framework.pipeline import has_file_counts, has_warning
+    from lakeflow_framework.pipeline.pipeline import has_file_counts, has_warning
     from test_sources import FILE_SOURCE, _config, _volume_spec
 
     config = _config(tmp_path, FILE_SOURCE, "a.yaml", _volume_spec())
@@ -444,7 +444,7 @@ def test_a_table_with_a_warn_rule_gets_the_per_file_dataset_so_its_files_can_sho
 
 
 def test_a_new_column_alone_does_not_need_the_per_file_dataset(tmp_path) -> None:
-    from lakeflow_framework.pipeline import has_file_counts
+    from lakeflow_framework.pipeline.pipeline import has_file_counts
     from test_sources import FILE_SOURCE, _config, _volume_spec
 
     config = _config(tmp_path, FILE_SOURCE, "a.yaml", _volume_spec())
@@ -471,7 +471,7 @@ STREAM_TEXT = (
 
 
 def test_the_new_columns_their_types_and_the_file_are_read_from_the_stream_error() -> None:
-    from lakeflow_framework.pipeline_metrics import drift_file, drift_types, new_fields
+    from lakeflow_framework.pipeline.pipeline_metrics import drift_file, drift_types, new_fields
 
     assert new_fields(STREAM_TEXT) == ["sample_column_3", "sample_column_4"]
     assert drift_file(STREAM_TEXT) == DRIFT_PATH
@@ -485,7 +485,7 @@ def test_the_new_columns_their_types_and_the_file_are_read_from_the_stream_error
 
 
 def test_the_load_row_says_schema_drift_the_file_the_columns_with_types_and_what_to_do() -> None:
-    from lakeflow_framework.pipeline_metrics import drift_types, new_fields_reason
+    from lakeflow_framework.pipeline.pipeline_metrics import drift_types, new_fields_reason
 
     said = new_fields_reason(
         ["sample_column_3", "sample_column_4"], DRIFT_PATH, drift_types(STREAM_TEXT)
@@ -504,14 +504,14 @@ def test_the_load_row_says_schema_drift_the_file_the_columns_with_types_and_what
 
 
 def test_a_type_the_error_does_not_give_is_left_for_the_user_to_choose() -> None:
-    from lakeflow_framework.pipeline_metrics import new_fields_reason
+    from lakeflow_framework.pipeline.pipeline_metrics import new_fields_reason
 
     said = new_fields_reason(["c1"], None, {})
     assert "a file has new column(s)" in said and "- { name: c1, type: <type> }" in said
 
 
 def test_only_the_file_the_error_names_gets_a_row_and_it_says_how_to_fix_it() -> None:
-    from lakeflow_framework.pipeline_metrics import drift_types
+    from lakeflow_framework.pipeline.pipeline_metrics import drift_types
 
     row = {
         "rows_read": 0,
@@ -573,9 +573,9 @@ def test_a_read_that_failed_for_another_reason_claims_nothing_about_any_file() -
 
 
 def test_a_drifted_file_is_parked_by_the_job_like_a_blocked_one() -> None:
-    from lakeflow_framework.failed_files import DRIFT_MESSAGE as PARKED
-    from lakeflow_framework.failed_files import blocked_paths_sql
-    from lakeflow_framework.pipeline_metrics import DRIFT_MESSAGE as WRITTEN
+    from lakeflow_framework.jobs.failed_files import DRIFT_MESSAGE as PARKED
+    from lakeflow_framework.jobs.failed_files import blocked_paths_sql
+    from lakeflow_framework.pipeline.pipeline_metrics import DRIFT_MESSAGE as WRITTEN
 
     assert PARKED == WRITTEN  # the parking reads exactly what the ledger writes
     sql = blocked_paths_sql("aal_dev_fdh", "abs_tax")
@@ -586,7 +586,7 @@ def test_a_drifted_file_is_parked_by_the_job_like_a_blocked_one() -> None:
 def test_a_table_that_stops_on_drift_gets_the_park_task(tmp_path) -> None:
     from dataclasses import replace
 
-    from lakeflow_framework.pipeline import stops_on_drift
+    from lakeflow_framework.pipeline.pipeline import stops_on_drift
     from test_sources import FILE_SOURCE, _config, _volume_spec
 
     config = _config(tmp_path, FILE_SOURCE, "a.yaml", _volume_spec())
@@ -632,7 +632,7 @@ def test_the_recorder_gives_the_drift_reason_and_the_file_row_for_a_run_stopped_
 
 
 def test_a_table_skipped_because_the_update_failed_is_failed_not_skipped() -> None:
-    from lakeflow_framework.pipeline_metrics import _Flow, _status
+    from lakeflow_framework.pipeline.pipeline_metrics import _Flow, _status
 
     skipped = _Flow()
     skipped.status = "SKIPPED"
@@ -642,7 +642,7 @@ def test_a_table_skipped_because_the_update_failed_is_failed_not_skipped() -> No
 
 
 def test_the_drifted_files_rows_are_read_and_held_back_and_the_message_says_how_many() -> None:
-    from lakeflow_framework.pipeline_metrics import add_drift_file, drift_types
+    from lakeflow_framework.pipeline.pipeline_metrics import add_drift_file, drift_types
 
     row = {
         "rows_read": 0,
@@ -671,7 +671,7 @@ def test_the_drifted_files_rows_are_read_and_held_back_and_the_message_says_how_
 
 
 def test_the_pipeline_hook_leaves_a_drift_row_to_the_job_which_can_count_the_file() -> None:
-    from lakeflow_framework.pipeline_metrics import install
+    from lakeflow_framework.pipeline.pipeline_metrics import install
 
     written: list = []
 
@@ -715,7 +715,7 @@ def test_the_pipeline_hook_leaves_a_drift_row_to_the_job_which_can_count_the_fil
 
 
 def test_the_job_recording_its_own_update_keeps_it_regular(monkeypatch) -> None:
-    from lakeflow_framework import pipeline_metrics as metrics
+    from lakeflow_framework.pipeline import pipeline_metrics as metrics
     from test_pipeline_metrics import _Spark as Warehouse
     from test_pipeline_metrics import loaded, recorder, run
 
@@ -732,7 +732,11 @@ def test_the_job_recording_its_own_update_keeps_it_regular(monkeypatch) -> None:
 
 
 def test_the_load_rows_reason_says_how_many_rows_schema_drift_kept_out() -> None:
-    from lakeflow_framework.pipeline_metrics import add_drift_file, drift_types, new_fields_reason
+    from lakeflow_framework.pipeline.pipeline_metrics import (
+        add_drift_file,
+        drift_types,
+        new_fields_reason,
+    )
 
     def row(count):
         return {
@@ -769,7 +773,7 @@ NOT_FOUND = (
 
 
 def test_a_file_moved_after_auto_loader_listed_it_is_named_in_the_reason() -> None:
-    from lakeflow_framework.pipeline_metrics import missing_file, missing_file_reason
+    from lakeflow_framework.pipeline.pipeline_metrics import missing_file, missing_file_reason
 
     assert missing_file(NOT_FOUND) == GONE
     assert missing_file("other error") is None
@@ -781,7 +785,7 @@ def test_a_file_moved_after_auto_loader_listed_it_is_named_in_the_reason() -> No
 
 
 def test_auto_loader_skips_a_listed_file_that_is_no_longer_there(tmp_path) -> None:
-    from lakeflow_framework.load import get_strategy
+    from lakeflow_framework.pipeline.load import get_strategy
     from test_sources import FILE_SOURCE, _config, _volume_spec
 
     config = _config(tmp_path, FILE_SOURCE, "a.yaml", _volume_spec())

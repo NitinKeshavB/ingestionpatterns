@@ -12,9 +12,9 @@ from pathlib import Path
 
 import pytest
 
-from lakeflow_framework import zip_ingest
 from lakeflow_framework.config import ConfigValidationError, schedule_grain
-from lakeflow_framework.failed_files import read_by_pipeline
+from lakeflow_framework.jobs.failed_files import read_by_pipeline
+from lakeflow_framework.landing import zip_ingest
 from test_all_formats import _spec
 from test_sources import FILE_SOURCE, _config
 
@@ -70,7 +70,7 @@ def volume(tmp_path, monkeypatch):
     root = tmp_path / "vol"
     (root / "inbound").mkdir(parents=True)
     monkeypatch.setattr(zip_ingest, "volume_root", lambda path: root)
-    from lakeflow_framework import failed_files
+    from lakeflow_framework.jobs import failed_files
 
     real = failed_files.volume_root
     monkeypatch.setattr(
@@ -486,14 +486,14 @@ def _merges(spark) -> list[str]:
 def _staged(spark, extra: tuple[str, ...] = ()) -> dict:
     """The last row staged for a MERGE, by column name."""
 
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS
 
     columns = (*DETAIL_COLUMNS, *extra)
     return dict(zip(columns, spark.views["_lff_ledger_stage"][-1], strict=False))
 
 
 def _appended(spark) -> list[dict]:
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS
 
     columns = DETAIL_COLUMNS
     return [dict(zip(columns, row, strict=False)) for row in spark.appended]
@@ -952,7 +952,7 @@ def test_an_earlier_parked_copy_of_a_file_does_not_come_back_over_the_new_one(tm
 
 
 def test_backfill_takes_a_zip_path_outside_the_table_folder_and_skips_zip_rows_for_failed():
-    from lakeflow_framework import backfill
+    from lakeflow_framework.jobs import backfill
 
     config = _table_for_backfill()
     backfill.check_files_belong(
@@ -1905,7 +1905,7 @@ def test_a_reprocess_returns_the_zip_to_the_archive_with_everything_that_came_wi
 def _detail_rows(spark) -> list[dict]:
     """The rows written to ledger_detail, and not the load_ledger rows a refusal also writes."""
 
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS
 
     columns = DETAIL_COLUMNS
     return [
@@ -2336,7 +2336,7 @@ def test_the_load_ledger_row_of_a_refused_zip_names_the_job_run_and_every_file(t
 
     table, records = next((t, r) for t, r in spark.writes if t.endswith(".load_ledger"))
     assert table.endswith("framework_meta.load_ledger") and len(records) == 1
-    from lakeflow_framework.pipeline_metrics import LEDGER_SCHEMA
+    from lakeflow_framework.pipeline.pipeline_metrics import LEDGER_SCHEMA
 
     names = [column.split()[0] for column in LEDGER_SCHEMA.split(", ")]
     row = dict(zip(names, records[0], strict=False))
@@ -2546,7 +2546,11 @@ def test_a_file_of_another_table_is_not_described_by_a_zip_that_holds_a_file_of_
 
 
 def test_the_detail_row_the_pipeline_writes_has_the_recon_columns(tmp_path, volume):
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS, RECON_COLUMNS, file_records
+    from lakeflow_framework.pipeline.pipeline_metrics import (
+        DETAIL_COLUMNS,
+        RECON_COLUMNS,
+        file_records,
+    )
 
     config, outcome = _acknowledged_delivery(tmp_path, volume)
     item = {
@@ -2582,7 +2586,7 @@ def test_the_detail_row_the_pipeline_writes_has_the_recon_columns(tmp_path, volu
 
 
 def test_a_file_with_no_zip_has_empty_recon_columns_in_its_detail_row():
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS, file_records
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS, file_records
 
     row = {
         "update_id": "upd-1",
@@ -2666,7 +2670,7 @@ def test_the_job_run_is_stamped_on_the_pipelines_own_ledger_row_only_where_empty
 
 
 def test_who_it_runs_as_is_asked_once_and_empty_when_it_cannot_be_asked():
-    from lakeflow_framework.pipeline_metrics import effective_run_as
+    from lakeflow_framework.pipeline.pipeline_metrics import effective_run_as
 
     class Asked:
         calls = 0
@@ -2893,7 +2897,7 @@ def test_a_file_blocked_by_a_fail_rule_fails_for_the_rule_not_the_figures(tmp_pa
 
 
 def test_files_sql_adds_up_each_bucket_in_the_control_sum_column():
-    from lakeflow_framework.pipeline import files_sql
+    from lakeflow_framework.pipeline.pipeline import files_sql
 
     sql = files_sql("staged", [], sum_column="TWBTRG")
 
@@ -2912,7 +2916,7 @@ def test_files_sql_adds_up_each_bucket_in_the_control_sum_column():
 def test_a_file_with_nothing_to_add_up_has_zeros_in_the_breakdown():
     from decimal import Decimal as D
 
-    from lakeflow_framework.pipeline_metrics import breakdown_tuple, detail_value
+    from lakeflow_framework.pipeline.pipeline_metrics import breakdown_tuple, detail_value
 
     zero = D("0.000000000")
     assert breakdown_tuple(None) == (zero, zero, zero, 0)
@@ -2921,7 +2925,7 @@ def test_a_file_with_nothing_to_add_up_has_zeros_in_the_breakdown():
 
 
 def test_a_table_with_no_per_file_dataset_still_adds_up_its_sums_from_bronze_and_quarantine():
-    from lakeflow_framework.pipeline_metrics import read_files_sql
+    from lakeflow_framework.pipeline.pipeline_metrics import read_files_sql
 
     row = {
         "_file_load": True,
@@ -3046,7 +3050,7 @@ def test_the_unpack_step_tells_the_pipeline_each_files_business_date_before_it_r
 
 
 def test_a_ledger_row_with_no_business_date_takes_the_load_day():
-    from lakeflow_framework.pipeline_metrics import file_records
+    from lakeflow_framework.pipeline.pipeline_metrics import file_records
 
     started = datetime(2026, 12, 2, 8, 0, tzinfo=UTC)
     base = {
@@ -3063,7 +3067,7 @@ def test_a_ledger_row_with_no_business_date_takes_the_load_day():
     )
     (default,) = file_records([{**base, "_files": [file]}], started)
 
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS
 
     position = DETAIL_COLUMNS.index("load_business_date")
     assert kept[position].isoformat() == "2021-01-31"

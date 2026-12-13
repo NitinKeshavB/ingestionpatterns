@@ -8,8 +8,8 @@ import pytest
 
 from lakeflow_framework.cli import main
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.quality import assert_safe_rule_expression
-from lakeflow_framework.rule_check import (
+from lakeflow_framework.pipeline.quality import assert_safe_rule_expression
+from lakeflow_framework.source.rule_check import (
     RuleCheckError,
     check_rules,
     format_results,
@@ -128,7 +128,7 @@ def test_the_command_exits_non_zero_when_a_rule_is_broken(monkeypatch, capsys) -
     bundle = Path(__file__).resolve().parents[1] / "framework_ingestion"
     for refuse, expected in (((), 0), (("rlike",), 1)):
         monkeypatch.setattr(
-            "lakeflow_framework.rule_check.databricks_cli",
+            "lakeflow_framework.source.rule_check.databricks_cli",
             lambda *_a, refuse=refuse: Warehouse(refuse),
         )
         code = main(["check-rules", str(bundle), "--warehouse", "w", "--profile", "P"])

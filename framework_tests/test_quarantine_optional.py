@@ -10,15 +10,15 @@ import pytest
 
 from lakeflow_framework import build_pipeline
 from lakeflow_framework.config import ConfigValidationError, config_from_document
-from lakeflow_framework.metadata import object_rows
-from lakeflow_framework.pipeline import (
+from lakeflow_framework.pipeline.pipeline import (
     assemble,
     files_sql,
     has_dropping,
     has_file_counts,
     rescued_cast_exprs,
 )
-from lakeflow_framework.quality import compile_rules
+from lakeflow_framework.pipeline.quality import compile_rules
+from lakeflow_framework.registry.metadata import object_rows
 from test_pipeline_metrics import dataflow, recorder, run, update_state
 from test_sources import FILE_SOURCE, _config, _Pipelines, _Spark, _volume_spec
 
@@ -86,7 +86,7 @@ def test_only_a_row_auto_cdc_cannot_apply_is_dropped_and_counted_per_file(tmp_pa
 
 
 def test_schema_evolution_chooses_what_auto_loader_does_with_a_new_column(tmp_path: Path) -> None:
-    from lakeflow_framework.load import get_strategy
+    from lakeflow_framework.pipeline.load import get_strategy
     from test_infer_columns import bare_config
 
     expected = {
@@ -226,7 +226,7 @@ def test_a_table_without_quarantine_does_not_take_another_tables_error() -> None
 
 
 def test_a_file_that_loaded_rows_with_rescued_values_is_flagged_warning() -> None:
-    from lakeflow_framework.pipeline_metrics import read_files_sql, warning_text
+    from lakeflow_framework.pipeline.pipeline_metrics import read_files_sql, warning_text
 
     row = {
         "_file_load": True,
@@ -288,7 +288,7 @@ class _Added:
 def test_add_new_columns_comes_with_advice_on_how_to_type_the_new_column(tmp_path: Path) -> None:
     from types import SimpleNamespace
 
-    from lakeflow_framework.sources import schema_warnings
+    from lakeflow_framework.source.sources import schema_warnings
     from test_infer_columns import bare_config
 
     def table(source: str):
@@ -313,7 +313,7 @@ def test_a_declared_table_that_adds_columns_is_told_to_declare_them_to_give_them
     from dataclasses import replace
     from types import SimpleNamespace
 
-    from lakeflow_framework.sources import schema_warnings
+    from lakeflow_framework.source.sources import schema_warnings
 
     config = replace(
         _config(tmp_path, FILE_SOURCE, "a.yaml", spec()), schema_evolution="add_new_columns"
@@ -328,8 +328,8 @@ def test_a_declared_table_that_adds_columns_is_told_to_declare_them_to_give_them
 def test_the_row_hash_covers_every_column_the_source_gave_so_a_new_column_is_part_of_it() -> None:
     import inspect
 
-    from lakeflow_framework import backfill
-    from lakeflow_framework.load import ROW_HASH_EXPR
+    from lakeflow_framework.jobs import backfill
+    from lakeflow_framework.pipeline.load import ROW_HASH_EXPR
 
     # struct(*) is every column of the frame at that point: a column added later is in it, and so is
     # _rescued_data, which holds the values of one that was rescued
@@ -340,7 +340,7 @@ def test_the_row_hash_covers_every_column_the_source_gave_so_a_new_column_is_par
 
 
 def test_a_column_added_to_the_table_is_named_with_its_type_on_the_runs_files() -> None:
-    from lakeflow_framework.pipeline_metrics import apply_added_columns, read_added_columns
+    from lakeflow_framework.pipeline.pipeline_metrics import apply_added_columns, read_added_columns
 
     spark = _Added(
         [
@@ -372,7 +372,7 @@ def test_a_column_added_to_the_table_is_named_with_its_type_on_the_runs_files() 
 
 
 def test_nothing_is_said_on_a_first_load_or_for_a_table_that_does_not_add_columns() -> None:
-    from lakeflow_framework.pipeline_metrics import apply_added_columns, read_added_columns
+    from lakeflow_framework.pipeline.pipeline_metrics import apply_added_columns, read_added_columns
 
     fields = [("ride_id", "string"), ("col2", "string")]
     first_load = _Added(fields, registered=[])  # the registry holds no column of its own yet
@@ -405,7 +405,7 @@ def _balanced(sql: str) -> bool:
 
 
 def test_the_per_file_sql_is_well_formed_with_and_without_the_rescued_keys() -> None:
-    from lakeflow_framework.pipeline_metrics import read_files_sql
+    from lakeflow_framework.pipeline.pipeline_metrics import read_files_sql
 
     for rescued in (True, False):
         for blocking in ([], ["rule_a", "rule_b"]):
@@ -420,7 +420,7 @@ def test_the_per_file_sql_is_well_formed_with_and_without_the_rescued_keys() -> 
 
 
 def test_the_two_schema_checks_are_well_formed_sql() -> None:
-    from lakeflow_framework.quality import schema_expressions
+    from lakeflow_framework.pipeline.quality import schema_expressions
 
     for columns in ([], ["a"], ["a", "o'brien"]):
         for expression in schema_expressions(columns):

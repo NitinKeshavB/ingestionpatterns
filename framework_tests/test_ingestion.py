@@ -22,10 +22,10 @@ from lakeflow_framework.ingestion import (
     new_table,
     registry_rows,
 )
-from lakeflow_framework.metadata import current_objects_sql, object_rows, workflow_rows
-from lakeflow_framework.pipeline import build_pipeline
+from lakeflow_framework.pipeline.pipeline import build_pipeline
+from lakeflow_framework.registry.metadata import current_objects_sql, object_rows, workflow_rows
 
-SAMPLE = Path(__file__).resolve().parents[1] / "framework_examples" / "ingestion"
+SAMPLE = Path(__file__).resolve().parents[1] / "framework_spec_examples" / "ingestion"
 
 LEGACY_SOURCE = """\
 source_system: legacy
@@ -237,6 +237,13 @@ def _job(bundle: Path, name: str = "billing_daily") -> dict:
     return document["resources"]["jobs"][name]
 
 
+def _pipeline(bundle: Path, name: str = "billing_daily") -> dict:
+    document = yaml.safe_load(
+        (bundle / BUILD_DIR / "resources" / f"{name}.pipeline.yml").read_text("utf-8")
+    )
+    return document["resources"]["pipelines"][f"{name}_pipeline"]
+
+
 def _tasks(bundle: Path, name: str = "billing_daily") -> dict:
     return {task["task_key"]: task for task in _job(bundle, name)["tasks"]}
 
@@ -353,13 +360,101 @@ def test_one_delivery_is_one_pipeline_and_one_job_for_every_team(bundle: Path) -
     assert manifest["content_hash"]
 
 
+def test_an_omitted_compute_block_keeps_the_serverless_pipeline(bundle: Path) -> None:
+    generate(bundle)
+    pipeline = _pipeline(bundle)
+    assert pipeline["serverless"] is True
+    assert "clusters" not in pipeline
+    assert "photon" not in pipeline
+    job = _job(bundle)
+    assert job["performance_target"] == "PERFORMANCE_OPTIMIZED"
+    assert "job_clusters" not in job
+
+
+def test_classic_compute_sets_the_pipeline_and_leaves_the_job_serverless(bundle: Path) -> None:
+    source = bundle / "sources" / "billing" / "source.yaml"
+    text = _swap_line(
+        source.read_text(encoding="utf-8"),
+        "kind: sftp_files",
+        "kind: sftp_files\ncompute:\n  mode: classic\n  node_type_id: Standard_D4ds_v5",
+    )
+    text = _swap_line(
+        text,
+        "    trigger: file_arrival",
+        "    trigger: file_arrival\n"
+        "    compute:\n"
+        "      mode: classic\n"
+        "      node_type_id: Standard_D8ds_v5\n"
+        "      min_workers: 2\n"
+        "      max_workers: 6\n"
+        "      photon: false",
+    )
+    source.write_text(text, encoding="utf-8")
+    generate(bundle)
+    pipeline = _pipeline(bundle)
+    assert pipeline["serverless"] is False
+    assert pipeline["photon"] is False
+    assert pipeline["channel"] == "current"
+    assert pipeline["clusters"] == [
+        {
+            "label": "default",
+            "node_type_id": "Standard_D8ds_v5",
+            "autoscale": {"min_workers": 2, "max_workers": 6, "mode": "ENHANCED"},
+        }
+    ]
+    job = _job(bundle)
+    assert job["performance_target"] == "PERFORMANCE_OPTIMIZED"
+    assert "job_clusters" not in job
+    assert "job_cluster_key" not in job["tasks"][0]
+
+
+def test_classic_workers_default_and_a_serverless_block_refuses_a_node_type(bundle: Path) -> None:
+    source = bundle / "sources" / "billing" / "source.yaml"
+    original = source.read_text(encoding="utf-8")
+    source.write_text(
+        _swap_line(
+            original,
+            "kind: sftp_files",
+            "kind: sftp_files\ncompute:\n  mode: classic\n  node_type_id: Standard_D4ds_v5",
+        ),
+        encoding="utf-8",
+    )
+    generate(bundle)
+    cluster = _pipeline(bundle)["clusters"][0]
+    assert cluster["node_type_id"] == "Standard_D4ds_v5"
+    assert cluster["autoscale"]["min_workers"] == 1
+    assert cluster["autoscale"]["max_workers"] == 4
+    assert _pipeline(bundle)["photon"] is True
+
+    source.write_text(
+        _swap_line(
+            original,
+            "kind: sftp_files",
+            "kind: sftp_files\ncompute:\n  mode: serverless\n  node_type_id: Standard_D4ds_v5",
+        ),
+        encoding="utf-8",
+    )
+    with pytest.raises(ConfigValidationError) as caught:
+        generate(bundle)
+    assert any("does not take node_type_id" in error for error in caught.value.errors)
+
+    source.write_text(
+        _swap_line(original, "kind: sftp_files", "kind: sftp_files\ncompute:\n  mode: classic"),
+        encoding="utf-8",
+    )
+    with pytest.raises(ConfigValidationError) as caught:
+        generate(bundle)
+    assert any("needs node_type_id" in error for error in caught.value.errors)
+
+
 def test_source_run_as_is_written_on_the_job_and_pipeline(bundle: Path) -> None:
     source = bundle / "sources" / "billing" / "source.yaml"
     text = source.read_text(encoding="utf-8")
     source.write_text(
-        text.replace(
-            "kind: sftp_files\n",
-            "kind: sftp_files\nrun_as: 11111111-2222-3333-4444-555555555555\n",
+        _swap_line(
+            text,
+            "kind: sftp_files",
+            "kind: sftp_files\nrun_as: 11111111-2222-3333-4444-555555555555",
         ),
         encoding="utf-8",
     )
@@ -680,9 +775,20 @@ def test_job_name_must_match_the_generated_job(bundle: Path) -> None:
     assert any("job_name must be billing_daily" in error for error in caught.value.errors)
 
 
+def _swap_line(text: str, prefix: str, new: str) -> str:
+    """Replace one spec line, including the comment that follows its value."""
+
+    import re
+
+    pattern = re.compile(rf"^{re.escape(prefix)}[^\n]*$", re.M)
+    updated, count = pattern.subn(new, text, count=1)
+    assert count == 1, prefix
+    return updated
+
+
 def _source_problems(bundle: Path, find: str, replace: str) -> str:
     path = bundle / "sources" / "billing" / "source.yaml"
-    path.write_text(path.read_text("utf-8").replace(find, replace), "utf-8")
+    path.write_text(_swap_line(path.read_text("utf-8"), find.rstrip("\n"), replace), "utf-8")
     with pytest.raises(ConfigValidationError) as caught:
         load_sources(bundle)
     return " ".join(caught.value.errors)
@@ -912,7 +1018,7 @@ def test_billing_raw_to_bronze_is_pipeline_job_dataflow_and_flows(bundle: Path) 
 def test_a_spec_with_no_project_sits_next_to_source_yaml(bundle: Path) -> None:
     source = bundle / "sources" / "billing"
     text = (source / "billing" / "billing_invoices.yaml").read_text("utf-8")
-    text = text.replace("requested_by: billing\n", "")
+    text = _swap_line(text, "requested_by: billing", "")
     text = text.replace("billing_invoices", "billing_reference")
     text = text.replace("table: invoices", "table: reference")
     text = text.replace("raw_path: invoices/", "raw_path: reference/")
@@ -943,7 +1049,7 @@ def test_registry_rows_use_the_deployed_catalog() -> None:
 
 
 def test_every_registry_row_name_can_be_looked_up() -> None:
-    from lakeflow_framework.metadata import _object_keys
+    from lakeflow_framework.registry.metadata import _object_keys
 
     rows = registry_rows(SAMPLE, "aal_dev_fdh")
     assert any("->" in row["full_name"] for row in rows if row["object_kind"] == "link")

@@ -12,11 +12,11 @@ from pathlib import Path
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.infer_columns import keep_inferred_columns
 from lakeflow_framework.ingestion import registry_rows
-from lakeflow_framework.logs import job_logging, step
-from lakeflow_framework.registry import append_definitions, retire_definitions
-from lakeflow_framework.unity import apply_metadata
+from lakeflow_framework.jobs.infer_columns import keep_inferred_columns
+from lakeflow_framework.registry.registry import append_definitions, retire_definitions
+from lakeflow_framework.registry.unity import apply_metadata
+from lakeflow_framework.support.logs import job_logging, step
 
 
 def main() -> None:

@@ -40,10 +40,11 @@ Config → generate (`.build/` + `lff.manifest`) → deploy (DDL / `registry_syn
 | `framework_bundle` | The deployed framework: the wheel, frozen `framework_meta` DDL, hourly `framework_runs`, daily `OPTIMIZE` / archive, and the `framework_backfill` job (reload files of any table, or refresh it) | Platform team |
 | `framework_ingestion` | Source to bronze. Specs, and the pipelines and jobs generated from them. | Domain, per source system |
 | `framework_curation` | One bundle per project for silver, gold, and data products, with ownership checks and maps | One project each |
-| `framework_examples/ingestion` | Specs for each MVP ingestion kind: SFTP files in a raw volume, SharePoint, and a database. There is no cloud files example, because validation rejects its methods | None |
-| `framework_examples/zip_formats` | Zipped deliveries: one spec per file format and recon style (control file, manifest, inline first or last line, none). Not deployed; tested | None |
-| `framework_examples/format_matrix` | One spec per file format (csv, text, fixed width, parquet, avro, excel) x quarantine style x schema evolution. Not deployed; tested | None |
-| `framework_examples/consumer` | The original single-bundle example. Reference only. | None |
+| `framework_spec_examples/ingestion` | Specs for each MVP ingestion kind: SFTP files in a raw volume, SharePoint, and a database. There is no cloud files example, because validation rejects its methods | None |
+| `framework_spec_examples/latest_examples` | One short spec for each way a file arrives: plain, `.OK`, header or footer recon, a custom suffix, and the zip cases. Not deployed; tested | None |
+| `framework_spec_examples/zip_formats` | Zipped deliveries: one spec per file format and recon style (control file, manifest, inline first or last line, none), plus the acknowledgement specs. Not deployed; tested | None |
+| `framework_spec_examples/format_matrix` | One spec per file format (csv, delimited, text, fixed width, json, parquet, avro, excel) x quarantine style x schema evolution. Not deployed; tested | None |
+| `framework_spec_examples/consumer` | The original single-bundle example. Reference only. | None |
 | `framework_tests` | Package tests. They do not start Spark. | Platform team |
 | `framework_docs` | Contract, end-to-end path, architecture, maintainers, roadmap | Platform team |
 
@@ -84,7 +85,7 @@ The generated pipeline file is one line (`build_pipelines([...])`), because the 
 ./run.sh projects:generate
 ```
 
-`projects:generate` checks every reference against the ingestion bundle and the other projects, then writes `PROJECT_MAP.md` and `PROJECTS_INDEX.md`. Details are in [framework_curation/README.md](framework_curation/README.md). The transforms themselves are phase 1.
+`projects:generate` checks every reference against the ingestion bundle and the other projects, then writes `PROJECT_MAP.md` and `PROJECTS_INDEX.md`. Details are in [framework_curation/README.md](framework_curation/README.md). The transforms themselves are the final phase.
 
 ## Prerequisites before a deploy
 
@@ -305,6 +306,7 @@ A file's earlier rows are removed from bronze and quarantine before it loads aga
 ## Read next
 
 - [framework_docs/README.md](framework_docs/README.md) for every YAML contract: `source.yaml`, table specs, quality rules, `project.yaml` (and [query views by usage](#query-views-by-usage))
+- [framework_docs/FLOWS.md](framework_docs/FLOWS.md) for what each file option does: arrival, acknowledgement, recon, quarantine, and schema evolution
 - [framework_ingestion/QUALITY_RULES.md](framework_ingestion/QUALITY_RULES.md) for writing rules, rule actions, and reloading files
 - [framework_docs/END_TO_END.md](framework_docs/END_TO_END.md) for the run path, quality rules, and the registry
 - [framework_docs/ARCHITECTURE.md](framework_docs/ARCHITECTURE.md) for the flows, the data model of every table the framework writes, the module boundaries, and the design choices

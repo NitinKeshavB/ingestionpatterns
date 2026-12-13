@@ -1,10 +1,10 @@
-"""The ingestion examples under framework_examples load as real specs. No Spark."""
+"""The ingestion examples under framework_spec_examples load as real specs. No Spark."""
 
 from pathlib import Path
 
 from lakeflow_framework.ingestion import load_sources
 
-EXAMPLES = Path(__file__).resolve().parents[1] / "framework_examples" / "ingestion"
+EXAMPLES = Path(__file__).resolve().parents[1] / "framework_spec_examples" / "ingestion"
 
 
 def test_ingestion_examples_cover_each_kind() -> None:

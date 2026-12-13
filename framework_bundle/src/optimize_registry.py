@@ -10,7 +10,7 @@ import sys
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.logs import job_logging, step
+from lakeflow_framework.support.logs import job_logging, step
 
 HOT_TABLES = (
     "asset_registry",

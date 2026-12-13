@@ -51,7 +51,7 @@ lakeflow_framework = ["sql/*.sql"]
 # pytest is started with -c this file from the repository root.
 
 [tool.pytest.ini_options]
-testpaths = ["../framework_tests", "../framework_examples/consumer/tests"]
+testpaths = ["../framework_tests", "../framework_spec_examples/consumer/tests"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]

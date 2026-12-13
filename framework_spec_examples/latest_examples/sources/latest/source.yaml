@@ -1,0 +1,38 @@
+source_system: latest                      # REQUIRED. Equals the folder name
+domain: finance                             # REQUIRED. Identifier
+owner: latest.owner@example.com             # REQUIRED. Email; the default technical_owner of every table
+kind: sftp_files                            # REQUIRED. sftp_files | sharepoint_files | database
+# compute: optional. Omit it and the pipeline stays serverless. A delivery's compute overrides this.
+#   mode: serverless                 # serverless (default) | classic
+#   node_type_id: Standard_D4ds_v5   # REQUIRED when mode is classic
+#   min_workers: 1                   # optional. Default 1. Integer from 1 to 100
+#   max_workers: 4                   # optional. Default 4. Must be >= min_workers
+#   photon: true                     # optional. Default true. Classic pipeline only
+# performance_target: PERFORMANCE_OPTIMIZED  # optional. STANDARD | PERFORMANCE_OPTIMIZED. The job, not the pipeline
+# run_as: <service principal id>     # optional. The job and the pipeline run as this identity
+
+# One delivery per example: every table of a delivery reads the same volume, and each example has its
+# own volume. A delivery that runs more than once a day gives yyyymmddhhmi date folders; once a day,
+# yyyymmdd. Waiting for a .OK is noticed on every run, so the acknowledged examples run every 30 minutes.
+raw_volume:  # file kinds. schema is required; volume is only the default for a table that names none
+  schema: latest_raw                        # REQUIRED. The schema the volumes are in
+
+deliveries:  # REQUIRED. At least one. Each delivery is one pipeline and one job
+  regular:        {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  regular_ok:     {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  footer_ok:      {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  header_ok:      {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  custom_ok:      {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  zip_plain:      {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  zip_ctl:        {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  zip_ctl_ok:     {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  zip_ok:         {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  zip_footer_ok:  {schedule: "0 0/30 * * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_csv:        {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_delimited:  {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_text:       {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_fixed:      {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_json:       {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_parquet:    {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_avro:       {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+  fmt_excel:      {schedule: "0 0 6 * * ?"}  # a delivery. Exactly one of schedule or trigger. Its tables share one volume

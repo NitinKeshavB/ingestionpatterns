@@ -114,14 +114,14 @@ function new-table {
 function projects:generate {
     _require-package
     "$PYTHON" -m lakeflow_framework.cli projects generate "$THIS_DIR/framework_curation" \
-        --sources "$THIS_DIR/framework_examples/ingestion"
+        --sources "$THIS_DIR/framework_spec_examples/ingestion"
 }
 
 # fail if a project map is out of date (for CI); changes nothing
 function projects:check {
     _require-package
     "$PYTHON" -m lakeflow_framework.cli projects generate "$THIS_DIR/framework_curation" \
-        --sources "$THIS_DIR/framework_examples/ingestion" --check
+        --sources "$THIS_DIR/framework_spec_examples/ingestion" --check
 }
 
 # create a project folder with its bundle file: ./run.sh new-project <domain> <project> <owner-email>

@@ -5,7 +5,7 @@ description: Build, explain, or fix a bronze file-ingestion table spec for this 
 
 # Build an ingestion spec
 
-The full reference is `framework_examples/SPEC_GUIDE.md`. Read it first: it lists every option,
+The full reference is `framework_spec_examples/SPEC_GUIDE.md`. Read it first: it lists every option,
 when to use it, and what is mandatory. Do not answer from memory; the options change with
 `framework_lff_lib/lakeflow_framework/config.py`, which is the source of truth.
 
@@ -33,10 +33,10 @@ Ask only what you cannot tell from the user's message or a sample file:
 
 | Need | Copy from |
 | --- | --- |
-| Format x quarantine style x schema evolution | `framework_examples/format_matrix/sources/fmtdemo/finance/fmtdemo_<format>_<style>_<evolution>.yaml` |
-| Zip with a recon record | `framework_examples/zip_formats/sources/zipdemo/finance/zipdemo_<format>_<recon>.yaml` |
-| Zip or plain file with a `.OK`, or a plain file with a trailer | `framework_examples/zip_formats/sources/ackdemo/finance/`. A zip waits for `<zip name>.OK` and a plain file waits for `<file name>.OK`. The README table names which spec matches a companion, a custom suffix, or no companion at all |
-| A source with several tables | `framework_examples/ingestion/sources/` |
+| Format x quarantine style x schema evolution | `framework_spec_examples/format_matrix/sources/fmtdemo/finance/fmtdemo_<format>_<style>_<evolution>.yaml` |
+| Zip with a recon record | `framework_spec_examples/zip_formats/sources/zipdemo/finance/zipdemo_<format>_<recon>.yaml` |
+| Zip or plain file with a `.OK`, or a plain file with a trailer | `framework_spec_examples/zip_formats/sources/ackdemo/finance/`. A zip waits for `<zip name>.OK` and a plain file waits for `<file name>.OK`. The README table names which spec matches a companion, a custom suffix, or no companion at all |
+| A source with several tables | `framework_spec_examples/ingestion/sources/` |
 
 Styles: `noquar`, `quarblock`, `rules_quar`, `rules_drop`, `rules_warn`, `rules_fail`, `rules_mixed`.
 Recons: `ctl`, `manifest`, `none`, `first`, `last` (first and last only for csv, delimited, text,
@@ -51,7 +51,7 @@ the columns, and the globs. Keep the example's comments: they list each option a
   has `header_rows` (0 or 1) and `data_address`. `quote`, `escape`, and `escape_any` are optional;
   leave them out and the reader keeps its default. `parquet`, `avro`, and `excel` refuse them.
 - `on_fail` appears only with `rules`, and in one place (the table or each rule), never both.
-- `add_new_columns` is not used with `fixed_width` or `text`.
+- `add_new_columns` is not used with `fixed_width`.
 - File-name patterns are globs (`*`, `?`, `{token}` once), not regex. Rule patterns are Java regex
   with no backslashes: write `[0-9]`, not `\d`, and anchor with `^...$`.
 - Bronze has no `NOT NULL`, no partitions, no table properties. Nullability is a rule
@@ -60,10 +60,11 @@ the columns, and the globs. Keep the example's comments: they list each option a
 - Zip: `zip.glob` ends `.zip`; `control` is optional (left out, it is `where: none`); `file` needs
   `file` and `count`; `inline` needs `line` and `count` and a line format; `sum` needs `sum_column`,
   a declared column that is in every data file; the table is `append`, with its own `raw_path`.
-- `acknowledge` only when a companion file is sent: `wait` (`30m`, `2h`, `1d`), `of` (`delivery`,
-  `control`, `data`; a plain file is `delivery` only), `suffix` (default `.OK`). `source.inbound`
-  for a plain file: `glob` names the data file, and `control.where` is `inline` or `none`. Never set
-  `zip` and `inbound` together.
+- `acknowledge` only when a companion file is sent: `wait` (`30m`, `2h`, `1d`), `of` (`delivery`
+  or `control`; a plain file is `delivery` only, and `control` needs a zip with `control.where: file`),
+  `suffix` (default `.OK`), and `replace_extension` (default false). A missing companion stays in
+  the inbound folder. `source.inbound` for a plain file: `glob` names the data file, and
+  `control.where` is `inline` or `none`. Never set `zip` and `inbound` together.
 
 Folder names are the team's choice, so ask for them and never write `inbound` as if it were fixed:
 the volume (`source.volume`), where deliveries land (`zip.folder` or `inbound.folder`, default
@@ -99,5 +100,6 @@ When a connector or option is added (Lakeflow Connect SFTP, SharePoint, JDBC and
 ## Scope
 
 This skill covers bronze ingestion specs, which are built. Silver, gold, and data products
-(ROADMAP phase 2) have no config format yet; when they do, add a section here rather than a
-second skill.
+are the last work of the final phase and have no config format yet; when they do, add a
+section here rather than a second skill. Cluster size is `compute` on `source.yaml`
+(omit it and the pipeline stays serverless). It is not a field of the table spec.

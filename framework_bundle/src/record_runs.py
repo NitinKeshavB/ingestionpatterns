@@ -6,9 +6,9 @@ import sys
 from databricks.sdk import WorkspaceClient
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.load_catchup import catch_up_loads
-from lakeflow_framework.logs import job_logging, step
-from lakeflow_framework.runs import record_job_runs, record_pipeline_updates
+from lakeflow_framework.jobs.load_catchup import catch_up_loads
+from lakeflow_framework.jobs.runs import record_job_runs, record_pipeline_updates
+from lakeflow_framework.support.logs import job_logging, step
 
 
 def main() -> None:

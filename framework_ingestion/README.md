@@ -13,7 +13,7 @@ flowchart LR
   staged --> quarantine
 ```
 
-Editable Lucid: [4. Ingestion kinds](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N7dpZT3ez#) · [5. Quarantine](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N9IbMke~5#) · [6. Backfill](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5NVfZfteiD#).
+What each option does, drawn: [FLOWS.md](../framework_docs/FLOWS.md). Editable Lucid: [4. Ingestion kinds](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N7dpZT3ez#) · [5. Quarantine](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5N9IbMke~5#) · [6. Backfill](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=zl5NVfZfteiD#) · [9. File ingestion](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=6ohTbBue8BBc#) · [10. Quarantine and schema evolution](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit?page=vphThBGYZ7GC#).
 
 ## Three bundles
 
@@ -227,12 +227,14 @@ flowchart LR
 
 Counts are always numbers. A run with no new files records zeros. In a failed run, the counts of a step that did not finish are zero, and the error text is kept. A table whose spec cannot register is recorded `FAILED` with that error, and the other tables in the delivery still load. Child file/input rows land in `ledger_detail` (`v_ledger_detail`).
 
-The job's first task, `refresh_pipeline`, refreshes the pipeline. Two tasks follow it only when a table needs them:
+The job's main task, `refresh_pipeline`, refreshes the pipeline. Other tasks are added only when a table needs them:
 
 | Task | Added when | Does |
 | --- | --- | --- |
+| `unpack_zips` | A table has `source.zip` or `source.inbound` | Runs before the refresh. Extracts each waiting zip, or renames each plain file, into `<raw_path>/<grain>/` |
 | `infer_columns` | A table declares no `columns` | Registers bronze's own columns after the first load. With `schema_evolution: add_new_columns` the task is `infer_columns_refresh` and registers them again after every run. It never fails the job |
 | `park_failed_files` | A table has a `fail` rule or `schema_evolution: fail` | Runs even when the refresh failed. Writes the run's ledger row if the event hook did not, then moves each blocked file to `<volume>/_failed/` |
+| `reconcile_zips` | A table has `source.zip` or `source.inbound` | Runs after the refresh, whatever happened. Compares each file's control count and sum with what the pipeline read |
 
 Job runs themselves are recorded hourly by `framework_runs` (it also catches runs that never reached the pipeline). The pipeline cannot see which job run started it, so `job_run_id` is empty in the ledger; `v_load_failures` joins to the run by time.
 
@@ -243,7 +245,7 @@ FROM <catalog>.framework_meta.v_ledger WHERE job_name = 'abs_daily' ORDER BY sta
 
 ## One delivery, one pipeline, one job
 
-A delivery is how a source's data arrives: a schedule, or for file kinds a file-arrival trigger on the raw volume. Every table in a delivery, whichever team asked for it, loads in the same Lakeflow pipeline and the same job. The job refreshes the pipeline; the pipeline reads one compiled `lff.manifest` JSON for the delivery (legacy `lff.specs` still works). Deploy writes the source, its schemas, and the specs into the registry and applies their column comments in Unity Catalog (tags are parked); a run does neither. The pipeline publishes its event log as `framework_events.<job>_event_log`, and records its own counts, status, and errors in `load_ledger` / `v_ledger` once per update (an event hook; no job task records load counts). The flows are drawn in [ARCHITECTURE.md](../framework_docs/ARCHITECTURE.md#flows). Different cadences from one source are separate deliveries.
+A delivery is how a source's data arrives: a schedule, or for file kinds a file-arrival trigger on the raw volume. Every table in a delivery, whichever team asked for it, loads in the same Lakeflow pipeline and the same job. The pipeline is serverless unless `source.yaml` sets `compute.mode: classic` for the source or for that delivery. The job tasks stay serverless. The job refreshes the pipeline; the pipeline reads one compiled `lff.manifest` JSON for the delivery (legacy `lff.specs` still works). Deploy writes the source, its schemas, and the specs into the registry and applies their column comments in Unity Catalog (tags are parked); a run does neither. The pipeline publishes its event log as `framework_events.<job>_event_log`, and records its own counts, status, and errors in `load_ledger` / `v_ledger` once per update (an event hook; no job task records load counts). The flows are drawn in [ARCHITECTURE.md](../framework_docs/ARCHITECTURE.md#flows). Different cadences from one source are separate deliveries.
 
 A delivery on a file-arrival trigger watches one volume, so its tables must read the same volume. A delivery on a schedule has no such limit: its tables may read different volumes. Several tables can share one spec file with a `tables:` list (shared settings at the top, each entry overrides them). Each entry's `name` is its bronze table and, prefixed with the source system, its pipeline id, unless the entry sets `raw_to_bronze.bronze.table` or `pipeline_id`; two entries that name the same target are refused. Tables in one delivery load together, and one table that fails to register is skipped and recorded while the others still load.
 
@@ -297,7 +299,7 @@ Deploy registers each delivery's workflow, one pipeline and dataflow per table, 
 
 ## Getting files into the raw volume
 
-This bundle reads from the raw volume. It does not copy files from SFTP or SharePoint into it, so something else must, such as Lakeflow Connect, ADF, or a copy job. A `fetch` setting in `source.yaml` is rejected until that step exists. Building the Lakeflow Connect ingestions is the first item of [phase 1](../framework_docs/ROADMAP.md).
+This bundle reads from the raw volume. It does not copy files from SFTP or SharePoint into it, so something else must, such as Lakeflow Connect, ADF, or a copy job. A `fetch` setting in `source.yaml` is rejected until a connector is registered in `lakeflow_framework/connectors/`. `CONNECTORS` is empty, so generate does not call one. Building those ingestions is the first item of [phase 1](../framework_docs/ROADMAP.md). A file connector will land in the raw volume this source already names. A database or API connector will land in `<source>_landing`.
 
 ## Zipped deliveries and acknowledged files
 
@@ -307,13 +309,13 @@ A table whose files arrive inside zips sets `source.zip`: the zips' name (`glob`
 | --- | --- |
 | A zip, and nothing else | `glob` and `members` only |
 | A `.ctl` (one per data file, or one manifest) or a trailer line | `control` (`where: file` or `inline`, with `count` and, when there is a total, `sum` and `sum_column`) |
-| A companion file when the delivery is complete (`<zip name>.OK` or `<data file>.OK`) | `acknowledge` (`wait`; the companion is the delivery's own name) |
+| A companion file when the delivery is complete (`<zip name>.OK`, `<data file>.OK`, or one `<control file>.OK` per control file) | `acknowledge` (`wait`, and `of: control` when the companion is named after each control file) |
 | A plain file, not a zip, that needs the same wait or a trailer stripped | `source.inbound` instead of `zip` |
 | Any format, no recon record: the recon is the row count loaded | leave out `control` (`where: none`). `ackdemo_inbound_rowcount`, or `zipdemo_<format>_none` |
 | Any format, and a companion file is the cue to start | `acknowledge`. The recon is whatever `control` says, including row count only |
 | A line format (`csv`, `delimited`, `text`, `fixed_width`) whose recon is its first or last row, with or without a `.OK` | `control: {where: inline, line: first}` or `line: last`, and `acknowledge` only when a companion file is the cue |
 
-The generated job takes each delivery before the pipeline (`unpack_zips`) and checks each file's control count and sum after it (`reconcile_zips`). A missing `.OK` is a WARNING row each run until `wait` has passed since the delivery arrived, then a FAILED row, and the delivery moves to `_failed`. A data file that does not contain `sum_column` fails the whole delivery before anything loads. Every delivery and file gets a `ledger_detail` row, with the recon in the `recon_*` columns. A delivery is taken once; reprocess one with backfill, which does not wait for the `.OK`. The contract is in [Zipped deliveries](../framework_docs/END_TO_END.md#zipped-deliveries). [framework_examples/zip_formats](../framework_examples/zip_formats/README.md) has a spec for every format and recon, and one spec per acknowledgement and inbound combination, each with a comment on the files to put in `inbound/` and how to use it.
+The generated job takes each delivery before the pipeline (`unpack_zips`) and records each file's control count and sum after it (`reconcile_zips`). The count and sum are also checked before the file is placed, so a miss writes nothing. A missing companion is a FAILED row `archive: waiting` while `wait` has not passed, and the task keeps looking. After `wait` the row is FAILED `archive: acknowledgement missing` and the delivery stays in the inbound folder until the companion arrives. A data file that does not contain `sum_column` fails the whole delivery before anything loads. Every delivery and file gets a `ledger_detail` row, with the recon in the `recon_*` columns, `sum_breakdown`, and `load_business_date`. A delivery refused before it is written also gets one `load_ledger` row. A delivery is taken once; reprocess one with backfill, which does not wait for the companion. The short specs to copy are [latest_examples](../framework_spec_examples/latest_examples/README.md). The contract is in [Zipped deliveries](../framework_docs/END_TO_END.md#zipped-deliveries). [framework_spec_examples/zip_formats](../framework_spec_examples/zip_formats/README.md) has a spec for every format and recon.
 
 ## Known gaps
 
@@ -323,4 +325,4 @@ The generated job takes each delivery before the pipeline (`unpack_zips`) and ch
 - `yaml` files are not supported from a raw volume. `fixed_width` is read as text and sliced by `fixed_columns`; it has run on local Spark only.
 - A zip table's `expect_file` check and backfill `mode=dates` still list every grain folder; narrowing them to the current grain is not built.
 - A delivery's tables share one pipeline, so one bad spec can fail the others. Splitting a busy delivery is not built.
-- The specs in `framework_examples` are for illustration. `framework_examples/consumer` and the `billing` example in `framework_examples/ingestion` both register `billing_invoices`, so do not deploy both to the same catalog.
+- The specs in `framework_spec_examples` are for illustration. `framework_spec_examples/consumer` and the `billing` example in `framework_spec_examples/ingestion` both register `billing_invoices`, so do not deploy both to the same catalog.

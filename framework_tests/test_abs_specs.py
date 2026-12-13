@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from lakeflow_framework import validate_configs
-from lakeflow_framework.quality import compile_rules, failed_rules_sql
+from lakeflow_framework.pipeline.quality import compile_rules, failed_rules_sql
 
 SPECS = Path(__file__).resolve().parents[1] / "framework_ingestion/sources/abs/fdh"
 

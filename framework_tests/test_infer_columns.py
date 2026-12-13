@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 from lakeflow_framework import ConfigValidationError
-from lakeflow_framework import infer_columns as module
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.infer_columns import infer_columns, keep_inferred_columns
-from lakeflow_framework.load import get_strategy
-from lakeflow_framework.metadata import INFERRED_SOURCE, object_rows, observed_column_rows
+from lakeflow_framework.jobs import infer_columns as module
+from lakeflow_framework.jobs.infer_columns import infer_columns, keep_inferred_columns
+from lakeflow_framework.pipeline.load import get_strategy
+from lakeflow_framework.registry.metadata import INFERRED_SOURCE, object_rows, observed_column_rows
 from test_sources import FILE_SOURCE, _config, _volume_spec
 
 BRONZE = "framework_dev.files_bronze.things"
@@ -131,7 +131,7 @@ def written(monkeypatch, tmp_path: Path):
 
     config = bare_config(tmp_path)
     captured: list[dict] = []
-    monkeypatch.setattr("lakeflow_framework.backfill.load_config", lambda *_args: config)
+    monkeypatch.setattr("lakeflow_framework.jobs.backfill.load_config", lambda *_args: config)
     monkeypatch.setattr(
         module, "append_definitions", lambda _s, rows, _seen, _c: captured.extend(rows) or len(rows)
     )

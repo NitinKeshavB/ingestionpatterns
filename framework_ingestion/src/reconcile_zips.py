@@ -14,8 +14,8 @@ import logging
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.backfill import load_config
-from lakeflow_framework.zip_ingest import reconcile_zips
+from lakeflow_framework.jobs.backfill import load_config
+from lakeflow_framework.landing.zip_ingest import reconcile_zips
 
 log = logging.getLogger("reconcile_zips")
 

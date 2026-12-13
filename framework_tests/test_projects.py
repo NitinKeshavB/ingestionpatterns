@@ -9,10 +9,16 @@ import pytest
 
 from lakeflow_framework.cli import main
 from lakeflow_framework.config import ConfigValidationError
-from lakeflow_framework.projects import INDEX_NAME, MAP_NAME, generate, load_projects, new_project
+from lakeflow_framework.curation.projects import (
+    INDEX_NAME,
+    MAP_NAME,
+    generate,
+    load_projects,
+    new_project,
+)
 
 REPO = Path(__file__).resolve().parents[1]
-INGESTION = REPO / "framework_examples" / "ingestion"
+INGESTION = REPO / "framework_spec_examples" / "ingestion"
 PROJECTS = REPO / "framework_curation"
 
 

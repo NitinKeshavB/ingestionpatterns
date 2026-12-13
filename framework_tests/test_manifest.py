@@ -2,8 +2,8 @@
 
 import json
 
-from lakeflow_framework.pipeline import _configs_from_manifest, _with_catalog
-from lakeflow_framework.sources import PLACEHOLDER_CATALOG
+from lakeflow_framework.pipeline.pipeline import _configs_from_manifest, _with_catalog
+from lakeflow_framework.source.sources import PLACEHOLDER_CATALOG
 
 DOCUMENT = {
     "catalog": PLACEHOLDER_CATALOG,

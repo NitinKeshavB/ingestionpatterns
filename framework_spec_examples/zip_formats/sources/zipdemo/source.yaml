@@ -1,0 +1,23 @@
+source_system: zipdemo                      # REQUIRED. Equals the folder name
+domain: finance                             # REQUIRED. Identifier
+owner: zipdemo.owner@jll.com                # REQUIRED. Email; the default technical_owner of every table
+kind: sftp_files                            # REQUIRED. sftp_files | sharepoint_files | database (cloud_files is frozen)
+# compute: optional. Omit it and the pipeline stays serverless. A delivery's compute overrides this.
+#   mode: serverless                 # serverless (default) | classic
+#   node_type_id: Standard_D4ds_v5   # REQUIRED when mode is classic
+#   min_workers: 1                   # optional. Default 1. Integer from 1 to 100
+#   max_workers: 4                   # optional. Default 4. Must be >= min_workers
+#   photon: true                     # optional. Default true. Classic pipeline only
+# performance_target: PERFORMANCE_OPTIMIZED  # optional. STANDARD | PERFORMANCE_OPTIMIZED. The job, not the pipeline
+# run_as: <service principal id>     # optional. The job and the pipeline run as this identity
+
+# Zips land in <volume>/inbound/. The job extracts each one into <raw_path>/<grain>/ first.
+raw_volume:  # file kinds. schema is required; volume is only the default for a table that names none
+  schema: zipdemo_raw                       # REQUIRED. Identifier of the raw schema
+  volume: landing                           # optional. Default volume for tables that name none. Identifier
+
+# Runs once a day, so every table's grain folder is yyyymmdd. A schedule that runs more than once
+# a day, or trigger: file_arrival, gives yyyymmddhhmi; once a month gives yyyymm.
+deliveries:  # REQUIRED. At least one. Each delivery is one pipeline and one job
+  daily:  # a delivery. Exactly one of schedule or trigger. Its tables share one volume
+    schedule: "0 0 6 * * ?"  # Quartz cron, UTC. A delivery has exactly one of schedule or trigger

@@ -4,16 +4,15 @@ Config-driven ingestion for Databricks Lakeflow on Python 3.11 or 3.12. Pin this
 
 ```mermaid
 flowchart LR
-  config["config · sources · generate"] --> pipeline["pipeline · quality · load"]
+  source["source: sources · generate · scaffold"] --> pipeline["pipeline: graph · quality · load"]
+  landing["landing: zip_ingest · volume_listing"] --> pipeline
   pipeline --> hook["pipeline_metrics event hook"]
   hook --> ledger["load_ledger / ledger_detail"]
-  registry["registry · metadata"] --> meta["framework_meta DDL + views"]
-  runs["runs"] --> jobRuns["job_runs / pipeline_updates"]
-  catchup["load_catchup"] --> ledger
-  ops["backfill · failed_files · infer_columns"] --> ledger
+  registry["registry: registry · metadata · unity"] --> meta["framework_meta DDL + views"]
+  jobs["jobs: runs · backfill · failed_files · infer_columns"] --> ledger
 ```
 
-Other modules: `backfill` (the `framework_backfill` job), `failed_files` (moves blocked files to `_failed`), `infer_columns` (registers the columns of a table that declares none), `rule_check` and `expand` (behind the CLI), and `silver_reader` (`read_new`, for curated readers).
+The package is grouped by subject. `source/` reads specs and writes the job. `landing/` lists the volume and unpacks zips. `pipeline/` builds bronze. `jobs/` is backfill, parked files, inferred columns, and run history. `registry/` writes `framework_meta`. `connectors/` holds the connector families; none are registered, so `fetch` stays rejected. `curation/` maps projects; silver and gold transforms are not built there. `support/` is names, logging, and Spark type checks. `config.py`, `cli.py`, and `ingestion.py` stay at the package root.
 
 Data model and view usage: [root README](../README.md#framework_meta-data-model) · [Lucid ERD](https://lucid.app/lucidchart/4713f75e-9ce7-407b-a31c-5444a17b9ec9/edit).
 

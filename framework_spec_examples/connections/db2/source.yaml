@@ -1,0 +1,28 @@
+# DB2 JDBC. The source table loads straight into the bronze table. Not a volume.
+# Lakeflow Connect does not cover DB2. SQL Server, Azure SQL, PostgreSQL, MySQL, and Oracle
+# use the sqlserver example instead, and do not take a jar from this repo.
+# The password is not in this file. The jar is not in git.
+
+source_system: db2_demo
+domain: insurance
+owner: policies.owner@jll.com
+kind: database
+
+fetch:
+  connector: db2
+  host: db2.example.com                   # REQUIRED. Not a secret.
+  port: 50000                             # REQUIRED.
+  database: POLICIES                      # REQUIRED. The DB2 database name.
+  user: policies_reader                   # the login name. Not a secret by itself.
+  cursor_columns:                         # REQUIRED. A list. A JDBC read with none is refused.
+    - UPDATED_AT
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: db2-password              # secret('aal-fdh', 'db2-password')
+  # driver class com.ibm.db2.jcc.DB2Driver
+  # jar /Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar
+
+deliveries:
+  nightly:
+    schedule: "0 0 3 * * ?"

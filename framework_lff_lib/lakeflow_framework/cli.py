@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from lakeflow_framework.config import ConfigValidationError, validate_configs
-from lakeflow_framework.pipeline import MetadataNotFound, assemble
+from lakeflow_framework.pipeline.pipeline import MetadataNotFound, assemble
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -84,7 +84,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.command == "projects":
-            from lakeflow_framework import projects as project_files
+            from lakeflow_framework.curation import projects as project_files
 
             if args.action == "new":
                 if not (args.domain and args.project and args.owner):
@@ -134,7 +134,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.command == "generate":
             from lakeflow_framework.ingestion import generate as generate_files
-            from lakeflow_framework.sources import (
+            from lakeflow_framework.source.sources import (
                 description_warnings,
                 load_sources,
                 schedule_warnings,
@@ -156,7 +156,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"updated {', '.join(stale)}" if stale else "generated files are up to date")
             return 0
         if args.command == "expand":
-            from lakeflow_framework.expand import ExpandError, expand_spec
+            from lakeflow_framework.source.expand import ExpandError, expand_spec
 
             try:
                 written = expand_spec(args.spec, args.out, args.catalog)
@@ -166,8 +166,12 @@ def main(argv: list[str] | None = None) -> int:
             print("\n".join(f"wrote {path}" for path in written))
             return 0
         if args.command == "check-rules":
-            from lakeflow_framework.rule_check import check_rules, databricks_cli, format_results
-            from lakeflow_framework.sources import load_sources
+            from lakeflow_framework.source.rule_check import (
+                check_rules,
+                databricks_cli,
+                format_results,
+            )
+            from lakeflow_framework.source.sources import load_sources
 
             run = databricks_cli(args.profile, args.warehouse)
             failed = checked = 0
@@ -187,8 +191,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "apply-metadata":
             from pyspark.sql import SparkSession
 
-            from lakeflow_framework.metadata import definition_rows
-            from lakeflow_framework.unity import apply_metadata
+            from lakeflow_framework.registry.metadata import definition_rows
+            from lakeflow_framework.registry.unity import apply_metadata
 
             configs = validate_configs(_yaml_files(args.paths), catalog=args.catalog)
             rows = definition_rows(configs)

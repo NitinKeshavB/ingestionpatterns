@@ -9,9 +9,9 @@ import pytest
 
 from lakeflow_framework import ConfigValidationError, build_pipeline
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.metadata import object_rows
-from lakeflow_framework.quality import compile_rules, failed_rules_sql
-from lakeflow_framework.rule_check import check_rules
+from lakeflow_framework.pipeline.quality import compile_rules, failed_rules_sql
+from lakeflow_framework.registry.metadata import object_rows
+from lakeflow_framework.source.rule_check import check_rules
 from test_sources import FILE_SOURCE, _config, _Pipelines, _Spark, _volume_spec
 
 

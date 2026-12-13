@@ -7,16 +7,17 @@ from pathlib import Path
 
 import pytest
 
-from lakeflow_framework import ConfigValidationError, failed_files
+from lakeflow_framework import ConfigValidationError
 from lakeflow_framework.config import _failed_folder_problem
-from lakeflow_framework.failed_files import (
+from lakeflow_framework.jobs import failed_files
+from lakeflow_framework.jobs.failed_files import (
     blocked_paths_sql,
     move_failed,
     park_failed_files,
     parked_path,
     restore_failed,
 )
-from lakeflow_framework.volume_listing import list_volume_files
+from lakeflow_framework.landing.volume_listing import list_volume_files
 from test_sources import FILE_SOURCE, _config, _volume_spec
 
 
@@ -166,7 +167,7 @@ def test_park_failed_files_moves_what_the_ledger_says_and_a_second_run_moves_not
     class Config:
         path = str(volume / "invoices") + "/"
 
-    monkeypatch.setattr("lakeflow_framework.backfill.load_config", lambda *_args: Config())
+    monkeypatch.setattr("lakeflow_framework.jobs.backfill.load_config", lambda *_args: Config())
     spark = _Spark([str(bad), str(volume / "invoices" / "gone.csv")])
     moved = park_failed_files(spark, "aal_dev_fdh", ["abs_gl"])
     assert moved == {"abs_gl": [str(volume / "_failed" / "invoices" / "bad.csv")]}
@@ -214,8 +215,8 @@ class _Updates:
 
 
 def _refresh(tmp_path: Path, monkeypatch, states: list[str], *, dry_run: bool = False, aside=()):
-    from lakeflow_framework import backfill
-    from lakeflow_framework.backfill import Result
+    from lakeflow_framework.jobs import backfill
+    from lakeflow_framework.jobs.backfill import Result
 
     config = _config(tmp_path, FILE_SOURCE, "files_things.yaml", _volume_spec())
     log: list[str] = []
@@ -277,7 +278,7 @@ def test_a_dry_run_of_a_full_refresh_starts_and_moves_nothing(tmp_path: Path, mo
 
 
 def test_the_summary_of_a_full_refresh_says_what_was_parked(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import warning_text
+    from lakeflow_framework.jobs.backfill import warning_text
 
     result, *_ = _refresh(tmp_path, monkeypatch, ["COMPLETED"])
     text = warning_text(result)
@@ -294,7 +295,7 @@ def _item(path: str) -> dict:
 
 
 def _plan(tmp_path: Path, monkeypatch, selection, *, parked: list[str], listed: list[str]):
-    from lakeflow_framework import backfill
+    from lakeflow_framework.jobs import backfill
 
     config = _config(tmp_path, FILE_SOURCE, "files_things.yaml", _volume_spec())
     monkeypatch.setattr(
@@ -307,7 +308,7 @@ def _plan(tmp_path: Path, monkeypatch, selection, *, parked: list[str], listed: 
 def test_a_name_the_user_gives_is_found_in_failed_when_it_is_not_in_the_folder(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     planned = _plan(
         tmp_path, monkeypatch, parse_selection("files", "bad.csv"), parked=[BAD], listed=[GOOD]
@@ -316,7 +317,7 @@ def test_a_name_the_user_gives_is_found_in_failed_when_it_is_not_in_the_folder(
 
 
 def test_a_name_that_is_in_the_folder_is_loaded_from_there(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     planned = _plan(
         tmp_path, monkeypatch, parse_selection("files", "good.csv"), parked=[BAD], listed=[GOOD]
@@ -325,7 +326,7 @@ def test_a_name_that_is_in_the_folder_is_loaded_from_there(tmp_path: Path, monke
 
 
 def test_dates_and_no_selection_never_look_in_failed(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     for selection in (parse_selection("dates", date_from="2026-01-01"), parse_selection("files")):
         planned = _plan(tmp_path, monkeypatch, selection, parked=[BAD], listed=[GOOD])
@@ -335,7 +336,7 @@ def test_dates_and_no_selection_never_look_in_failed(tmp_path: Path, monkeypatch
 def _run(tmp_path: Path, monkeypatch, selection, *, parked: list[str], listed: list[str], **kw):
     """run_backfill with the load itself stubbed out; returns the result and what was called."""
 
-    from lakeflow_framework import backfill
+    from lakeflow_framework.jobs import backfill
 
     config = _config(tmp_path, FILE_SOURCE, "files_things.yaml", _volume_spec())
     log: list = []
@@ -375,7 +376,7 @@ def _run(tmp_path: Path, monkeypatch, selection, *, parked: list[str], listed: l
 
 
 def test_naming_a_parked_file_moves_it_back_then_loads_it(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     result, log = _run(
         tmp_path, monkeypatch, parse_selection("files", "bad.csv"), parked=[BAD], listed=[GOOD]
@@ -385,7 +386,7 @@ def test_naming_a_parked_file_moves_it_back_then_loads_it(tmp_path: Path, monkey
 
 
 def test_a_still_blocked_file_is_parked_again_after_the_load(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     blocked = {"src_file_path": BAD, "src_file_name": "bad.csv", "status": "FAILED"}
     result, log = _run(
@@ -402,7 +403,7 @@ def test_a_still_blocked_file_is_parked_again_after_the_load(tmp_path: Path, mon
 def test_a_dates_backfill_loads_the_folder_and_moves_nothing_back(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     result, log = _run(
         tmp_path,
@@ -417,7 +418,7 @@ def test_a_dates_backfill_loads_the_folder_and_moves_nothing_back(
 def test_a_new_failure_in_a_backfill_is_parked_like_a_regular_run(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     blocked = {"src_file_path": GOOD, "src_file_name": "good.csv", "status": "FAILED"}
     _result, log = _run(
@@ -434,7 +435,7 @@ def test_a_new_failure_in_a_backfill_is_parked_like_a_regular_run(
 def test_a_dry_run_says_which_files_would_come_back_and_moves_none(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection, warning_text
+    from lakeflow_framework.jobs.backfill import parse_selection, warning_text
 
     result, log = _run(
         tmp_path,
@@ -451,7 +452,7 @@ def test_a_dry_run_says_which_files_would_come_back_and_moves_none(
 def test_the_failed_mode_moves_back_only_the_files_the_ledger_names(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     other = BAD.replace("bad.csv", "other.csv")
     _result, log = _run(
@@ -471,7 +472,7 @@ def test_the_failed_mode_moves_back_only_the_files_the_ledger_names(
 def test_a_file_the_pipeline_has_not_read_is_set_aside_after_the_backfill_loads_it(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection, warning_text
+    from lakeflow_framework.jobs.backfill import parse_selection, warning_text
 
     loaded = {"src_file_path": GOOD, "src_file_name": "good.csv", "status": "PROCESSED"}
     result, log = _run(
@@ -492,7 +493,7 @@ def test_a_file_the_pipeline_has_not_read_is_set_aside_after_the_backfill_loads_
 
 
 def test_a_file_the_pipeline_already_read_stays_where_it_is(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     loaded = {"src_file_path": GOOD, "src_file_name": "good.csv", "status": "PROCESSED"}
     result, log = _run(
@@ -508,7 +509,7 @@ def test_a_file_the_pipeline_already_read_stays_where_it_is(tmp_path: Path, monk
 
 
 def test_a_blocked_file_is_parked_in_failed_and_not_set_aside(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     blocked = {"src_file_path": GOOD, "src_file_name": "good.csv", "status": "FAILED"}
     result, log = _run(
@@ -526,7 +527,7 @@ def test_a_blocked_file_is_parked_in_failed_and_not_set_aside(tmp_path: Path, mo
 def test_naming_a_file_that_was_set_aside_brings_it_back_to_load_it(
     tmp_path: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.backfill import parse_selection
+    from lakeflow_framework.jobs.backfill import parse_selection
 
     result, log = _run(
         tmp_path, monkeypatch, parse_selection("files", BAD), parked=[], listed=[], aside=[BAD]
@@ -547,7 +548,12 @@ def test_a_full_refresh_brings_back_what_a_backfill_set_aside_before_it_starts(
 
 
 def test_both_folders_work_the_same_way_and_a_moved_file_is_not_moved_again(volume: Path) -> None:
-    from lakeflow_framework.failed_files import list_aside, move_aside, restore_aside, unparked_path
+    from lakeflow_framework.jobs.failed_files import (
+        list_aside,
+        move_aside,
+        restore_aside,
+        unparked_path,
+    )
 
     table = str(volume / "invoices")
     a = make(volume, "invoices/a.csv")
@@ -563,7 +569,7 @@ def test_both_folders_work_the_same_way_and_a_moved_file_is_not_moved_again(volu
 
 
 def test_the_pipeline_has_read_a_file_when_a_pipeline_update_recorded_it() -> None:
-    from lakeflow_framework.failed_files import read_by_pipeline
+    from lakeflow_framework.jobs.failed_files import read_by_pipeline
 
     queries: list[str] = []
 
@@ -632,13 +638,13 @@ def _folder_config(monkeypatch, root: Path) -> None:
     class Config:
         path = str(root / "invoices") + "/"
 
-    monkeypatch.setattr("lakeflow_framework.backfill.load_config", lambda *_args: Config())
+    monkeypatch.setattr("lakeflow_framework.jobs.backfill.load_config", lambda *_args: Config())
 
 
 def test_the_per_file_table_of_the_pipeline_names_a_blocked_file_the_ledger_has_not_heard_of(
     volume: Path, monkeypatch
 ) -> None:
-    from lakeflow_framework.failed_files import blocked_files_table_sql
+    from lakeflow_framework.jobs.failed_files import blocked_files_table_sql
 
     sql = blocked_files_table_sql("aal_dev_fdh", "abs_gl")
     assert "aal_dev_fdh.framework_meta.abs_gl_files" in sql and "file_status = 'FAILED'" in sql
@@ -670,8 +676,8 @@ def test_a_per_file_table_that_cannot_be_read_leaves_the_ledger_to_decide(
 
 
 def test_a_job_records_its_own_update_before_it_parks_and_only_looks_at_its_own_tables() -> None:
-    from lakeflow_framework import load_catchup
-    from lakeflow_framework.pipeline_metrics import Dataflow
+    from lakeflow_framework.jobs import load_catchup
+    from lakeflow_framework.pipeline.pipeline_metrics import Dataflow
 
     flow = Dataflow(
         pipeline_id="abs_tax",

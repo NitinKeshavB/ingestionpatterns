@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from lakeflow_framework.load_metrics import (
+from lakeflow_framework.jobs.load_metrics import (
     failed_loads_stub_sql,
     latest_loads_sql,
     missing_event_log_loads_sql,
@@ -210,7 +210,7 @@ def test_record_loads_returns_zero_when_no_registered_dataflows() -> None:
 
 
 def test_registered_dataflows_sql_carries_what_the_file_check_needs() -> None:
-    from lakeflow_framework.load_metrics import _registered_dataflows_sql
+    from lakeflow_framework.jobs.load_metrics import _registered_dataflows_sql
 
     sql = _registered_dataflows_sql("c.framework_meta", "abs_daily", "bronze")
     for needle in ("source_path", "path_glob", "expect_file", "rules_json"):
@@ -218,7 +218,7 @@ def test_registered_dataflows_sql_carries_what_the_file_check_needs() -> None:
 
 
 def test_catchup_dataflows_get_expect_file_and_fail_rules_from_the_registry() -> None:
-    from lakeflow_framework import load_catchup
+    from lakeflow_framework.jobs import load_catchup
 
     rules = (
         '[{"name": "a", "action": "fail"}, {"name": "b", "action": "fail", "enabled": false}, '

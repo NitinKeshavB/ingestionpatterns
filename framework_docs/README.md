@@ -8,7 +8,7 @@ The repository overview is [../README.md](../README.md). This page is every file
 | `<source_system>_<table>.yaml` | The project bringing it in, or the source itself | `sources/<source_system>/<project>/`, or next to `source.yaml` when there is no project |
 | `project.yaml` | The project | `framework_curation/<domain>/<project>/` |
 
-Check them without a cluster: `./run.sh generate` for ingestion, `./run.sh projects:generate` for curation. Both print every error in one pass. Job runs, statuses, and definition metadata live in frozen `framework_meta` (see [META_MODEL_REVIEW.md](META_MODEL_REVIEW.md)); views are grouped by usage in the [root README](../README.md#query-views-by-usage).
+Check them without a cluster: `./run.sh generate` for ingestion, `./run.sh projects:generate` for curation. Both print every error in one pass. What each file option does is drawn in [FLOWS.md](FLOWS.md). Job runs, statuses, and definition metadata live in frozen `framework_meta` (see [META_MODEL_REVIEW.md](META_MODEL_REVIEW.md)); views are grouped by usage in the [root README](../README.md#query-views-by-usage).
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,10 @@ kind: sftp_files                 # sftp_files, sharepoint_files, database, or cl
 # run_as: 00000000-0000-0000-0000-000000000000
 # Optional. STANDARD or PERFORMANCE_OPTIMIZED (the default until go-live).
 # performance_target: STANDARD
+# Optional. Omit it and the pipeline stays serverless. A classic pipeline names a node type.
+# compute:
+#   mode: classic
+#   node_type_id: Standard_D4ds_v5
 
 raw_volume:                      # file kinds: where files land as delivered
   schema: billing_raw
@@ -50,7 +54,8 @@ deliveries:
 | --- | --- |
 | `kind` | `sftp_files` and `sharepoint_files` need `raw_volume.schema`. `raw_volume.volume` is optional: each table can name its own `source.volume`, and one that does not uses this one. `database` needs `foreign_catalog` and takes an optional `engine` of `postgresql`, `azure_sql`, `sql_server`, or `db2`. `cloud_files` is the original raw-table path (frozen methods). |
 | `run_as` | Optional service principal application id or name for the generated job and pipeline. |
-| `performance_target` | Optional. `STANDARD` (cheaper) or `PERFORMANCE_OPTIMIZED` (faster cold starts). The default is `PERFORMANCE_OPTIMIZED` until go-live, then `STANDARD`. |
+| `performance_target` | Optional. `STANDARD` (cheaper) or `PERFORMANCE_OPTIMIZED` (faster cold starts). The default is `PERFORMANCE_OPTIMIZED` until go-live, then `STANDARD`. It stays on the job. A serverless pipeline takes it from the job that runs it. |
+| `compute` | Optional. Omitted, or `mode: serverless`, keeps the current serverless pipeline. `mode: classic` needs `node_type_id`. `min_workers` defaults to 1, `max_workers` to 4, and `photon` to true. A delivery can set its own `compute`. Unpack, park, infer, and reconcile stay serverless. |
 | `deliveries` | At least one. Each has exactly one of `schedule` (a Quartz cron) or `trigger: file_arrival`. A database delivery has a schedule only. A file-arrival trigger watches one volume, so every table in that delivery must read the same volume; give another volume its own delivery, or use a schedule. A `cloud_files` file-arrival delivery needs a path that starts with `abfss://` or `s3://`, or a `/Volumes/<catalog>/<schema>/<volume>` path. |
 | `fetch` | Rejected. Copying files from SFTP or SharePoint into the raw volume is not built. |
 
@@ -112,7 +117,7 @@ quarantine: { schema: billing_quarantine}
 
 `source` also takes `path_glob`, `max_files_per_trigger` (default 1000), `multiline` (JSON only; default false), `header_rows` and `data_address` (Excel, both required), `external_location`, `file_events` (default false; set it only once file events are enabled on the volume's external location), and `expect_file` (every run must bring a file with rows; none, or an empty one, is recorded `FAILED` in the ledger while the job still succeeds. Default: true in a scheduled delivery, false in one fired by a file arriving).
 
-`source.zip` says the table's files arrive inside zips: `glob` (the zips) and `members` (this table's files in a zip) are required. `folder` (default `inbound`), `on_fail` (`continue` or `block_zip`), `control`, and `acknowledge` are optional. With no `control` the zip loads with no recon. `control.where` is `file` (a `.ctl` in the zip), `inline` (the first or last line), or `none`. `acknowledge` waits for `<zip name>.OK`, or `<file name>.OK` on `source.inbound`, for `wait` (`30m`, `2h`, `1d`) after the delivery arrives. A count or sum is checked before the file is placed for the pipeline. `source.inbound` is the same for a plain file (a `glob`, no `members`, and `control.where` of `inline` or `none`). A zip or inbound table is an append load without `dedup` and sets no `path_glob`. See [Zipped deliveries](END_TO_END.md#zipped-deliveries).
+`source.zip` says the table's files arrive inside zips: `glob` (the zips) and `members` (this table's files in a zip) are required. `folder` (default `inbound`), `on_fail` (`continue` or `block_zip`), `control`, and `acknowledge` are optional. With no `control` the zip loads with no recon. `control.where` is `file` (a `.ctl` in the zip), `inline` (the first or last line), or `none`. `acknowledge` waits for a companion beside the delivery for `wait` (`30m`, `2h`, `1d`) after it arrives. `of: delivery` (the default) names `<zip name>.OK` or `<file name>.OK`. `of: control` names one `<control file>.OK` per control file in the zip. `replace_extension: true` puts the suffix in place of the last extension. A missing companion is FAILED and the delivery stays in the inbound folder; after `wait` it stays there until the companion arrives. A count or sum is checked before the file is placed for the pipeline. `source.inbound` is the same for a plain file (a `glob`, no `members`, and `control.where` of `inline` or `none`). A zip or inbound table is an append load without `dedup` and sets no `path_glob`. See [Zipped deliveries](END_TO_END.md#zipped-deliveries).
 
 `source.schema_evolution` says what happens when a file brings a column the table does not have. It applies to every volume format: `csv`, `delimited`, `text`, `json`, `parquet`, `avro`, `excel`, and `fixed_width` (which refuses `add_new_columns`, because a fixed-width column needs a position). `yaml` takes none.
 

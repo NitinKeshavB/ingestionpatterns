@@ -8,8 +8,8 @@ import pytest
 
 from lakeflow_framework import ConfigValidationError, build_pipeline
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.pipeline import assemble
-from lakeflow_framework.pipeline_metrics import (
+from lakeflow_framework.pipeline.pipeline import assemble
+from lakeflow_framework.pipeline.pipeline_metrics import (
     EMPTY_FILE,
     apply_arrivals,
     apply_files,
@@ -76,7 +76,7 @@ def test_the_check_lists_the_volume_and_reads_only_the_ledger_tables(
 ) -> None:
     from datetime import UTC, datetime
 
-    from lakeflow_framework import pipeline_metrics
+    from lakeflow_framework.pipeline import pipeline_metrics
 
     listed = [
         {
@@ -216,7 +216,7 @@ def test_a_table_that_expects_no_file_is_not_touched() -> None:
 def test_an_empty_file_found_by_the_check_is_written_with_the_ledger(monkeypatch) -> None:
     from datetime import UTC, datetime
 
-    from lakeflow_framework import pipeline_metrics
+    from lakeflow_framework.pipeline import pipeline_metrics
 
     monkeypatch.setattr(
         pipeline_metrics,
@@ -233,13 +233,13 @@ def test_an_empty_file_found_by_the_check_is_written_with_the_ledger(monkeypatch
     (row,) = run(recorder(dataflow(expect_file=True, path="/v/")), loaded(0, 0, 0))
     row["batch_id"] = "batch-1"
     write_rows(spark, "aal_dev_fdh", [row])
-    from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS
+    from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS
 
     saved = spark.saved["aal_dev_fdh.framework_meta.ledger_detail"].data
     assert len(saved) == 1
     detail = dict(zip(DETAIL_COLUMNS, saved[0], strict=True))
     assert detail["status"] == "FAILED" and detail["src_file_name"] == "e.csv"
-    from lakeflow_framework.load_metrics import LEDGER_COLUMNS
+    from lakeflow_framework.jobs.load_metrics import LEDGER_COLUMNS
 
     ledger = dict(
         zip(

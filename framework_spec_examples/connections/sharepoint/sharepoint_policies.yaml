@@ -1,0 +1,21 @@
+pipeline_id: sharepoint_demo_policies
+data_domain: policies
+requested_by: policies
+
+data:
+  classification: confidential
+
+source:
+  raw_path: policies/
+  format: excel
+  header_rows: 1
+  data_address: "'Policies'!A1"
+
+raw_to_bronze:
+  bronze:
+    schema: policies_bronze
+    table: policies
+  columns:
+    - name: policy_id
+      type: string
+      description: Policy identifier

@@ -1,0 +1,38 @@
+pipeline_id: erp_customers  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: finance  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+data_domain: customers  # REQUIRED. Identifier
+team: erp_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: erp.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+job_name: erp_nightly  # optional. Defaults to <source_system>_<delivery>
+delivery: nightly  # REQUIRED when source.yaml has more than one delivery. A name under deliveries
+requested_by: erp  # optional. Who asked for the table. Equals the project folder when the spec is in one
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_basic
+
+# The table in the source database. merge keeps bronze in step with the source.
+source:  # REQUIRED. Where the rows come from and how they are read
+  table: dbo.customers  # REQUIRED for database. The source table to read
+  mode: merge  # REQUIRED for database. snapshot (full read) | merge (apply changes)
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: erp_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: customers  # optional. Bronze table. Default is the pipeline_id
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - customer_id
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: customer_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Customer identifier in the ERP  # optional. Column comment
+    - name: customer_name  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+      description: Registered customer name  # optional. Column comment
+      pii:  # optional. Sensitivity tags for this column
+        - pii_basic
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: erp_quarantine  # quarantine schema. Default <source>_quarantine

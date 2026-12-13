@@ -1,0 +1,26 @@
+# source.table is the table on the server. raw_to_bronze.bronze is the bronze table.
+# Rows are not written to a volume.
+pipeline_id: sqlserver_demo_customers
+data_domain: customers
+requested_by: erp
+
+data:
+  classification: confidential
+
+source:
+  table: dbo.customers                    # REQUIRED. schema.table on the source database
+  mode: merge                             # snapshot | merge
+
+raw_to_bronze:
+  bronze:
+    schema: erp_bronze
+    table: customers
+  primary_keys:
+    - customer_id
+  columns:
+    - name: customer_id
+      type: string
+      description: Customer identifier
+    - name: updated_at
+      type: timestamp
+      description: Cursor. Bumped on every change. Nulls are not ingested.

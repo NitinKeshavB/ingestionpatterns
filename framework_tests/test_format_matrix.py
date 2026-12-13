@@ -1,4 +1,4 @@
-"""framework_examples/format_matrix: every file format with every quarantine style and schema evolution."""
+"""framework_spec_examples/format_matrix: every file format with every quarantine style and schema evolution."""
 
 from __future__ import annotations
 
@@ -11,10 +11,10 @@ import yaml
 
 from lakeflow_framework.config import SCHEMA_EVOLUTION, validate_configs
 from lakeflow_framework.ingestion import BUILD_DIR, generate
-from lakeflow_framework.load import get_strategy
-from lakeflow_framework.quality import compile_rules
+from lakeflow_framework.pipeline.load import get_strategy
+from lakeflow_framework.pipeline.quality import compile_rules
 
-ROOT = Path(__file__).resolve().parents[1] / "framework_examples" / "format_matrix"
+ROOT = Path(__file__).resolve().parents[1] / "framework_spec_examples" / "format_matrix"
 SOURCE = ROOT / "sources" / "fmtdemo"
 SPECS = SOURCE / "finance"
 FORMATS = ("csv", "text", "fixed_width", "parquet", "avro", "excel")

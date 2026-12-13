@@ -16,7 +16,7 @@ re-exports the public surface used by the CLI, projects, and tests.
 
 from __future__ import annotations
 
-from lakeflow_framework.generate import (
+from lakeflow_framework.source.generate import (
     generate,
     job_tags,
     node_id,
@@ -24,8 +24,8 @@ from lakeflow_framework.generate import (
     render_map,
     write_generated,
 )
-from lakeflow_framework.scaffold import new_source, new_table
-from lakeflow_framework.sources import (
+from lakeflow_framework.source.scaffold import new_source, new_table
+from lakeflow_framework.source.sources import (
     BUILD_DIR,
     ENVIRONMENT_VERSION,
     EVENT_LOG_SUFFIX,

@@ -1,0 +1,50 @@
+pipeline_id: price_book  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: merchandising  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+requested_by: pricing  # optional. Who asked for the table. Equals the project folder when the spec is in one
+data_domain: prices  # REQUIRED. Identifier
+team: pricing_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: pricing.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+catalog: framework_dev  # optional on a flat spec. Generated jobs pass the environment catalog instead
+job_name: merchandising_prices  # optional. Defaults to <source_system>_<delivery>
+
+notify:  # optional. Emails for this table. on_failure and on_success are address lists
+  on_failure:  # optional. Emails when the load fails
+    - pricing.owner@jll.com
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: internal  # REQUIRED. internal | confidential | highly_confidential
+
+source_to_raw:  # cloud_files only. How files land in the raw table. Those methods are frozen
+  method: autoloader  # cloud_files load method. autoloader | copy_into | ctas. Frozen: not in the MVP
+  source:  # REQUIRED. Where the rows come from and how they are read
+    system: catalog  # source system name on a flat cloud_files spec
+    format: parquet  # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+    path: s3://merch-landing/catalog/prices/  # see SPEC_GUIDE.md for the allowed values
+    external_location: merch_landing  # cloud_files only. abfss:// or s3:// location the raw load reads
+    path_glob: "*.parquet"  # optional. File name pattern: * and ? only. No brackets, braces, or /
+    max_files_per_trigger: 100  # optional. Integer > 0. How many files one trigger reads. Default 1000
+  raw:  # cloud_files raw table: schema and table
+    schema: catalog_raw  # schema of the cloud_files raw table
+    table: prices  # raw table name
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: catalog_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: prices  # optional. Bronze table. Default is the pipeline_id
+  dedup: false  # optional. true keeps the latest row per primary key inside the batch
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - sku
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: sku  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: list_price  # REQUIRED. Column name
+      type: decimal(18,2)  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: effective_on  # REQUIRED. Column name
+      type: date  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+  rules:  # optional list. Each: name required, expression required (true means a good row), on_fail, enabled
+    - name: list_price_positive  # REQUIRED. Rule name, unique in the table
+      expression: list_price > 0  # REQUIRED. SQL that is true for a good row. Null counts as a failure
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: catalog_quarantine  # quarantine schema. Default <source>_quarantine

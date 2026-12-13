@@ -1,6 +1,6 @@
 # Spec flows
 
-What a file spec decides, and what the framework does with each choice. The field-by-field contract is [SPEC_GUIDE.md](../framework_examples/SPEC_GUIDE.md). This page is the path.
+What a file spec decides, and what the framework does with each choice. The field-by-field contract is [SPEC_GUIDE.md](../framework_spec_examples/SPEC_GUIDE.md). This page is the path.
 
 Four figures:
 
@@ -10,6 +10,8 @@ Four figures:
 4. [Schema evolution](#figure-4-schema-evolution)
 
 A database table (`kind: database`) skips figures 2 and 4. It has no file, no `schema_evolution`, and no file parking. Figure 3 still applies to its rows.
+
+Compute is not one of these choices. Omit `compute` on `source.yaml` and the pipeline stays serverless. `mode: classic` names a node type for that pipeline only. The contract is in [source.yaml](README.md#sourceyaml).
 
 ## Figure 1. What a spec decides
 
@@ -54,11 +56,11 @@ flowchart TD
   four["4 Cue to start"]
   four --> ack{"acknowledge set?"}
   ack -->|no| now["Take the delivery on the run that finds it. A backfill never waits"]
-  ack -->|yes| wait["Wait for the delivery's own companion: zip name plus suffix, or file name plus suffix. Default suffix .OK, any case. Never inside the zip"]
-  wait --> late{"Companion here before wait?"}
+  ack -->|yes| wait["Wait beside the delivery. of delivery: the zip or file name plus the suffix. of control: each control file name plus the suffix. Default .OK, any case. Never inside the zip"]
+  wait --> late{"Every companion here before wait?"}
   late -->|yes| now
-  late -->|not yet| warning["WARNING archive waiting. The delivery stays"]
-  late -->|wait passed| ackfail["FAILED. Delivery moves to _failed"]
+  late -->|not yet| waiting["FAILED archive waiting. The delivery stays. This run keeps looking until wait"]
+  late -->|wait passed| ackfail["FAILED acknowledgement missing. Stays in inbound until the companion arrives"]
 
   now --> five["5 Recon"]
   five --> recon{"control.where"}
@@ -109,8 +111,10 @@ flowchart TD
 | `zip.folder` / `inbound.folder` | Where deliveries land | `inbound` |
 | `grain` | Date folder under `raw_path`: `day`, `minute`, or `month` | From the delivery schedule |
 | `on_fail` under `zip` | `block_zip`: one failed file takes the whole zip out of bronze and quarantine | `continue` |
-| `acknowledge.wait` | How long to wait for `<zip name>.OK` or `<file name>.OK`, then fail | No wait |
+| `acknowledge.wait` | How long after the delivery arrives the companion may come. The unpack task keeps looking for that long | No wait |
+| `acknowledge.of` | `control`: one `<control file>.OK` for each control file in the zip. Needs `control.where: file` | `delivery`: `<zip name>.OK` or `<file name>.OK` |
 | `acknowledge.suffix` | Companion ending, any case | `.OK` |
+| `acknowledge.replace_extension` | The suffix replaces the last extension (`X.csv` becomes `X.OK`) | The suffix is added (`X.csv.OK`) |
 | `control.where` | `file`, `inline`, or `none` | `none` |
 | `control.count` / `sum` / `sum_column` | The sender's figures. `sum_column` must be a declared column. A string column is cast for the sum and stored as text | No sum. Count is required for `file` and `inline` |
 | `control.date` / `date_format` | Business date kept on the row and the ledger. A value that is not a date in that format fails the delivery | The day the row was loaded. Format `dd/MM/yyyy` when `date` is set |
@@ -140,18 +144,18 @@ flowchart TD
   where -->|volume/inbound plain file| fileok{"acknowledge set?"}
 
   zipok -->|no| unzip
-  zipok -->|yes, companion missing, still inside wait| hold["Leave the zip. WARNING archive waiting"]
-  zipok -->|yes, wait passed| failed["Move to _failed. FAILED on load_ledger and ledger_detail"]
+  zipok -->|yes, companion missing, still inside wait| hold["Leave it. FAILED archive waiting. This run keeps looking"]
+  zipok -->|yes, wait passed| stayed["FAILED acknowledgement missing. Stays in inbound until the companion arrives"]
   zipok -->|companion beside the zip| unzip
 
   fileok -->|no| place
   fileok -->|yes, companion missing, still inside wait| hold
-  fileok -->|yes, wait passed| failed
+  fileok -->|yes, wait passed| stayed
   fileok -->|companion beside the file| place
 
   unzip["1 Unpack. Match glob, members, and the control file in any case"]
   unzip --> badzip{"Zip readable, control present, name matches?"}
-  badzip -->|no| failed
+  badzip -->|no| failed["Move to _failed. FAILED on both ledgers. Nothing is written"]
   badzip -->|yes| check
 
   place["1 Move the plain file into raw_path/grain"]
@@ -170,9 +174,11 @@ flowchart TD
   cols --> qr[("Quarantine")]
 ```
 
-The recon check reads the file before the rename into the path the pipeline reads. A miss leaves nothing for the pipeline. A backfill does not wait for the companion file, and it still checks the count and sum.
+The recon check reads the file before the rename into the path the pipeline reads. A miss leaves nothing for the pipeline and moves the delivery to `_failed`. A missing companion does not: inside `wait` the row is FAILED `archive: waiting` and the task keeps looking; after `wait` the row is FAILED `archive: acknowledgement missing` and the delivery stays in the inbound folder until the companion arrives. A backfill does not wait for the companion, and it still checks the count and sum.
 
-`ledger_detail` keeps `recon_where`, `recon_source`, `recon_count`, `recon_sum`, `recon_actual_count`, and `recon_actual_sum`. A zip row starts with `archive:`.
+A taken zip moves to `_archive/<grain>/` with its manifest. `_unpacked` is only where older zips were left; nothing new is written there.
+
+`ledger_detail` keeps `recon_where`, `recon_source`, `recon_count`, `recon_sum`, `recon_actual_count`, `recon_actual_sum`, `sum_breakdown`, and `load_business_date`. A zip row starts with `archive:`. A delivery refused before anything is written also gets one `load_ledger` row.
 
 ## Figure 3. Quarantine
 
@@ -217,7 +223,7 @@ Set `on_fail` on the table or on each rule, not both. The default quarantine nam
 
 This is a column the table does not have. A value that does not fit a column the table does have is [figure 3](#figure-3-quarantine) (`schema_conformance`), not this figure.
 
-`schema_evolution` applies to every volume format except `yaml`. `fixed_width` and `text` refuse `add_new_columns`: a new column needs a start and a length, or `rescue` to keep the extra text.
+`schema_evolution` applies to every volume format except `yaml`. `fixed_width` refuses `add_new_columns`: a new column needs a start and a length, or `rescue` to keep the extra text.
 
 ```mermaid
 flowchart TD

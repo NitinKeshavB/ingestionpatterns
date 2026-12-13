@@ -1,0 +1,59 @@
+pipeline_id: payroll_timesheets  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: people  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+requested_by: payroll  # optional. Who asked for the table. Equals the project folder when the spec is in one
+data_domain: timesheets  # REQUIRED. Identifier
+team: payroll_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: payroll.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+catalog: framework_dev  # optional on a flat spec. Generated jobs pass the environment catalog instead
+job_name: people_payroll  # optional. Defaults to <source_system>_<delivery>
+
+notify:  # optional. Emails for this table. on_failure and on_success are address lists
+  on_failure:  # optional. Emails when the load fails
+    - payroll.owner@jll.com
+  on_success:  # optional. Emails when the load succeeds
+    - payroll.owner@jll.com
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: highly_confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_personal
+    - pii_basic
+
+source_to_raw:  # cloud_files only. How files land in the raw table. Those methods are frozen
+  method: autoloader  # cloud_files load method. autoloader | copy_into | ctas. Frozen: not in the MVP
+  source:  # REQUIRED. Where the rows come from and how they are read
+    system: payroll  # source system name on a flat cloud_files spec
+    format: excel  # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+    path: abfss://landing@storage.dfs.core.windows.net/payroll/timesheets/  # see SPEC_GUIDE.md for the allowed values
+    external_location: payroll_landing  # cloud_files only. abfss:// or s3:// location the raw load reads
+    header_rows: 1  # REQUIRED for excel. 0 | 1
+    data_address: Timesheets!A1  # REQUIRED for excel. Sheet and first cell, for example 'Sheet1'!A1
+  raw:  # cloud_files raw table: schema and table
+    schema: payroll_raw  # schema of the cloud_files raw table
+    table: timesheets  # raw table name
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: payroll_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: timesheets  # optional. Bronze table. Default is the pipeline_id
+  dedup: true  # optional. true keeps the latest row per primary key inside the batch
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - employee_id
+    - work_date
+  watermark_column: updated_at  # REQUIRED for scd1 and scd2. Moves forward on every change
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: employee_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: work_date  # REQUIRED. Column name
+      type: date  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: hours  # REQUIRED. Column name
+      type: decimal(5,2)  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: updated_at  # REQUIRED. Column name
+      type: timestamp  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+  rules:  # optional list. Each: name required, expression required (true means a good row), on_fail, enabled
+    - name: hours_in_day  # REQUIRED. Rule name, unique in the table
+      expression: hours >= 0 AND hours <= 24  # REQUIRED. SQL that is true for a good row. Null counts as a failure
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: payroll_quarantine  # quarantine schema. Default <source>_quarantine

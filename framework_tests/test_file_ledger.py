@@ -6,8 +6,8 @@ from datetime import UTC, datetime
 
 import pytest
 
-from lakeflow_framework.load_metrics import LEDGER_COLUMNS
-from lakeflow_framework.pipeline_metrics import (
+from lakeflow_framework.jobs.load_metrics import LEDGER_COLUMNS
+from lakeflow_framework.pipeline.pipeline_metrics import (
     DETAIL_COLUMNS,
     DETAIL_SCHEMA,
     SUM_BREAKDOWN_TYPE,
@@ -446,7 +446,7 @@ def test_a_replay_does_not_write_files_the_cut_off_update_already_wrote() -> Non
     write_rows(spark, "aal_dev_fdh", [row], replay=True)
     assert "aal_dev_fdh.framework_meta.ledger_detail" not in spark.saved
     assert "aal_dev_fdh.framework_meta.load_ledger" in spark.saved
-    from lakeflow_framework.load_metrics import LEDGER_COLUMNS
+    from lakeflow_framework.jobs.load_metrics import LEDGER_COLUMNS
 
     written = dict(
         zip(

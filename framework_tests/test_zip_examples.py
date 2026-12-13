@@ -1,4 +1,4 @@
-"""The zip examples in framework_examples/zip_formats: every file format with every recon it takes."""
+"""The zip examples in framework_spec_examples/zip_formats: every file format with every recon it takes."""
 
 from __future__ import annotations
 
@@ -13,7 +13,6 @@ from pathlib import Path
 import pytest
 import yaml
 
-from lakeflow_framework import zip_ingest
 from lakeflow_framework.config import (
     INLINE_FORMATS,
     TOKEN,
@@ -21,8 +20,9 @@ from lakeflow_framework.config import (
     validate_configs,
 )
 from lakeflow_framework.ingestion import BUILD_DIR, generate
+from lakeflow_framework.landing import zip_ingest
 
-EXAMPLES = Path(__file__).resolve().parents[1] / "framework_examples" / "zip_formats"
+EXAMPLES = Path(__file__).resolve().parents[1] / "framework_spec_examples" / "zip_formats"
 SOURCE = EXAMPLES / "sources" / "zipdemo"
 SPECS = SOURCE / "finance"
 FORMATS = ("csv", "delimited", "text", "fixed_width", "json", "parquet", "avro", "excel")

@@ -7,7 +7,7 @@ from typing import Any
 
 import pytest
 
-from lakeflow_framework.silver_reader import choose_mode, read_new
+from lakeflow_framework.curation.silver_reader import choose_mode, read_new
 
 BRONZE = "aal.abs_bronze.gl_abs"
 SILVER = "aal.silver.rides"

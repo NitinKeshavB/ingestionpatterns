@@ -12,7 +12,7 @@ import sys
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.logs import job_logging, step
+from lakeflow_framework.support.logs import job_logging, step
 
 # (hot table, archive table, key columns for anti-join, age expression)
 MOVES = (

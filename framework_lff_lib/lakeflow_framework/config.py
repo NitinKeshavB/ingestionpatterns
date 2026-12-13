@@ -13,7 +13,7 @@ from typing import Any
 
 import yaml
 
-from lakeflow_framework.sqlnames import IDENTIFIER, TYPE_NAME
+from lakeflow_framework.support.sqlnames import IDENTIFIER, TYPE_NAME
 
 # autoloader, copy_into, and ctas land files in a raw table first. volume_files reads files that
 # are already in a raw Unity Catalog volume, and database_table reads a database table through a
@@ -2404,7 +2404,7 @@ def _delete_when(
 ) -> str | None:
     """SQL condition marking a source row as deleted. The row stays and is flagged, not removed."""
 
-    from lakeflow_framework.quality import assert_safe_rule_expression
+    from lakeflow_framework.pipeline.quality import assert_safe_rule_expression
 
     expression = _optional_text(value)
     if expression is None:
@@ -2528,7 +2528,7 @@ def _rules(
     columns: set[str] | None = None,
     default_action: str = "quarantine",
 ) -> list[QualityRule]:
-    from lakeflow_framework.quality import assert_safe_rule_expression
+    from lakeflow_framework.pipeline.quality import assert_safe_rule_expression
 
     if value is None:
         return []

@@ -1,0 +1,54 @@
+# Zip, one manifest control file with a row per data file. Shown as csv: set format to any of the eight. Quarantine is rules on this spec; on_fail block_zip takes the whole zip out.
+pipeline_id: zipdemo_csv_manifest           # REQUIRED. Starts with the source system name (zipdemo_); unique; letters, digits, _
+domain: finance                             # REQUIRED. Inherited from source.yaml when omitted. Identifier
+data_domain: zip_examples                   # REQUIRED. Identifier
+team: finance_squad                         # REQUIRED. Inherited from the folder or source.yaml when omitted. Identifier
+technical_owner: zipdemo.owner@jll.com      # REQUIRED. Inherited from the source owner when omitted. Email
+layer: bronze                               # optional. bronze (the only layer)
+job_name: zipdemo_daily                     # optional. Must be <source_system>_<delivery>, or leave out
+delivery: daily                             # REQUIRED when source.yaml has more than one delivery. A name under deliveries
+requested_by: finance                       # optional. Must equal the folder the spec is in (finance/)
+data:                                       # REQUIRED. classification is required; pii is optional
+  classification: internal                  # REQUIRED. internal | confidential | highly_confidential
+
+source:  # REQUIRED. Where the rows come from and how they are read
+  raw_path: csv_manifest/                   # REQUIRED for a zip table. Members go to <raw_path>/<grain>/<member>
+  format: csv                               # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+  delimiter: ","                            # REQUIRED for csv and delimited. At most 3 characters, no quote
+  header: true                              # optional. true (default) | false
+  schema_evolution: rescue                  # optional. rescue (default) | add_new_columns | fail | none
+  # optional, not set here:
+  #   quote: " | ' | none | double | single. Omit and the reader keeps its default
+  #   escape: one character, or none ("" or '' writes the quote twice)
+  #   escape_any: true | false (default false). That character escapes the next character
+  #   volume: a volume of the raw schema
+  #   expect_file: true | false (default true on a schedule)
+  #   max_files_per_trigger: integer > 0
+  #   file_events: true | false (default false)
+  #   infer_schema: typed | strings (only with no declared columns)
+  zip:                                      # REQUIRED for a zipped table. Needs glob and members. Append loads only
+    glob: "CSV_MANIFEST_*.zip"              # REQUIRED. Archive name: * and ?, ends .zip, no {token}
+    members: "csv_*.csv"                    # REQUIRED. Data file name in the zip: * and ?, {token} at most once
+    on_fail: block_zip                      # optional. continue (default) | block_zip. one failed file takes the whole zip out
+    # acknowledge: {wait: 2h}  # optional. Waits for <zip name>.OK beside the zip. Omit and nothing waits.
+    # Names match in any case. A count or sum is checked before the file is placed for the pipeline.
+    # optional, not set here:
+    #   folder: where zips land (default inbound; not starting _)
+    #   grain: day | minute | month (default from the delivery schedule)
+    control:                                # optional; left out = where: none. where says how the recon is read
+      where: file                           # REQUIRED. file | inline | none
+      file: "csv_manifest.ctl"              # REQUIRED if where=file; not allowed otherwise. {token} pairs it with its data file
+      file_column: FILE_NAME                # needed when one control file covers several data files (a row per file). ties each control row to its data file
+      count: RECCOUNT                       # REQUIRED if where=file or inline. Header name (file); field number or header (inline)
+      sum: RECSUM                           # optional; needs sum_column. Same form as count
+      sum_column: amount                    # needed with sum. Must be a column declared under raw_to_bronze.columns
+      delimiter: "|"                        # optional. Splits the control file or line. At most 3 characters
+      next_run: hold                        # optional. proceed (default) | hold. after a failure take no other zip until it is fixed
+
+raw_to_bronze:                              # REQUIRED section: bronze, columns, rules, on_fail, load_type, primary_keys...
+  bronze: {schema: zipdemo_bronze, table: csv_manifest}  # optional {schema, table, cluster_by}. Defaults: <source>_bronze, the pipeline_id, no cluster_by (max 4)
+  columns:                                  # optional list. Each: name REQUIRED, type (default string), description, classification, pii. Declare sum_column here
+    - {name: record_id, type: string}
+    - {name: amount, type: "decimal(18,2)"}
+
+quarantine: {schema: zipdemo_quarantine}    # optional {schema, table, description}. Omitted: no quarantine unless rules exist

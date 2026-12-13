@@ -1,0 +1,30 @@
+# SFTP fetch. Files are copied into raw_volume, then bronze reads that volume.
+# Omit this whole fetch block when the files are already in the volume.
+# The password and the PEM are not in this file. See connections/README.md.
+
+source_system: sftp_demo
+domain: finance
+owner: billing.owner@jll.com
+kind: sftp_files
+
+raw_volume:
+  schema: billing_raw
+  volume: landing
+
+fetch:
+  connector: sftp                         # sftp. Copies sftp:// into raw_volume. Bronze stays volume_files.
+  connection_name: billing_sftp           # REQUIRED. The Unity Catalog connection. Not the host.
+  host: sftp.example.com                  # REQUIRED. Must match the host on that connection.
+  port: 22                                # optional. Default 22. Must match the connection.
+  path: /inbound/invoices                 # REQUIRED. Absolute path on the server, from /.
+  secrets:
+    scope: aal-fdh                        # REQUIRED. Databricks secret scope backed by Azure Key Vault.
+    keys:                                 # key names only. The values stay in the vault.
+      user: billing-sftp-user             # secret('aal-fdh', 'billing-sftp-user') on the connection
+      pem_private_key: billing-sftp-pem   # key name in the vault. The PEM value is not written here.
+      pem_key_passphrase: billing-sftp-passphrase
+      # password: billing-sftp-password   # use this instead of the two PEM keys for password auth
+
+deliveries:
+  daily:
+    schedule: "0 0 6 * * ?"

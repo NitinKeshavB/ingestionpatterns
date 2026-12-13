@@ -10,9 +10,9 @@ from typing import Any
 import pytest
 
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.load_metrics import LEDGER_COLUMNS
-from lakeflow_framework.pipeline import _configs_from_manifest, _install_recorder
-from lakeflow_framework.pipeline_metrics import (
+from lakeflow_framework.jobs.load_metrics import LEDGER_COLUMNS
+from lakeflow_framework.pipeline.pipeline import _configs_from_manifest, _install_recorder
+from lakeflow_framework.pipeline.pipeline_metrics import (
     LEDGER_SCHEMA,
     Dataflow,
     UpdateRecorder,
@@ -512,7 +512,7 @@ def test_the_pipeline_installs_a_recorder_for_every_table_in_the_delivery() -> N
         dict(zip(columns, record, strict=True))
         for record in spark.saved["aal_dev_fdh.framework_meta.load_ledger"].data
     )
-    from lakeflow_framework.pipeline import batch_id
+    from lakeflow_framework.pipeline.pipeline import batch_id
 
     # The ledger keeps the _batch_id the bronze rows of this run carry, beside the update id.
     assert loaded_row["batch_id"] == broken_row["batch_id"] == batch_id()

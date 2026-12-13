@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 from lakeflow_framework import LoadMethod
-from lakeflow_framework.metadata import ddl_text
-from lakeflow_framework.sources import PACKAGE_VERSION, PERFORMANCE_TARGET
-from lakeflow_framework.spark_types import require_writer
-from lakeflow_framework.sqlnames import TYPE_NAME, sql_string
+from lakeflow_framework.registry.metadata import ddl_text
+from lakeflow_framework.source.sources import PACKAGE_VERSION, PERFORMANCE_TARGET
+from lakeflow_framework.support.spark_types import require_writer
+from lakeflow_framework.support.sqlnames import TYPE_NAME, sql_string
 
 
 def test_load_method_exports_mvp_and_frozen_names():

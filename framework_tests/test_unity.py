@@ -7,8 +7,8 @@ from pathlib import Path
 import pytest
 
 from lakeflow_framework.config import config_from_document
-from lakeflow_framework.metadata import ddl_statements, framework_object, object_rows
-from lakeflow_framework.unity import (
+from lakeflow_framework.registry.metadata import ddl_statements, framework_object, object_rows
+from lakeflow_framework.registry.unity import (
     apply_metadata,
     declared_metadata,
     lookup_sql,
@@ -125,7 +125,7 @@ def test_a_removed_tag_is_unset_and_a_changed_comment_is_set():
         {"table_name": BRONZE, "tag_name": "cost_centre", "tag_value": "x"},
     ]
     spark = _Spark(table_tags=applied_tags)
-    from lakeflow_framework.unity import applied_metadata
+    from lakeflow_framework.registry.unity import applied_metadata
 
     applied, existing = applied_metadata(spark.answers)
     statements = plan_statements(declared, applied, existing)

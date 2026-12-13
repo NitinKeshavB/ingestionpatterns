@@ -9,8 +9,13 @@ import sys
 
 from pyspark.sql import SparkSession
 
-from lakeflow_framework.backfill import BackfillError, parse_selection, run_backfill, warning_text
-from lakeflow_framework.logs import job_logging, step
+from lakeflow_framework.jobs.backfill import (
+    BackfillError,
+    parse_selection,
+    run_backfill,
+    warning_text,
+)
+from lakeflow_framework.support.logs import job_logging, step
 
 
 def _flag(value: str) -> bool:

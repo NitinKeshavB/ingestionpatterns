@@ -28,6 +28,8 @@ isProject: false
 
 # Zip extract, recon, and every file type
 
+This plan is done. The behaviour that shipped is in [framework_docs/FLOWS.md](../framework_docs/FLOWS.md), [framework_docs/END_TO_END.md](../framework_docs/END_TO_END.md), and [framework_spec_examples/SPEC_GUIDE.md](../framework_spec_examples/SPEC_GUIDE.md). The checklist below is the original list, not open work.
+
 The samples are in `sample files/`. Each table says where recon lives. A delivery can mix the three. The file layouts are in [Samples](#samples).
 
 - `control.where: file` — a second file in the same zip, chosen by a name pattern (`*.ctl`, `*_recon.csv`). A ctl has a header. The spec names the count column and any sum column from that header. The data file is loaded whole. The ctl is not loaded.
@@ -63,7 +65,7 @@ flowchart TD
 
 ## File types: one schema, one set of rules
 
-The gaps below are choices in this framework, not Databricks limits. Quarantine, drop, warn, fail, and backfill already run on whatever rows the reader returns. They are not csv-only. `schema_evolution` is wired only for csv, delimited, and json because [`load.py`](framework_lff_lib/lakeflow_framework/load.py) sets `cloudFiles.schemaEvolutionMode` only for those. Excel is forced to `none` in that same function. `fixed_width` is refused on a volume in [`config.py`](framework_lff_lib/lakeflow_framework/config.py) because the volume read uses `file_columns()` and never the `substring` cut that [`projection_exprs`](framework_lff_lib/lakeflow_framework/load.py) already has. Databricks has no fixed-width format. A `.dat` file is a name: the spec says `delimited` or `fixed_width`.
+These are the rules that shipped. Quarantine, drop, warn, fail, and backfill run on whatever rows the reader returns. `schema_evolution` is set for csv, delimited, text, json, parquet, avro, and excel in [`load.py`](../framework_lff_lib/lakeflow_framework/pipeline/load.py). `fixed_width` is allowed on a volume and refuses `add_new_columns`, because a new column needs a start and a length. Databricks has no fixed-width format. A `.dat` file is a name: the spec says `delimited` or `fixed_width`.
 
 Every format uses the same rules, the same quarantine choice, the same backfill modes, and the same four `schema_evolution` values. No second engine. What "a new column" means follows the file:
 
@@ -79,7 +81,7 @@ A value that does not fit a declared column follows `on_fail` for every format t
 
 A member under `raw_path/<grain>/` is an ordinary file. These behaviors stay in the code that already has them. This build does not add a second copy of them.
 
-Schema evolution, from [`load.py`](framework_lff_lib/lakeflow_framework/load.py) and [`quality.py`](framework_lff_lib/lakeflow_framework/quality.py):
+Schema evolution, from [`load.py`](framework_lff_lib/lakeflow_framework/pipeline/load.py) and [`quality.py`](framework_lff_lib/lakeflow_framework/pipeline/quality.py):
 
 - `rescue`, the default: the new values stay in `_rescued_data`. The `new_columns` check only warns, so the row loads and the file is `WARNING`.
 - `add_new_columns`: the new field becomes a column. `infer_columns_refresh` registers it. The file is `WARNING`, with the added column and its type.
@@ -211,7 +213,7 @@ Every zip and every member ends the run in exactly one place, and that place has
 
 A member written to `raw_path` that the pipeline did not read gets a `FAILED` row in the same run (`error_message` `not loaded: <path>`). A zip left in `inbound/` after the unpack task is the same kind of failure. Counts on those rows are 0. The job fails. No file stays on the volume without a ledger row, and no ledger row points at a path the run did not place.
 
-A scheduled run does not load a path that is already in bronze. The first load of a new path appends, which is the tested path. A second load happens only through backfill. Backfill already deletes the earlier bronze and quarantine rows for that `_src_file_path` and keeps the new batch (`_remove` in [backfill.py](framework_lff_lib/lakeflow_framework/backfill.py)). The new rows are the only copy of that file. Other files and other dates stay. A load does not clear the whole table, or a whole date, because one file arrived. This build does not add a second delete.
+A scheduled run does not load a path that is already in bronze. The first load of a new path appends, which is the tested path. A second load happens only through backfill. Backfill already deletes the earlier bronze and quarantine rows for that `_src_file_path` and keeps the new batch (`_remove` in [backfill.py](framework_lff_lib/lakeflow_framework/jobs/backfill.py)). The new rows are the only copy of that file. Other files and other dates stay. A load does not clear the whole table, or a whole date, because one file arrived. This build does not add a second delete.
 
 ## Reprocess from `_archive` or `_failed`
 

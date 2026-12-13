@@ -27,13 +27,13 @@ A table is registered once. Two requests for the same file share one bronze tabl
 ## What is built
 
 - `project.yaml` with silver, gold, and `products`, `triggered_by`, `reads`, and deadlines
-- Reference checks against the bronze tables of an ingestion bundle and the other projects. `./run.sh projects:generate` and `projects:check` check against the example sources in `framework_examples/ingestion`, not `framework_ingestion`.
+- Reference checks against the bronze tables of an ingestion bundle and the other projects. `./run.sh projects:generate` and `projects:check` check against the example sources in `framework_spec_examples/ingestion`, not `framework_ingestion`.
 - The lower-layers-only rule, unique table names across projects, and no loops between projects
 - `PROJECT_MAP.md` per project and `PROJECTS_INDEX.md`
 - `new-project` and the generated per-project `databricks.yml` with targets
 - `bundle:validate` and `bundle:deploy` regenerate the maps first
 
-## What is not built (phase 1)
+## What is not built (final phase)
 
 - The transform for a silver, gold, or product table. There is no config for it yet.
 - A pipeline and job generated per project from `project.yaml`.
@@ -46,7 +46,7 @@ A table is registered once. Two requests for the same file share one bronze tabl
 | --- | --- |
 | One source, one delivery | Default. One trigger, one job. |
 | A source with several cadences | Several deliveries in `source.yaml`; each table names one. |
-| Files arrive one at a time but silver needs the full set | Trigger on a completion marker or gate on the expected files. Per-file arrival would start silver too early. Open question for phase 1. |
+| Files arrive one at a time but silver needs the full set | Trigger on a completion marker or gate on the expected files. Per-file arrival would start silver too early. Open question for the final phase. |
 | Silver joins two sources | `triggered_by` lists both; it waits for both. |
 | Gold across several projects | Same rule, across projects. |
 | A table is read but should not wait | List it under `reads`. |

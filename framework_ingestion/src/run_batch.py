@@ -9,7 +9,7 @@ from pathlib import Path
 from pyspark.sql import SparkSession
 
 from lakeflow_framework.config import validate_configs
-from lakeflow_framework.pipeline import assemble
+from lakeflow_framework.pipeline.pipeline import assemble
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

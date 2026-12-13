@@ -8,9 +8,9 @@ from pathlib import Path
 import pytest
 
 from lakeflow_framework.config import FORMATS, SCHEMA_EVOLUTION, config_from_document
-from lakeflow_framework.load import RESCUE_FORMATS, get_strategy, keeps_rescued
-from lakeflow_framework.pipeline import has_blocking, read_columns, stage_frame
-from lakeflow_framework.quality import compile_rules
+from lakeflow_framework.pipeline.load import RESCUE_FORMATS, get_strategy, keeps_rescued
+from lakeflow_framework.pipeline.pipeline import has_blocking, read_columns, stage_frame
+from lakeflow_framework.pipeline.quality import compile_rules
 from test_sources import FILE_SOURCE, _config, _volume_spec
 
 FORMAT_SOURCE = {
@@ -90,7 +90,7 @@ def test_a_fixed_width_file_loads_from_a_volume_cut_into_the_spec_columns(tmp_pa
 
 
 def test_a_csv_is_read_exactly_as_before() -> None:
-    from lakeflow_framework.pipeline import file_columns
+    from lakeflow_framework.pipeline.pipeline import file_columns
 
     class Csv:
         file_format = "csv"

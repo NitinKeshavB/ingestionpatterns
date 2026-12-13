@@ -1,0 +1,23 @@
+# Lakeflow Connect database. The source table loads straight into the bronze table.
+# There is no raw volume and no landing schema.
+# Omit fetch, and set foreign_catalog, when bronze should read a foreign catalog instead.
+# The password is not in this file. See connections/README.md.
+
+source_system: sqlserver_demo
+domain: finance
+owner: erp.owner@jll.com
+kind: database
+
+fetch:
+  connector: sql_server                   # sql_server | azure_sql | postgresql | mysql | oracle
+  connection_name: erp_sqlserver          # REQUIRED. Unity Catalog connection. Password is secret() there.
+  cursor_columns:                         # REQUIRED. A list. A column bumped on every insert and update.
+    - updated_at
+  secrets:
+    scope: aal-fdh                        # Databricks secret scope backed by Azure Key Vault
+    keys:
+      password: erp-sql-password          # secret('aal-fdh', 'erp-sql-password') on the connection
+
+deliveries:
+  nightly:
+    schedule: "0 0 2 * * ?"

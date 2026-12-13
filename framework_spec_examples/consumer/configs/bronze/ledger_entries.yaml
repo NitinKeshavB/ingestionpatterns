@@ -1,0 +1,54 @@
+pipeline_id: ledger_entries  # REQUIRED. Starts with the source system name; unique; letters, digits, _
+domain: finance  # REQUIRED. Identifier. A table inherits this from source.yaml when it omits it
+requested_by: ledger  # optional. Who asked for the table. Equals the project folder when the spec is in one
+data_domain: entries  # REQUIRED. Identifier
+team: ledger_squad  # REQUIRED. Identifier. Inherited from the folder or source.yaml when omitted
+technical_owner: ledger.owner@jll.com  # REQUIRED. Email. Inherited from the source owner when omitted
+layer: bronze  # optional. bronze is the only layer
+catalog: framework_dev  # optional on a flat spec. Generated jobs pass the environment catalog instead
+job_name: finance_ledger  # optional. Defaults to <source_system>_<delivery>
+
+notify:  # optional. Emails for this table. on_failure and on_success are address lists
+  on_failure:  # optional. Emails when the load fails
+    - ledger.owner@jll.com
+
+data:  # REQUIRED. classification is required; pii is optional
+  classification: confidential  # REQUIRED. internal | confidential | highly_confidential
+  pii:  # optional. Sensitivity tags. A list
+    - pii_finance
+
+source_to_raw:  # cloud_files only. How files land in the raw table. Those methods are frozen
+  method: ctas  # cloud_files load method. autoloader | copy_into | ctas. Frozen: not in the MVP
+  source:  # REQUIRED. Where the rows come from and how they are read
+    system: ledger  # source system name on a flat cloud_files spec
+    format: fixed_width  # REQUIRED. csv | delimited | text | fixed_width | json | parquet | avro | excel
+    path: s3://finance-landing/ledger/entries/  # see SPEC_GUIDE.md for the allowed values
+    fixed_columns:  # REQUIRED for fixed_width. Each column: name, start (from 1), length
+      - name: account_id  # REQUIRED. Field name in the fixed-width record
+        start: 1  # fixed_width. First character, counting from 1
+        length: 10  # fixed_width. How many characters the field takes
+      - name: amount  # REQUIRED. Field name in the fixed-width record
+        start: 11  # fixed_width. First character, counting from 1
+        length: 12  # fixed_width. How many characters the field takes
+  raw:  # cloud_files raw table: schema and table
+    schema: ledger_raw  # schema of the cloud_files raw table
+    table: entries  # raw table name
+
+raw_to_bronze:  # REQUIRED. bronze target, columns, rules, load_type, and keys
+  bronze:  # optional schema, table, and cluster_by. Defaults: <source>_bronze and the pipeline_id
+    schema: ledger_bronze  # optional. Bronze schema. Default <source>_bronze
+    table: entries  # optional. Bronze table. Default is the pipeline_id
+  dedup: false  # optional. true keeps the latest row per primary key inside the batch
+  primary_keys:  # REQUIRED for dedup, scd1, and scd2. Column names
+    - account_id
+  columns:  # optional list. Each: name required, type (default string), description, classification, pii
+    - name: account_id  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+    - name: amount  # REQUIRED. Column name
+      type: string  # optional. Spark type. Default string. decimal(p,s), date, timestamp, int, bigint, double
+  rules:  # optional list. Each: name required, expression required (true means a good row), on_fail, enabled
+    - name: account_present  # REQUIRED. Rule name, unique in the table
+      expression: length(trim(account_id)) > 0  # REQUIRED. SQL that is true for a good row. Null counts as a failure
+
+quarantine:  # optional schema, table, description. Omitted: no quarantine table unless rules exist
+  schema: ledger_quarantine  # quarantine schema. Default <source>_quarantine

@@ -3,7 +3,7 @@
 One job, `framework_backfill`, does all three. This page says which mode to pick, what to type,
 and what to check after. The rules behind it are in
 [QUALITY_RULES.md](../framework_ingestion/QUALITY_RULES.md#reloading-files-backfill); if the two
-disagree, that page and `framework_lff_lib/lakeflow_framework/backfill.py` are right.
+disagree, that page and `framework_lff_lib/lakeflow_framework/jobs/backfill.py` are right.
 
 **Always dry-run first.** `dry_run` starts as `true`: it lists the files and changes nothing.
 Read the list, then run again with `dry_run=false`.
@@ -121,7 +121,7 @@ A file is `FAILED` in `ledger_detail` for one of these reasons. Fix the cause fi
 | `file has no rows` | an empty file | Resubmit a file with rows |
 | `recon count: ...` / `recon sum: ...` / `recon file missing: ...` | a delivery's recon did not match, or its control file was missing | Get a corrected delivery; put it back in the inbound folder (default `inbound/`) |
 | `recon sum column ... is not in ...` | a data file has no column named by `sum_column` | Send the file with that column, or correct `sum_column` |
-| `archive: acknowledgement missing: ...` | the `.OK` did not arrive within `wait` | Confirm with the sender, then backfill the delivery by name. A backfill does not wait for the `.OK` |
+| `archive: acknowledgement missing: ...` | the companion did not arrive within `wait`. The delivery is still in the inbound folder | Send the companion. The next regular run takes it. A backfill that names the delivery also takes it, and does not wait |
 | `already processed: ...` | the same delivery name arrived twice | Rename or confirm it is a true duplicate |
 | `archive: corrupt or truncated zip` / `encrypted zip` / `zip inside a zip` | the zip cannot be read | Get a good zip |
 

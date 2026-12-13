@@ -8,8 +8,8 @@ from pathlib import Path
 
 import pytest
 
-from lakeflow_framework import backfill
-from lakeflow_framework.backfill import (
+from lakeflow_framework.jobs import backfill
+from lakeflow_framework.jobs.backfill import (
     BackfillError,
     Result,
     Selection,
@@ -18,7 +18,7 @@ from lakeflow_framework.backfill import (
     reader_filters,
     warning_text,
 )
-from lakeflow_framework.pipeline_metrics import DETAIL_COLUMNS, FILE_COLUMNS, file_records
+from lakeflow_framework.pipeline.pipeline_metrics import DETAIL_COLUMNS, FILE_COLUMNS, file_records
 from test_sources import FILE_SOURCE, _config, _volume_spec
 
 
@@ -197,7 +197,7 @@ def test_the_job_has_an_on_fail_parameter_that_is_empty_by_default_and_passed_to
 def test_on_fail_gives_every_rule_and_every_added_check_one_action_for_the_run(
     tmp_path: Path,
 ) -> None:
-    from lakeflow_framework.quality import blocking_rules, compile_rules
+    from lakeflow_framework.pipeline.quality import blocking_rules, compile_rules
 
     config = _fail_config(tmp_path)
     assert blocking_rules(compile_rules(config)) == ["id_format"]  # the table's own: fail
@@ -217,7 +217,7 @@ def test_on_fail_gives_every_rule_and_every_added_check_one_action_for_the_run(
 def test_a_full_refresh_resets_the_per_file_dataset_of_a_table_that_drops_rows(
     tmp_path: Path,
 ) -> None:
-    from lakeflow_framework.backfill import Result, _full_refresh
+    from lakeflow_framework.jobs.backfill import Result, _full_refresh
 
     rules = (
         "  on_fail: drop\n"
@@ -239,7 +239,7 @@ def test_a_value_that_is_not_an_action_is_refused() -> None:
 
 
 def test_the_reload_is_judged_by_the_override_not_the_table(tmp_path: Path, monkeypatch) -> None:
-    from lakeflow_framework.quality import blocking_rules, compile_rules
+    from lakeflow_framework.pipeline.quality import blocking_rules, compile_rules
 
     config = _fail_config(tmp_path)
     judged: list = []
@@ -397,7 +397,7 @@ class _Registry:
 
 
 def _load_as(tmp_path: Path, monkeypatch, name: str, registry: _Registry):
-    from lakeflow_framework import pipeline
+    from lakeflow_framework.pipeline import pipeline
 
     config = _config(tmp_path, FILE_SOURCE, "files_things.yaml", _volume_spec())
     document = config.canonical()
