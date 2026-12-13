@@ -1,0 +1,28 @@
+# SFTP fetch. generate reads this and adds a fetch_files task before the bronze pipeline.
+# The password and the PEM are not in this file. The connection holds secret('<scope>', '<key>').
+
+source_system: sftp_demo
+domain: finance
+owner: billing.owner@jll.com
+kind: sftp_files
+
+raw_volume:
+  schema: billing_raw
+  volume: landing
+
+fetch:
+  connector: sftp
+  connection_name: billing_sftp
+  host: sftp.example.com
+  port: 22
+  path: /inbound/invoices
+  secrets:
+    scope: aal-fdh
+    keys:
+      user: billing-sftp-user
+      pem_private_key: billing-sftp-pem
+      pem_key_passphrase: billing-sftp-passphrase
+
+deliveries:
+  daily:
+    schedule: "0 0 6 * * ?"

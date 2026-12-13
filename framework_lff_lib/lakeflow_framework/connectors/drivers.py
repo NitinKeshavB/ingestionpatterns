@@ -1,6 +1,7 @@
 """JDBC drivers for engines that have no Lakeflow Connect connector.
 
-The jar is not in this repo. The registry names the class and the file on the platform volume.
+The jar is not in this repo. DB2 is the known driver. Any other engine names its class and jar
+file on the spec. The file sits on the platform volume.
 """
 
 from __future__ import annotations

@@ -1,0 +1,27 @@
+# The source table is written straight into the bronze table. There is no volume.
+pipeline_id: jdbc_demo_policies
+domain: insurance
+data_domain: policies
+requested_by: policies
+delivery: nightly
+
+data:
+  classification: confidential
+
+source:
+  table: pol.policy
+  mode: merge
+
+raw_to_bronze:
+  bronze:
+    schema: policies_bronze
+    table: policies
+  primary_keys:
+    - policy_id
+  columns:
+    - name: policy_id
+      type: string
+      description: Policy identifier
+    - name: updated_at
+      type: timestamp
+      description: Cursor column

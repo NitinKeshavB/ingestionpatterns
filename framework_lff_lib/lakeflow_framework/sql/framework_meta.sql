@@ -710,6 +710,221 @@ SELECT
 FROM ${catalog}.framework_meta.v_asset_registry_current
 WHERE object_kind IN ('table', 'streaming_table', 'materialized_view');
 
+-- One table name returns its job, spec, source, and both directions of lineage.
+-- Filter table_name. direction is self, upstream, or downstream. config is the related row.
+CREATE OR REPLACE VIEW ${catalog}.framework_meta.v_table_dependencies AS
+WITH asset AS (
+  SELECT object_kind, full_name, parent_full_name, relation, owner, config
+  FROM ${catalog}.framework_meta.v_asset_registry_current
+),
+securable AS (
+  SELECT
+    full_name AS table_name,
+    object_kind,
+    owner AS source_system,
+    config:pipeline_id::STRING AS pipeline_id,
+    config:job_name::STRING AS job_name,
+    config:layer::STRING AS layer,
+    config:load_method::STRING AS load_method,
+    config:load_type::STRING AS load_type,
+    config:source_catalog::STRING AS source_catalog,
+    config:source_table::STRING AS source_table,
+    config:watermark_column::STRING AS watermark_column,
+    config
+  FROM asset
+  WHERE object_kind IN ('table', 'streaming_table', 'materialized_view')
+)
+SELECT
+  table_name,
+  'self' AS direction,
+  object_kind AS related_kind,
+  table_name AS related_name,
+  CAST(NULL AS STRING) AS relation,
+  pipeline_id,
+  job_name,
+  source_system,
+  layer,
+  load_method,
+  load_type,
+  CAST(NULL AS STRING) AS path,
+  source_catalog,
+  source_table,
+  watermark_column,
+  config
+FROM securable
+UNION ALL
+SELECT
+  s.table_name,
+  'self',
+  p.object_kind,
+  p.full_name,
+  p.relation,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  s.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  s.source_catalog,
+  s.source_table,
+  s.watermark_column,
+  p.config
+FROM securable s
+JOIN asset p ON p.object_kind = 'pipeline' AND p.full_name = s.pipeline_id
+UNION ALL
+SELECT
+  s.table_name,
+  'self',
+  w.object_kind,
+  w.full_name,
+  w.relation,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  s.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  s.source_catalog,
+  s.source_table,
+  s.watermark_column,
+  w.config
+FROM securable s
+JOIN asset w ON w.object_kind = 'workflow' AND w.full_name = s.job_name
+UNION ALL
+SELECT
+  s.table_name,
+  'self',
+  src.object_kind,
+  src.full_name,
+  src.relation,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  s.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  s.source_catalog,
+  s.source_table,
+  s.watermark_column,
+  src.config
+FROM securable s
+JOIN asset src ON src.object_kind = 'source_system' AND src.full_name = s.source_system
+UNION ALL
+SELECT
+  s.table_name,
+  'self',
+  c.object_kind,
+  c.full_name,
+  c.relation,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  s.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  s.source_catalog,
+  s.source_table,
+  s.watermark_column,
+  c.config
+FROM securable s
+JOIN asset c ON c.object_kind = 'column' AND c.parent_full_name = s.table_name
+UNION ALL
+SELECT
+  s.table_name,
+  'upstream',
+  f.object_kind,
+  f.full_name,
+  f.relation,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  f.config:layer::STRING,
+  s.load_method,
+  s.load_type,
+  f.config:path::STRING,
+  coalesce(f.config:catalog::STRING, s.source_catalog),
+  coalesce(f.config:table::STRING, s.source_table),
+  coalesce(f.config:watermark_column::STRING, s.watermark_column),
+  f.config
+FROM securable s
+JOIN asset f
+  ON f.object_kind = 'flow' AND f.parent_full_name = s.pipeline_id AND f.relation = 'reads'
+UNION ALL
+SELECT
+  s.table_name,
+  CASE
+    WHEN s.layer = 'quarantine' THEN 'upstream'
+    WHEN o.layer = 'quarantine' THEN 'downstream'
+    WHEN s.layer = 'raw' AND o.layer = 'bronze' THEN 'downstream'
+    WHEN s.layer = 'bronze' AND o.layer = 'raw' THEN 'upstream'
+  END,
+  o.object_kind,
+  o.table_name,
+  CASE o.layer WHEN 'quarantine' THEN 'rejects_to' ELSE 'writes' END,
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  o.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  o.source_catalog,
+  o.source_table,
+  o.watermark_column,
+  o.config
+FROM securable s
+JOIN securable o ON o.pipeline_id = s.pipeline_id AND o.table_name <> s.table_name
+WHERE CASE
+  WHEN s.layer = 'quarantine' AND o.layer IN ('raw', 'bronze') THEN 1
+  WHEN o.layer = 'quarantine' AND s.layer IN ('raw', 'bronze') THEN 1
+  WHEN s.layer = 'raw' AND o.layer = 'bronze' THEN 1
+  WHEN s.layer = 'bronze' AND o.layer = 'raw' THEN 1
+END = 1
+UNION ALL
+SELECT
+  s.table_name,
+  'upstream',
+  u.object_kind,
+  u.table_name,
+  'reads',
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  u.layer,
+  s.load_method,
+  s.load_type,
+  CAST(NULL AS STRING),
+  u.source_catalog,
+  u.source_table,
+  u.watermark_column,
+  u.config
+FROM securable s
+JOIN securable u ON concat(s.source_catalog, '.', s.source_table) = u.table_name
+UNION ALL
+SELECT
+  s.table_name,
+  'downstream',
+  d.object_kind,
+  d.table_name,
+  'reads',
+  s.pipeline_id,
+  s.job_name,
+  s.source_system,
+  d.layer,
+  d.load_method,
+  d.load_type,
+  CAST(NULL AS STRING),
+  d.source_catalog,
+  d.source_table,
+  d.watermark_column,
+  d.config
+FROM securable s
+JOIN securable d ON concat(d.source_catalog, '.', d.source_table) = s.table_name;
+
 CREATE OR REPLACE VIEW ${catalog}.framework_meta.v_ownership_conflicts AS
 WITH holders AS (
   SELECT DISTINCT

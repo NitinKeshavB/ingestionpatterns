@@ -9,16 +9,13 @@ marked failed because a column could not be registered, and the next run tries a
 """
 
 import argparse
-import logging
 
 from pyspark.sql import SparkSession
 
 from lakeflow_framework.jobs.infer_columns import infer_columns
-
-log = logging.getLogger("infer_columns")
+from lakeflow_framework.support.logs import job_logging, step
 
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", required=True)
     parser.add_argument(
@@ -28,9 +25,17 @@ if __name__ == "__main__":
     )
     parser.add_argument("pipelines", nargs="+")
     args = parser.parse_args()
+    log = job_logging("infer_columns")
+    log.info(
+        "catalog %s, refresh %s, pipelines %s",
+        args.catalog,
+        args.refresh,
+        ", ".join(args.pipelines),
+    )
     spark = SparkSession.builder.getOrCreate()
     try:
-        done = infer_columns(spark, args.catalog, args.pipelines, refresh=args.refresh)
+        with step(log, "register inferred columns"):
+            done = infer_columns(spark, args.catalog, args.pipelines, refresh=args.refresh)
         for pipeline_id, result in done.items():
             log.info("%s: %s", pipeline_id, result)
     except Exception:

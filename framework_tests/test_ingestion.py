@@ -808,9 +808,9 @@ def test_a_table_needs_a_volume_when_source_yaml_names_none(bundle: Path) -> Non
     assert "source.volume is required" in errors
 
 
-def test_fetch_is_refused_until_it_is_built(bundle: Path) -> None:
+def test_fetch_without_a_connector_is_refused(bundle: Path) -> None:
     errors = _source_problems(bundle, "deliveries:", "fetch: {from: sftp}\ndeliveries:")
-    assert "fetch is not built" in errors
+    assert "fetch.connector is required" in errors
 
 
 def test_database_source_needs_a_foreign_catalog_and_a_schedule() -> None:

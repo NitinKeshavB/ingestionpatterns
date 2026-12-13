@@ -100,6 +100,7 @@ def build_pipeline(
 ) -> Graph:
     if spark is None and pipelines is None and metadata is None and config is None:
         # The one-line pipeline file: build_pipeline("<id>"). Use the running session.
+        _job_log()
         pipelines = _cluster_pipelines()
         spark = _cluster_session()
     parsed = _resolve_config(pipeline_id, spark, metadata, config)
@@ -131,6 +132,7 @@ def build_pipelines(
     if not pipeline_ids:
         return []
     if spark is None and pipelines is None and metadata is None:
+        _job_log()
         pipelines = _cluster_pipelines()
         spark = _cluster_session()
     graphs: list[Graph] = []
@@ -409,6 +411,14 @@ def _require_some(graphs: list[Graph], pipeline_ids: list[str]) -> list[Graph]:
     raise MetadataNotFound(
         f"every table in this delivery failed to register: {', '.join(pipeline_ids)}"
     )
+
+
+def _job_log() -> None:
+    """Send this pipeline update's log lines to the driver output, with a timestamp."""
+
+    from lakeflow_framework.support.logs import job_logging
+
+    job_logging("pipeline")
 
 
 def _cluster_session() -> Any:
@@ -1098,6 +1108,14 @@ def _register(graph: Graph, pipelines: Any, spark: Any, config: PipelineConfig) 
     by_kind = {dataset.kind: dataset for dataset in graph.datasets}
     raw, staged, valid = by_kind.get("raw"), by_kind["staged"], by_kind.get("valid")
     bronze, quarantine = by_kind["bronze"], by_kind.get("quarantine")
+    log.info(
+        "%s: flow %s -> %s, method %s, format %s",
+        config.pipeline_id,
+        config.source_reference() if config.load_method == "database_table" else config.path,
+        bronze.name,
+        config.load_method,
+        config.file_format or "",
+    )
     options = get_strategy(config.load_method).options(config)
     persisted = pipelines.materialized_view if config.is_batch else pipelines.table
 
@@ -1112,11 +1130,13 @@ def _register(graph: Graph, pipelines: Any, spark: Any, config: PipelineConfig) 
 
     def _read_source() -> Any:
         if config.load_method == "volume_files":
+            log.info("%s: opening %s", config.pipeline_id, config.path)
             frame = _read_files()
             return (
                 frame.selectExpr(*read_columns(config)) if hasattr(frame, "selectExpr") else frame
             )
         elif config.load_method == "database_table":
+            log.info("%s: opening %s", config.pipeline_id, config.source_reference())
             frame = spark.read.table(config.source_reference())
             extra = [ROW_HASH_EXPR, f"current_timestamp() AS {INGEST_TIMESTAMP}"]
         elif raw is not None:

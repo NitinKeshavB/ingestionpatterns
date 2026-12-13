@@ -11,8 +11,7 @@ kind: database
 fetch:
   connector: sql_server                   # sql_server | azure_sql | postgresql | mysql | oracle
   connection_name: erp_sqlserver          # REQUIRED. Unity Catalog connection. Password is secret() there.
-  cursor_columns:                         # REQUIRED. A list. A column bumped on every insert and update.
-    - updated_at
+  watermark_column: updated_at          # REQUIRED. One column, bumped on every insert and update.
   secrets:
     scope: aal-fdh                        # Databricks secret scope backed by Azure Key Vault
     keys:

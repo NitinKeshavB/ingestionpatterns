@@ -52,7 +52,7 @@ Settings come from four places. The nearest one wins: **table spec > profile (`e
 | `run_as` | optional | service principal application id or name; grant it only this source's volume, foreign catalog, bronze schema |
 | `performance_target` | optional, `PERFORMANCE_OPTIMIZED` | `STANDARD` `PERFORMANCE_OPTIMIZED` |
 | `compute` | optional | Omit it, or `mode: serverless`, and the pipeline stays serverless. `mode: classic` needs `node_type_id`. `min_workers` defaults to `1`, `max_workers` to `4`, `photon` to true. A delivery's `compute` overrides the source. Job tasks stay serverless |
-| `fetch`, `defaults` | **refused** on a source `generate` loads. The shape, and the Key Vault key names, are in [connections/README.md](connections/README.md). A database fetch does not use a volume | |
+| `fetch` | optional | `connector`: `sftp` `sharepoint` `sql_server` `azure_sql` `postgresql` `mysql` `oracle` `jdbc` `db2`. A database fetch names `watermark_column`, one column, the same field as `raw_to_bronze.watermark_column`. Key names are in [connections/README.md](connections/README.md). A file fetch copies the source file unchanged. A database fetch does not use a volume. `jdbc` is any database Lakeflow Connect does not cover. `defaults` is refused | |
 
 ## 1. The spec skeleton
 

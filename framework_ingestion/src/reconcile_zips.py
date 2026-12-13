@@ -10,23 +10,26 @@ including one the unpack task already failed.
 """
 
 import argparse
-import logging
 
 from pyspark.sql import SparkSession
 
 from lakeflow_framework.jobs.backfill import load_config
 from lakeflow_framework.landing.zip_ingest import reconcile_zips
-
-log = logging.getLogger("reconcile_zips")
+from lakeflow_framework.support.logs import job_logging, step
 
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", required=True)
     parser.add_argument("--run-id", required=True)
     parser.add_argument("pipelines", nargs="+")
     args = parser.parse_args()
+    log = job_logging("reconcile_zips")
+    log.info(
+        "catalog %s, run %s, pipelines %s", args.catalog, args.run_id, ", ".join(args.pipelines)
+    )
     spark = SparkSession.builder.getOrCreate()
-    configs = [load_config(spark, args.catalog, pipeline_id) for pipeline_id in args.pipelines]
-    written = reconcile_zips(spark, args.catalog, configs, run_id=args.run_id)
+    with step(log, "load table specs"):
+        configs = [load_config(spark, args.catalog, pipeline_id) for pipeline_id in args.pipelines]
+    with step(log, "reconcile deliveries"):
+        written = reconcile_zips(spark, args.catalog, configs, run_id=args.run_id)
     log.info("recon: %d ledger row(s) recorded", len(written))

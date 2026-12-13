@@ -131,6 +131,25 @@ def object_rows(config: PipelineConfig, recorded_at: str | None = None) -> list[
                 suffix="flow|raw|reads",
             )
         )
+    elif config.load_method == "database_table":
+        source = {
+            "layer": "source",
+            "catalog": config.source_catalog,
+            "table": config.source_table,
+            "mode": config.source_mode,
+        }
+        if config.watermark_column:
+            source["watermark_column"] = config.watermark_column
+        rows.append(
+            row(
+                "flow",
+                f"{pipeline_name}.source",
+                pipeline_name,
+                "reads",
+                source,
+                suffix="flow|source|reads",
+            )
+        )
     for layer, relation in (("raw", "writes"), ("bronze", "writes"), ("quarantine", "rejects_to")):
         if layer not in config.layers:
             continue
@@ -412,7 +431,7 @@ def _column_hash(record: Mapping[str, Any]) -> str:
 
 def _table_record(config: PipelineConfig, layer: str) -> dict[str, Any]:
     tags = config.tags[layer]
-    return {
+    record = {
         "layer": layer,
         "domain": config.domain,
         "data_domain": config.data_domain,
@@ -429,6 +448,13 @@ def _table_record(config: PipelineConfig, layer: str) -> dict[str, Any]:
             "quarantine": config.quarantine_description,
         }.get(layer, ""),
     }
+    if layer == "bronze" and config.watermark_column:
+        record["watermark_column"] = config.watermark_column
+    if layer == "bronze" and config.source_table:
+        record["source_catalog"] = config.source_catalog
+        record["source_table"] = config.source_table
+        record["source_mode"] = config.source_mode
+    return record
 
 
 def _securable_kind(config: PipelineConfig, layer: str) -> str:

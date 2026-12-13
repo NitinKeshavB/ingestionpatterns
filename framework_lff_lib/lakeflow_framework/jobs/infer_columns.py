@@ -122,17 +122,21 @@ def infer_columns(
             for name, source in held
         ):
             outcome[pipeline_id] = "declared in the spec"
+            log.info("%s: %s", pipeline_id, outcome[pipeline_id])
             continue
         if not refresh and not only_metadata_columns([name for name, _source in held]):
             outcome[pipeline_id] = "already registered"
+            log.info("%s: %s", pipeline_id, outcome[pipeline_id])
             continue
         observed = {layer: observed_columns(spark, config.table_name(layer)) for layer in layers}
         observed = {layer: found for layer, found in observed.items() if found}
         if "bronze" not in observed:
             outcome[pipeline_id] = "not loaded yet"
+            log.info("%s: %s", pipeline_id, outcome[pipeline_id])
             continue
         if only_metadata_columns([name for name, _type in observed["bronze"]]):
             outcome[pipeline_id] = "nothing to register"
+            log.info("%s: %s", pipeline_id, outcome[pipeline_id])
             continue
         rows = observed_column_rows(config, observed)
         written = append_definitions(spark, rows, set(), catalog)

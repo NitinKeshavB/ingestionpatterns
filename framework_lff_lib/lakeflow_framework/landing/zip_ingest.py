@@ -1984,6 +1984,7 @@ def unpack_zips(
     if not inbound.deliveries:
         log.info("unpack: no delivery waiting")
         return []
+    log.info("unpack: %d delivery(ies) waiting", len(inbound.deliveries))
     history = zip_history(spark, catalog, [c.pipeline_id for c in zipped])
     columns_of = spark_columns(spark)
     totals_of = spark_totals(spark)
@@ -2005,6 +2006,31 @@ def unpack_zips(
                 log.info("%s: %s", path.name, result[0].message)
                 waiting.append(path)
                 continue
+            for outcome in result:
+                if outcome.status == "PROCESSED":
+                    log.info(
+                        "%s %s: PROCESSED grain %s, %d file(s). %s",
+                        outcome.pipeline_id,
+                        outcome.zip_name,
+                        outcome.grain,
+                        len(outcome.members),
+                        outcome.message,
+                    )
+                for member in outcome.members:
+                    if member.problem:
+                        detail = member.problem
+                    elif member.recon_count is not None:
+                        detail = f"count {member.verified_count}/{member.recon_count}"
+                    else:
+                        detail = "placed"
+                    log.info(
+                        "%s %s: file %s -> %s (%s)",
+                        outcome.pipeline_id,
+                        outcome.zip_name,
+                        member.member,
+                        member.path,
+                        detail,
+                    )
             outcomes.extend(result)
         if not waiting:
             break
@@ -2766,6 +2792,18 @@ def reconcile(
             and plain_path(str(r.get("src_file_path"))) in parts_found
         ],
     )
+    log.info("%s %s: recon %s. %s", config.pipeline_id, manifest["zip"], status, message)
+    for row in rows:
+        log.info(
+            "%s %s: %s read %s inserted %s quarantined %s dropped %s",
+            config.pipeline_id,
+            row.get("src_file_name") or row.get("src_file_path"),
+            row.get("status"),
+            row.get("rows_read"),
+            row.get("rows_inserted"),
+            row.get("rows_quarantined"),
+            row.get("rows_dropped"),
+        )
     return rows, summary
 
 
@@ -2844,6 +2882,7 @@ def reconcile_zips(
         if parked_already is not None:
             manifest = read_manifest(parked_already)
         if manifest is None:
+            log.error("%s: manifest missing at %s", row["src_file_name"], row["src_file_path"])
             failures.append(f"{row['src_file_name']}: its manifest is missing")
             continue
         since = datetime.fromisoformat(manifest["unpacked_at"]) - LOAD_TIME_SLACK

@@ -921,11 +921,17 @@ def compose_document(
         source_section = {"system": system, "path": path, **authored}
         document["source_to_raw"] = {"method": "volume_files", "source": source_section}
     elif kind == DATABASE_KIND:
+        fetch = source.get("fetch") if isinstance(source.get("fetch"), dict) else {}
+        catalog_name = source.get("foreign_catalog") or fetch.get("connection_name") or ""
+        if not catalog_name:
+            from lakeflow_framework.connectors.jdbc import source_catalog
+
+            catalog_name = source_catalog(fetch)
         document["source_to_raw"] = {
             "method": "database_table",
             "source": {
                 "system": system,
-                "catalog": source.get("foreign_catalog"),
+                "catalog": catalog_name,
                 "table": authored.get("table"),
                 "mode": authored.get("mode", "snapshot"),
             },

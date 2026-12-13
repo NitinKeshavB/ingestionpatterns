@@ -2,7 +2,7 @@
 
 How a source names a Unity Catalog connection, and how the password or PEM stays in Azure Key Vault.
 
-`generate` does not load this folder. A `fetch` block on a source under `ingestion/` is still refused. Copy the shape when that connector is registered. Until then, omit `fetch`.
+`generate framework_spec_examples/connections` loads `sources/sftp_demo` and `sources/jdbc_demo`. A source under `ingestion/` that omits `fetch` still reads the raw volume. `fetch.connector` may be `sftp`, `sharepoint`, `sql_server`, `azure_sql`, `postgresql`, `mysql`, `oracle`, `jdbc`, or `db2`.
 
 | You have | Copy |
 | --- | --- |
@@ -11,9 +11,12 @@ How a source names a Unity Catalog connection, and how the password or PEM stays
 | SharePoint, files copied into that volume, then bronze | [sharepoint/source.yaml](sharepoint/source.yaml) |
 | Database already in a foreign catalog, straight to bronze | [ingestion/sources/claims_db](../ingestion/sources/claims_db/source.yaml) or [erp](../ingestion/sources/erp/source.yaml). No `fetch`, no volume. |
 | SQL Server, Azure SQL, PostgreSQL, MySQL, or Oracle through Lakeflow Connect, straight to bronze | [sqlserver/source.yaml](sqlserver/source.yaml). Change `connector` to `azure_sql`, `postgresql`, `mysql`, or `oracle`. |
-| DB2 through JDBC, straight to bronze | [db2/source.yaml](db2/source.yaml) |
+| DB2 through JDBC, straight to bronze | [db2/source.yaml](db2/source.yaml). The driver class and jar name are known. |
+| Any other database Lakeflow Connect does not cover, through JDBC, straight to bronze | [sources/jdbc_demo/source.yaml](sources/jdbc_demo/source.yaml). Set `connector: jdbc`, `engine`, `driver_class`, and `jar`. |
 
 A database never lands in a volume. The source table is read into the bronze table. A volume is only for files.
+
+A file fetch copies the source file unchanged. The file in the volume is the same format the table already names under `source.format`: a csv stays a csv, an excel file stays an excel file, a zip stays a zip. The fetch does not parse the file into a table and does not convert it. Bronze then reads that file the same way it reads a file that was already in the volume.
 
 ## Key Vault
 
@@ -44,7 +47,7 @@ OPTIONS (
 
 Password auth uses `password secret('aal-fdh', 'billing-sftp-password')` instead of the PEM keys. The spec then names `password` under `secrets.keys` and leaves the PEM keys out.
 
-The bronze pipeline does not open `sftp://`. The fetch copies files into `raw_volume`. Bronze reads that volume, including zip and acknowledgement rules.
+The bronze pipeline does not open `sftp://`. The fetch copies each file into `raw_volume` in the format it had on the server. Bronze reads that volume, including zip and acknowledgement rules. The table's `source.format` is that format.
 
 ## SharePoint connection
 
@@ -52,6 +55,6 @@ Create the connection in Catalog Explorer (OAuth). The spec names `connection_na
 
 ## Database connection
 
-Lakeflow Connect (SQL Server, Azure SQL, PostgreSQL, MySQL, Oracle) uses one Unity Catalog connection. Put the database password in Key Vault and reference it on the connection as `secret('<scope>', '<key>')`. The spec names `connection_name`, `cursor_columns` (a list), and that key. Rows go to the bronze table. There is no raw volume and no landing schema.
+Lakeflow Connect (SQL Server, Azure SQL, PostgreSQL, MySQL, Oracle) uses one Unity Catalog connection. Put the database password in Key Vault and reference it on the connection as `secret('<scope>', '<key>')`. The spec names `connection_name`, `watermark_column` (one column), and that key. The generated pipeline sends that column as `cursor_columns`, which is the field Lakeflow Connect reads. Rows go to the bronze table. There is no raw volume and no landing schema.
 
-DB2 is JDBC, not Lakeflow Connect. The password is the same Key Vault pattern. The driver class is `com.ibm.db2.jcc.DB2Driver`. The jar is installed at `/Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar` and is not committed. A read with no `cursor_columns` is refused. Rows go to the bronze table.
+JDBC is for every database Lakeflow Connect does not cover. DB2 is `connector: db2` and uses `com.ibm.db2.jcc.DB2Driver` at `/Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar`. Any other engine is `connector: jdbc` with `engine`, `driver_class`, and `jar`. The jar file name is installed on that same drivers volume and is not committed. The password is the same Key Vault pattern. A read with no `watermark_column` is refused. That column is the watermark, taken from `max` of it on the bronze table. The source row, the job, the read, and the bronze table in `framework_meta` all record the same column. Rows go to the bronze table.

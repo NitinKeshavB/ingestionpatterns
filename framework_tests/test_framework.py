@@ -623,6 +623,8 @@ def test_ddl_clusters_both_tables_and_names_the_catalog():
     assert "system.lakeflow" not in text
     assert "CREATE SCHEMA IF NOT EXISTS framework_dev.framework_events" in text
     assert "v_tables" in text
+    assert "v_table_dependencies" in text
+    assert "'upstream'" in text and "'downstream'" in text
     assert "v_asset_registry_history" in text
     assert "CREATE TABLE IF NOT EXISTS framework_dev.framework_meta.asset_registry_current" in text
     current_view = next(

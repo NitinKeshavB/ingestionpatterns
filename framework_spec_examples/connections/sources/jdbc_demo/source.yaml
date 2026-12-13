@@ -1,0 +1,25 @@
+# JDBC for a database Lakeflow Connect does not cover. generate writes a fetch_jdbc task.
+# The password is not in this file. The jar is installed on the drivers volume and is not in git.
+# DB2 can omit driver_class and jar. This engine names both.
+
+source_system: jdbc_demo
+domain: insurance
+owner: policies.owner@jll.com
+kind: database
+
+fetch:
+  connector: jdbc
+  engine: informix
+  url: jdbc:informix-sqli://informix.example.com:9088/policies
+  user: policies_reader
+  driver_class: com.informix.jdbc.IfxDriver
+  jar: informix-jdbc.jar
+  watermark_column: updated_at
+  secrets:
+    scope: aal-fdh
+    keys:
+      password: informix-password
+
+deliveries:
+  nightly:
+    schedule: "0 0 3 * * ?"

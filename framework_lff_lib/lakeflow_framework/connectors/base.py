@@ -20,7 +20,7 @@ class Connector:
         self.settings = settings
         self.secret_keys = secret_keys
 
-    def validate(self, fetch: dict[str, Any]) -> list[str]:
+    def validate(self, fetch: dict[str, Any], where: str = "") -> list[str]:
         """Settings present, each secret key named, and no PEM text in the spec."""
 
         errors: list[str] = []

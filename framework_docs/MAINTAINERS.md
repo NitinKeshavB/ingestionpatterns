@@ -81,7 +81,7 @@ The library is grouped by subject under `framework_lff_lib/lakeflow_framework/`.
 | `landing/` | Volume listing, zip unpack, acknowledgements, archive. One module, `zip_ingest.py` |
 | `pipeline/` | Bronze graph, load strategies, quality rules, the ledger hook |
 | `jobs/` | Backfill, failed files, inferred columns, run history |
-| `connectors/` | Source connectors. None are registered, so `fetch` stays rejected |
+| `connectors/` | Source connectors. `generate` calls `get_connector` for a source that sets `fetch` |
 | `registry/` | `framework_meta`, column comments, definition rows |
 | `curation/` | Project maps. Silver and gold transforms are not built here |
 | `support/` | SQL names, logging, Spark type checks |
@@ -90,11 +90,11 @@ The library is grouped by subject under `framework_lff_lib/lakeflow_framework/`.
 
 A kind is a `source.yaml` rule set plus one load strategy. Add the strategy in `pipeline/load.py`, name it in `LOAD_METHODS_BY_KIND` in `source/sources.py` (re-exported from `ingestion.py`), add a template in `source/scaffold.py`, and add the graph shape in `pipeline/pipeline.py` if it differs. Keep strategies free of `pyspark`: they return option dictionaries and SQL strings. Cover it with a sample source and a test that needs no Spark.
 
-A connector is not a load strategy. Subclass the family in `connectors/` (`FileLanding` or `DatabaseIngest`), declare `settings` and `secret_keys`, and add one line to `CONNECTORS` when that connector is built. One example `source.yaml` names the secret key and never the value. One test checks the generated resource names `secret('<scope>', '<key>')` and does not start Spark. When a connector is registered, `source/generate.py` calls `get_connector` and does not grow an `if connector ==` chain. Until then `generate` does not call it, `CONNECTORS` stays empty, and `fetch` stays rejected.
+A connector is not a load strategy. Subclass the family in `connectors/` (`FileLanding` or `DatabaseIngest`), declare `settings` and `secret_keys`, and add one line to `CONNECTORS` when that connector is built. One example `source.yaml` names the secret key and never the value. One test checks the generated resource names `secret('<scope>', '<key>')` and does not start Spark. `source/generate.py` calls `get_connector` and does not grow an `if connector ==` chain.
 
 Credentials stay in Azure Key Vault. The bundle target names the Databricks secret scope backed by that vault (`secret_scope`, different for dev and prod). The spec names the key. A PEM private key, a client certificate, and a CA certificate are secret keys. A value containing `BEGIN ` is refused. The generated YAML never contains the secret.
 
-A JDBC read, including DB2, requires a watermark (`cursor_columns`, a list). A JDBC source with no watermark is refused. Engines Lakeflow Connect already covers (SQL Server, Azure SQL, PostgreSQL, MySQL, Oracle) do not take a jar from this repo. DB2 uses `com.ibm.db2.jcc.DB2Driver` and the jar `/Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar`. The jar is installed once on that volume and is not committed.
+A database fetch names `watermark_column`, one column, the same field a file dedup uses. A fetch with none is refused. JDBC reads `max` of that column on the bronze table. Lakeflow Connect receives it as `cursor_columns`, a one-element list, because that is the pipeline field. The source row, the workflow row, the source read, and the bronze table row in `framework_meta` all store that column and the secret key names, never the secret value. Engines Lakeflow Connect already covers (SQL Server, Azure SQL, PostgreSQL, MySQL, Oracle) do not take a jar from this repo. Every other database uses `connector: jdbc`. DB2 is the known driver: `com.ibm.db2.jcc.DB2Driver` and `/Volumes/<catalog>/framework_meta/drivers/db2-jcc.jar`. Another engine names `driver_class` and `jar` on the spec. The jar is installed once on that volume and is not committed.
 
 A new zip or recon style is another kind beside `_ZipKind` and `_FileKind` in `landing/zip_ingest.py`, with `acknowledged` and `take`. Same file. The public functions stay `unpack_zips`, `reconcile_zips`, `prepare_backfill`, and `finish_backfill`.
 

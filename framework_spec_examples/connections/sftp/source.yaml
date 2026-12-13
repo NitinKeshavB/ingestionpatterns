@@ -1,4 +1,5 @@
-# SFTP fetch. Files are copied into raw_volume, then bronze reads that volume.
+# SFTP fetch. Each file is copied into raw_volume in the same format it has on the server.
+# The table's source.format names that format. Bronze then reads the volume.
 # Omit this whole fetch block when the files are already in the volume.
 # The password and the PEM are not in this file. See connections/README.md.
 

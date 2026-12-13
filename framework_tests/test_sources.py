@@ -580,6 +580,8 @@ def test_registry_rows_skip_the_raw_layer_and_round_trip(tmp_path: Path) -> None
         expected = {f"{config.pipeline_id}.bronze", f"{config.pipeline_id}.quarantine"}
         if config.load_method == "volume_files":
             expected.add(f"{config.pipeline_id}.raw")
+        if config.load_method == "database_table":
+            expected.add(f"{config.pipeline_id}.source")
         assert flows == expected
         again = config_from_document(config.canonical())
         assert again.load_method == config.load_method

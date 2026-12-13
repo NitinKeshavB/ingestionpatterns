@@ -47,7 +47,7 @@ The library is grouped by subject under `framework_lff_lib/lakeflow_framework/`.
 | `source/sources` | `config`; `registry.metadata` on first use | Reads `source.yaml` and specs, including optional `compute`; builds deploy registry rows |
 | `source/generate` | `config`, `source.sources`, `registry.unity`; `pipeline.pipeline` on first use | Writes `SOURCE_MAP.md` and `.build/` pipelines, jobs, and delivery manifests. A classic `compute` block is applied to the pipeline here |
 | `source/scaffold` | `config`, `source.sources` | `new-source` / `new-table` templates |
-| `connectors` | nothing registered | File and database connector families. `CONNECTORS` is empty, so `fetch` stays rejected. A secret is written as `secret('<scope>', '<key>')` once a connector is registered |
+| `connectors` | `secrets`, `drivers`; `registry` on first use from `spec` | File and database connectors. `generate` calls `get_connector`. A secret is written as `secret('<scope>', '<key>')`. JDBC covers every database Lakeflow Connect does not |
 | `ingestion` | `source.sources`, `source.generate`, `source.scaffold` | Public facade used by the CLI, projects, and tests |
 | `curation/projects` | `config`, `ingestion` | Validates `project.yaml` and writes the project maps |
 | `cli` | `config`, `pipeline.pipeline`; `ingestion`, `source.sources`, `source.expand`, `source.rule_check`, `registry.metadata`, `registry.unity` on first use | `lakeflow-framework` commands, called by `run.sh` and the job tasks |
@@ -499,6 +499,7 @@ flowchart TD
   v_asset_registry_current --> v_dataflows
   v_asset_registry_current --> v_flows
   v_asset_registry_current --> v_tables
+  v_asset_registry_current --> v_table_dependencies
   v_asset_registry_current --> v_columns
   v_asset_registry_history --> v_column_history
   ownership_refusals --> v_ownership_refusals

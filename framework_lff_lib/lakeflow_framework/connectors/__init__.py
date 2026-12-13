@@ -1,4 +1,4 @@
-"""Source connectors. None are registered, so fetch stays rejected."""
+"""Source connectors. ``fetch.connector`` selects one. JDBC covers every other database."""
 
 from lakeflow_framework.connectors.drivers import CONNECT_ENGINES, JDBC_DRIVERS, jar_volume_path
 from lakeflow_framework.connectors.registry import CONNECTORS, get_connector

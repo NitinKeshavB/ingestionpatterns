@@ -23,7 +23,7 @@ What is built, what phase 1 covers, and what has not been verified.
 
 ## Phase 1
 
-**1. Lakeflow Connect ingestions.** Today the framework reads files from the raw volume and does not put them there. Phase 1 adds the managed ingestions that do: SharePoint first, then the others in scope, and SFTP with a copy job or a connector. A file connector lands in the raw volume the source already names. A database or API connector lands in `<source>_landing`, and the bronze spec reads that table. The `fetch` setting in `source.yaml` is rejected until a connector is registered. A connector is a class in `lakeflow_framework/connectors/`, not a change to the bronze load strategy. See [MAINTAINERS.md](MAINTAINERS.md#adding-a-source-kind).
+**1. Lakeflow Connect ingestions.** Today the framework reads files from the raw volume and does not put them there. Phase 1 adds the managed ingestions that do: SharePoint first, then the others in scope, and SFTP with a copy job or a connector. A file connector copies each source file, unchanged, into the raw volume the source already names. The file that lands is the same format the table names under `source.format`. A database connector reads the source table straight into the bronze table. There is no landing volume and no landing schema. The `fetch` setting in `source.yaml` is rejected until a connector is registered. A connector is a class in `lakeflow_framework/connectors/`, not a change to the bronze load strategy. See [MAINTAINERS.md](MAINTAINERS.md#adding-a-source-kind).
 
 **2. Deliberately outside the framework (owned by each domain).** Schemas and the raw volume exist before a deploy. The framework does not create them. The catalog, the foreign catalogs, and the external locations also exist already.
 

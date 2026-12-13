@@ -299,7 +299,7 @@ Deploy registers each delivery's workflow, one pipeline and dataflow per table, 
 
 ## Getting files into the raw volume
 
-This bundle reads from the raw volume. It does not copy files from SFTP or SharePoint into it, so something else must, such as Lakeflow Connect, ADF, or a copy job. A `fetch` setting in `source.yaml` is rejected until a connector is registered in `lakeflow_framework/connectors/`. `CONNECTORS` is empty, so generate does not call one. Building those ingestions is the first item of [phase 1](../framework_docs/ROADMAP.md). A file connector will land in the raw volume this source already names. A database or API connector will land in `<source>_landing`.
+This bundle reads from the raw volume when `source.yaml` has no `fetch`. With `fetch`, `generate` calls the connector in the library. `sftp` and `sharepoint` copy each source file, unchanged, into the raw volume this source already names, and bronze still reads that volume. `sql_server`, `azure_sql`, `postgresql`, `mysql`, and `oracle` write the source table straight into the bronze table. Any other database uses `connector: jdbc` and names its driver class and jar. The worked specs are [sftp_demo](../framework_spec_examples/connections/sources/sftp_demo/source.yaml) and [jdbc_demo](../framework_spec_examples/connections/sources/jdbc_demo/source.yaml).
 
 ## Zipped deliveries and acknowledged files
 

@@ -10,27 +10,32 @@ with an underscore, so those files are never read again.
 """
 
 import argparse
-import logging
 
 from pyspark.sql import SparkSession
 
 from lakeflow_framework.jobs.failed_files import park_failed_files
 from lakeflow_framework.jobs.load_catchup import catch_up_loads
-
-log = logging.getLogger("park_failed_files")
+from lakeflow_framework.support.logs import job_logging, step
 
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", required=True)
     parser.add_argument("pipelines", nargs="+")
     args = parser.parse_args()
+    log = job_logging("park_failed_files")
+    log.info("catalog %s, pipelines %s", args.catalog, ", ".join(args.pipelines))
     spark = SparkSession.builder.getOrCreate()
     try:
-        # The ledger row of this run, when the event hook was cut off before it wrote it.
-        written = catch_up_loads(spark, args.catalog, pipeline_ids=args.pipelines, keep_kind=True)
+        with step(log, "record the ledger row if the pipeline hook did not"):
+            written = catch_up_loads(
+                spark, args.catalog, pipeline_ids=args.pipelines, keep_kind=True
+            )
         log.info("recorded %d ledger row(s) the pipeline had not", written)
     except Exception:
         log.exception("could not record this run in the ledger; parking goes on")
-    for pipeline_id, moved in park_failed_files(spark, args.catalog, args.pipelines).items():
+    with step(log, "park blocked files"):
+        parked = park_failed_files(spark, args.catalog, args.pipelines)
+    for pipeline_id, moved in parked.items():
         log.info("%s: moved %d blocked file(s) to _failed", pipeline_id, len(moved))
+        for path in moved:
+            log.info("%s: parked %s", pipeline_id, path)

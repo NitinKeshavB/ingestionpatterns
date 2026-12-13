@@ -24,6 +24,8 @@ keywords = ["lakeflow", "databricks", "ingestion", "bronze"]
 
 [project.scripts]
 lakeflow-framework = "lakeflow_framework.cli:main"
+lakeflow-fetch-files = "lakeflow_framework.connectors.files:main"
+lakeflow-fetch-jdbc = "lakeflow_framework.connectors.jdbc:main"
 
 # pip install -e "framework_lff_lib[dev]"
 # dev is the local tool set. test is pytest only.

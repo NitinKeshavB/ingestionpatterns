@@ -1,4 +1,4 @@
-# Bronze still describes the file. The fetch only fills the volume.
+# The file that lands is this csv. The fetch does not change the format.
 pipeline_id: sftp_demo_invoices
 data_domain: invoices
 requested_by: billing

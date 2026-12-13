@@ -10,23 +10,26 @@ so the pipeline does not run; otherwise reconcile_zips fails the job after the p
 """
 
 import argparse
-import logging
 
 from pyspark.sql import SparkSession
 
 from lakeflow_framework.jobs.backfill import load_config
 from lakeflow_framework.landing.zip_ingest import unpack_zips
-
-log = logging.getLogger("unpack_zips")
+from lakeflow_framework.support.logs import job_logging, step
 
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", required=True)
     parser.add_argument("--run-id", required=True)
     parser.add_argument("pipelines", nargs="+")
     args = parser.parse_args()
+    log = job_logging("unpack_zips")
+    log.info(
+        "catalog %s, run %s, pipelines %s", args.catalog, args.run_id, ", ".join(args.pipelines)
+    )
     spark = SparkSession.builder.getOrCreate()
-    configs = [load_config(spark, args.catalog, pipeline_id) for pipeline_id in args.pipelines]
-    outcomes = unpack_zips(spark, args.catalog, configs, run_id=args.run_id)
-    log.info("unpack: %d zip row(s) recorded", len(outcomes))
+    with step(log, "load table specs"):
+        configs = [load_config(spark, args.catalog, pipeline_id) for pipeline_id in args.pipelines]
+    with step(log, "unpack deliveries"):
+        outcomes = unpack_zips(spark, args.catalog, configs, run_id=args.run_id)
+    log.info("unpack: %d delivery row(s) recorded", len(outcomes))

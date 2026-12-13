@@ -37,11 +37,12 @@ def test_secret_expr_names_the_scope_and_rejects_a_pem():
         secret_expr("aal fdh", "db2-password")
 
 
-def test_jdbc_read_requires_a_watermark_and_no_connector_is_registered_yet():
+def test_jdbc_read_requires_a_watermark_and_unknown_connectors_are_refused():
     errors = DatabaseIngest(key="db2", secret_keys=("password",)).validate(
         {"db2": {"host": "db.example"}, "secrets": {"keys": {}}}
     )
     assert any("watermark" in error for error in errors)
-    assert CONNECTORS == {}
+    assert get_connector("sftp").key == "sftp"
+    assert "sharepoint" in CONNECTORS
     with pytest.raises(KeyError):
-        get_connector("sharepoint")
+        get_connector("missing")

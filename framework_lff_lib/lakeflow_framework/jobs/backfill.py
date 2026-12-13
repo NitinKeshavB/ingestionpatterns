@@ -652,6 +652,15 @@ def run_backfill(
         )
     planned = plan_files(spark, config, selection)
     result.planned = [item["path"] for item in planned]
+    log.info(
+        "%s: mode %s, dry_run %s, %d file(s) selected",
+        config.pipeline_id,
+        selection.mode,
+        dry_run,
+        len(planned),
+    )
+    for item in planned:
+        log.info("%s: selected %s", config.pipeline_id, item["path"])
     unmatched = _not_found(selection, result.planned)
     if selection.mode == "failed":
         # A file named in mode failed that did not fail: this mode retries failures, so the run is
@@ -712,6 +721,16 @@ def run_backfill(
             raise
         # Each micro-batch wrote its files to ledger_detail as it went.
         result.files = _recorded_files(spark, config, update_id)
+        for item in result.files:
+            log.info(
+                "%s: loaded %s status %s read %s inserted %s quarantined %s",
+                config.pipeline_id,
+                item.get("src_file_path"),
+                item.get("status"),
+                item.get("rows_read"),
+                item.get("rows_inserted"),
+                item.get("rows_quarantined"),
+            )
         _say_what_was_kept(result)
         if selection.mode == "rescue":
             _say_what_is_rescued(spark, config, result)
@@ -1304,6 +1323,12 @@ def _full_refresh(
     # Files a backfill loaded sit in _backfilled. They are good data, and the refresh rebuilds the
     # table from the folder, so they come back first and the pipeline reads them this time.
     result.restored = list_aside(config.path)
+    log.info(
+        "%s: full_refresh dry_run %s, resets %s",
+        config.pipeline_id,
+        result.dry_run,
+        ", ".join(result.planned),
+    )
     if result.dry_run:
         return result
     pipeline_uuid = _pipeline_uuid(spark, config)
@@ -1317,6 +1342,7 @@ def _full_refresh(
         pipeline_id=pipeline_uuid, full_refresh_selection=result.planned
     )
     result.update_id = str(update.update_id)
+    log.info("%s: full_refresh started update %s", config.pipeline_id, result.update_id)
     # The update is the pipeline's, not this job's, so wait for it: the files it blocked can only be
     # parked once it has finished and the ledger holds what it found.
     result.update_state = _wait_for_update(
@@ -1331,6 +1357,13 @@ def _full_refresh(
     sleep(SETTLE_SECONDS)  # the pipeline writes the ledger as it ends
     moved = park_failed_files(spark, config.catalog, [config.pipeline_id])
     result.parked = moved.get(config.pipeline_id, [])
+    log.info(
+        "%s: full_refresh update %s ended %s, parked %d file(s)",
+        config.pipeline_id,
+        result.update_id,
+        result.update_state,
+        len(result.parked),
+    )
     return result
 
 
@@ -1349,6 +1382,7 @@ def _wait_for_update(
         found = client.pipelines.get_update(pipeline_id=pipeline_uuid, update_id=update_id)
         state = getattr(found.update.state, "value", found.update.state)
         name = str(state or "").upper()
+        log.info("pipeline update %s: %s after %ds", update_id, name, waited)
         if name in UPDATE_DONE or waited >= timeout:
             return name
         sleep(POLL_SECONDS)

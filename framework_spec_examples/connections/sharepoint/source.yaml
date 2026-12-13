@@ -1,4 +1,5 @@
-# SharePoint fetch. Files are copied into raw_volume, then bronze reads that volume.
+# SharePoint fetch. Each file is copied into raw_volume in the same format it has on the site.
+# The table's source.format names that format. Bronze then reads the volume.
 # Omit fetch when the files are already in the volume.
 # The OAuth client secret is not in this file. It is secret('<scope>', '<key>') on the connection.
 

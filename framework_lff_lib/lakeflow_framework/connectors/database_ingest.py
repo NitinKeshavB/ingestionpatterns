@@ -16,7 +16,7 @@ class DatabaseIngest(Connector):
     ) -> None:
         super().__init__(key, "database", settings, secret_keys)
 
-    def validate(self, fetch: dict[str, Any]) -> list[str]:
+    def validate(self, fetch: dict[str, Any], where: str = "") -> list[str]:
         errors = super().validate(fetch)
         block = fetch.get(self.key)
         if not isinstance(block, dict):

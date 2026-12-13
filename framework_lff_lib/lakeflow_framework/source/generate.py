@@ -18,6 +18,7 @@ from lakeflow_framework.config import (
     PipelineConfig,
     email_notifications,
 )
+from lakeflow_framework.connectors.registry import get_connector
 from lakeflow_framework.registry.unity import tag_value
 from lakeflow_framework.source.sources import (
     BUILD_DIR,
@@ -102,14 +103,32 @@ def render_files(systems: list[SourceSystem]) -> dict[str, str]:
             files[f"{BUILD_DIR}/manifests/{name}.json"] = (
                 json.dumps(manifest, indent=2, sort_keys=True) + "\n"
             )
-            files[f"{BUILD_DIR}/pipelines/{name}.py"] = _pipeline_source(tables)
-            files[f"{BUILD_DIR}/resources/{name}.pipeline.yml"] = _yaml(
-                _pipeline_resource(
-                    name, tables, run_as=system.run_as, compute=system.pipeline_compute(delivery)
+            built = _fetch_resource(system, tables, name)
+            if built.get("sql"):
+                files[f"{BUILD_DIR}/resources/{name}.connection.sql"] = built["sql"]
+            if built.get("owns_bronze"):
+                pass
+            elif built.get("pipeline"):
+                files[f"{BUILD_DIR}/resources/{name}.pipeline.yml"] = _yaml(built["pipeline"])
+            else:
+                files[f"{BUILD_DIR}/pipelines/{name}.py"] = _pipeline_source(tables)
+                files[f"{BUILD_DIR}/resources/{name}.pipeline.yml"] = _yaml(
+                    _pipeline_resource(
+                        name,
+                        tables,
+                        run_as=system.run_as,
+                        compute=system.pipeline_compute(delivery),
+                    )
                 )
-            )
             files[f"{BUILD_DIR}/resources/{name}.job.yml"] = _yaml(
-                _job_resource(system, delivery, tables)
+                _job_resource(
+                    system,
+                    delivery,
+                    tables,
+                    fetch_task=built.get("task"),
+                    dependencies=built.get("dependencies"),
+                    owns_bronze=bool(built.get("owns_bronze")),
+                )
             )
     return files
 
@@ -260,7 +279,55 @@ def _pipeline_resource(
     }
 
 
-def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]) -> dict[str, Any]:
+def _fetch_resource(system: SourceSystem, tables: list[SourceTable], name: str) -> dict[str, Any]:
+    """What the source's connector adds. Empty when the source has no fetch."""
+
+    if system.fetch is None:
+        return {}
+    schema, volume, folder = "", "", ""
+    if system.kind in FILE_KINDS and tables:
+        schema, volume = _volume_of(tables[0].config)
+        folders = {_volume_folder(table.config.path) for table in tables}
+        folder = next(iter(folders)) if len(folders) == 1 else ""
+    return get_connector(system.fetch.connector).resource(
+        {
+            "connection_name": system.fetch.connection_name,
+            "scope": system.fetch.scope,
+            "keys": dict(system.fetch.keys),
+            "options": dict(system.fetch.options),
+            "schema": schema,
+            "volume": volume,
+            "folder": folder,
+            "delivery": name,
+            "run_as": system.run_as,
+            "tables": [
+                {
+                    "source_table": table.config.source_table,
+                    "destination_schema": table.config.bronze_schema,
+                    "destination_table": table.config.bronze_table,
+                    "primary_keys": list(table.config.primary_keys),
+                    "mode": table.config.source_mode,
+                }
+                for table in tables
+            ],
+        }
+    )
+
+
+def _volume_folder(path: str) -> str:
+    parts = [part for part in path.split("/") if part]
+    return "/".join(parts[4:])
+
+
+def _job_resource(
+    system: SourceSystem,
+    delivery: str,
+    tables: list[SourceTable],
+    *,
+    fetch_task: dict[str, Any] | None = None,
+    dependencies: list[str] | None = None,
+    owns_bronze: bool = False,
+) -> dict[str, Any]:
     name = f"{system.name}_{delivery}"
     configs = [table.config for table in tables]
     batch_paths = [
@@ -269,6 +336,8 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
         if config.load_method in {"copy_into", "ctas"}
     ]
     tasks: list[dict[str, Any]] = []
+    if fetch_task:
+        tasks.append(fetch_task)
     if batch_paths:
         tasks.append(
             {
@@ -301,11 +370,16 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
                 },
             }
         )
-    refresh: dict[str, Any] = {"task_key": "refresh_pipeline"}
-    if tasks:
-        refresh["depends_on"] = [{"task_key": task["task_key"]} for task in tasks]
-    refresh["pipeline_task"] = {"pipeline_id": f"${{resources.pipelines.{name}_pipeline.id}}"}
-    tasks.append(refresh)
+    # A JDBC fetch writes bronze itself. There is no pipeline task for that delivery.
+    gate = "refresh_pipeline"
+    if owns_bronze:
+        gate = tasks[-1]["task_key"]
+    else:
+        refresh: dict[str, Any] = {"task_key": "refresh_pipeline"}
+        if tasks:
+            refresh["depends_on"] = [{"task_key": task["task_key"]} for task in tasks]
+        refresh["pipeline_task"] = {"pipeline_id": f"${{resources.pipelines.{name}_pipeline.id}}"}
+        tasks.append(refresh)
     # No recording task follows for load counts. The pipeline records its own load counts, status,
     # and error once per update (an event hook, see pipeline_metrics). The hourly framework_runs
     # job records the job runs themselves, including runs that never reached the pipeline.
@@ -327,7 +401,7 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
             tasks.append(
                 {
                     "task_key": task_key,
-                    "depends_on": [{"task_key": "refresh_pipeline"}],
+                    "depends_on": [{"task_key": gate}],
                     "environment_key": "framework_env",
                     "spark_python_task": {
                         "python_file": "../../src/infer_columns.py",
@@ -353,7 +427,7 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
         tasks.append(
             {
                 "task_key": "park_failed_files",
-                "depends_on": [{"task_key": "refresh_pipeline"}],
+                "depends_on": [{"task_key": gate}],
                 "run_if": "ALL_DONE",
                 "environment_key": "framework_env",
                 "spark_python_task": {
@@ -365,7 +439,7 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
     # Each zipped file's recon is checked against what the pipeline read, after a blocked file is
     # parked. It runs whatever came before, so a zip the unpack failed still fails the job.
     if zipped:
-        after = ["refresh_pipeline", "unpack_zips"] + (["park_failed_files"] if blocking else [])
+        after = [gate, "unpack_zips"] + (["park_failed_files"] if blocking else [])
         tasks.append(
             {
                 "task_key": "reconcile_zips",
@@ -405,11 +479,14 @@ def _job_resource(system: SourceSystem, delivery: str, tables: list[SourceTable]
         job["trigger"] = {"file_arrival": {"url": url}}
     else:
         job["trigger"] = {"file_arrival": {"url": detail["path"]}}
-    if batch_paths or undeclared or blocking or zipped:
+    if batch_paths or undeclared or blocking or zipped or fetch_task:
         job["environments"] = [
             {
                 "environment_key": "framework_env",
-                "spec": {"environment_version": ENVIRONMENT_VERSION, "dependencies": [WHEEL]},
+                "spec": {
+                    "environment_version": ENVIRONMENT_VERSION,
+                    "dependencies": [WHEEL, *(dependencies or [])],
+                },
             }
         ]
     job["performance_target"] = system.performance_target or PERFORMANCE_TARGET

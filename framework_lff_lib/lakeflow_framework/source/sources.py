@@ -20,6 +20,7 @@ from lakeflow_framework.config import (
     schedule_interval,
     validate_configs,
 )
+from lakeflow_framework.connectors.spec import Fetch, parse_fetch
 
 MAP_NAME = "SOURCE_MAP.md"
 SOURCE_FILE = "source.yaml"
@@ -104,6 +105,8 @@ class SourceSystem:
     # None, or mode serverless, leaves the pipeline serverless. A delivery entry overrides this.
     compute: Compute | None = None
     delivery_compute: dict[str, Compute] = field(default_factory=dict)
+    # Set when source.yaml names a registered connector. Absent: read the volume or foreign catalog.
+    fetch: Fetch | None = None
 
     def pipeline_compute(self, delivery: str) -> Compute | None:
         return self.delivery_compute.get(delivery, self.compute)
@@ -259,6 +262,7 @@ def load_sources(
         errors.extend(target_conflicts(all_configs))
         if not any("is written by" in error for error in errors):
             errors.extend(_trigger_volume_problems(systems))
+            errors.extend(_fetch_problems(systems))
     errors.extend(_duplicate_ids(systems))
     if errors:
         raise ConfigValidationError(errors)
@@ -331,7 +335,7 @@ def source_rows(systems: list[SourceSystem], catalog: str) -> list[dict[str, Any
 
 
 def source_record(system: SourceSystem) -> dict[str, Any]:
-    return {
+    record = {
         "source_system": system.name,
         "domain": system.domain,
         "owner_email": system.owner,
@@ -348,6 +352,27 @@ def source_record(system: SourceSystem) -> dict[str, Any]:
             {table.requested_by for table in system.tables if table.requested_by}
         ),
     }
+    if system.fetch is not None:
+        record["fetch"] = fetch_record(system.fetch)
+    return record
+
+
+def fetch_record(fetch: Fetch) -> dict[str, Any]:
+    """The fetch as it is stored in framework_meta. Secret key names, never the values."""
+
+    options = dict(fetch.options)
+    record: dict[str, Any] = {
+        "connector": fetch.connector,
+        "watermark_column": options.get("watermark_column"),
+        "scope": fetch.scope,
+        "secrets": dict(sorted(fetch.keys.items())),
+    }
+    if fetch.connection_name:
+        record["connection_name"] = fetch.connection_name
+    for name in ("engine", "host", "port", "database", "user", "url", "driver_class", "jar"):
+        if options.get(name) not in (None, ""):
+            record[name] = options[name]
+    return record
 
 
 def source_schemas(system: SourceSystem, catalog: str) -> dict[str, list[str]]:
@@ -397,6 +422,8 @@ def workflow_details(systems: list[SourceSystem]) -> dict[str, dict[str, Any]]:
                 "source_kind": system.kind,
                 "delivery_detail": dict(detail),
             }
+            if system.fetch is not None:
+                details[f"{system.name}_{delivery}"]["fetch"] = fetch_record(system.fetch)
     return details
 
 
@@ -460,6 +487,47 @@ def _trigger_volume_problems(systems: list[SourceSystem]) -> list[str]:
     return problems
 
 
+def _fetch_problems(systems: list[SourceSystem]) -> list[str]:
+    """One fetch copies one folder. A fetched database table needs its primary keys."""
+
+    problems: list[str] = []
+    for system in systems:
+        if system.fetch is None:
+            continue
+        if system.kind in FILE_KINDS:
+            # path is /Volumes/<catalog>/<schema>/<volume>/<folder>
+            folders = sorted({_volume_folder(table.config.path) for table in system.tables})
+            if len(folders) > 1:
+                problems.append(
+                    f"sources/{system.name}: fetch copies one folder, but the tables read "
+                    f"{', '.join(folders)}"
+                )
+        if system.kind == DATABASE_KIND:
+            watermark = str(system.fetch.options.get("watermark_column") or "")
+            for table in system.tables:
+                if not table.config.primary_keys:
+                    problems.append(f"{table.path}: a fetched database table needs primary_keys")
+                declared = table.config.watermark_column
+                if declared and declared != watermark:
+                    problems.append(
+                        f"{table.path}: watermark_column is {declared}; "
+                        f"fetch.watermark_column is {watermark}"
+                    )
+                elif watermark:
+                    table.config.watermark_column = watermark
+                names = {column.name for column in table.config.columns}
+                if names and watermark and watermark not in names:
+                    problems.append(
+                        f"{table.path}: fetch.watermark_column {watermark} must be a declared column"
+                    )
+    return problems
+
+
+def _volume_folder(path: str) -> str:
+    parts = [part for part in path.split("/") if part]
+    return "/".join(parts[4:])
+
+
 def _read_source(path: Path, name: str, errors: list[str]) -> SourceSystem | None:
     document = read_mapping(path, errors)
     if document is None:
@@ -486,23 +554,20 @@ def _read_source(path: Path, name: str, errors: list[str]) -> SourceSystem | Non
             found.append(f"{path}: a {kind} source needs raw_volume with a schema")
         if volume.get("volume") and not IDENTIFIER.match(str(volume["volume"])):
             found.append(f"{path}: raw_volume.volume must be an identifier")
-    if kind == DATABASE_KIND:
+    if kind == DATABASE_KIND and "fetch" not in document:
         if not IDENTIFIER.match(foreign_catalog):
             found.append(f"{path}: a database source needs foreign_catalog, the federated catalog")
-        if engine and engine not in ENGINES:
-            found.append(f"{path}: engine must be one of {', '.join(ENGINES)}")
+    if kind == DATABASE_KIND and foreign_catalog and not IDENTIFIER.match(foreign_catalog):
+        found.append(f"{path}: foreign_catalog must be an identifier")
+    if kind == DATABASE_KIND and engine and engine not in ENGINES:
+        found.append(f"{path}: engine must be one of {', '.join(ENGINES)}")
     if "defaults" in document:
         found.append(
             f"{path}: defaults is not supported; owner, sensitivity, and notify belong in each "
             "table spec, because one source system can deliver files of different kinds"
         )
-    if "fetch" in document or any(
-        isinstance(item, dict) and "fetch" in item
-        for item in (document.get("deliveries") or {}).values()
-    ):
-        found.append(
-            f"{path}: fetch is not built; deliver files to the raw volume with another process"
-        )
+    fetch, fetch_errors = parse_fetch(document, str(path), kind)
+    found.extend(fetch_errors)
     run_as = str(document.get("run_as") or "").strip()
     if document.get("run_as") is not None and not run_as:
         found.append(f"{path}: run_as must be a service principal application id or name")
@@ -530,6 +595,11 @@ def _read_source(path: Path, name: str, errors: list[str]) -> SourceSystem | Non
             )
         if trigger and kind == DATABASE_KIND:
             found.append(f"{path}: a database delivery runs on a schedule, not a {trigger}")
+        if trigger and fetch is not None and kind in FILE_KINDS:
+            found.append(
+                f"{path}: delivery {delivery} copies files in, so it runs on a schedule, "
+                "not a file_arrival trigger"
+            )
         if trigger == "file_arrival" and kind == "cloud_files":
             arrival = str(detail.get("path") or "")
             if not (CLOUD_PATH.match(arrival) or VOLUME_PATH.match(arrival)):
@@ -560,6 +630,7 @@ def _read_source(path: Path, name: str, errors: list[str]) -> SourceSystem | Non
         performance_target=performance_target,
         compute=compute,
         delivery_compute=delivery_compute,
+        fetch=fetch,
     )
 
 

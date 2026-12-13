@@ -5,6 +5,7 @@ requested_by: policies
 data:
   classification: confidential
 
+# The file that lands is this excel workbook. The fetch does not change the format.
 source:
   raw_path: policies/
   format: excel

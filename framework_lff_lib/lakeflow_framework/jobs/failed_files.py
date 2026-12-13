@@ -259,10 +259,12 @@ def park_failed_files(spark: Any, catalog: str, pipeline_ids: list[str]) -> dict
         except Exception:
             log.warning("%s: could not read the per-file table; using the ledger only", pipeline_id)
         paths = list(dict.fromkeys(str(row["src_file_path"]) for row in found))
+        log.info("%s: %d blocked path(s) to check", pipeline_id, len(paths))
         moved[pipeline_id] = []
         for path in paths:
             target = move_failed(config.path, path)
             if target is None:
+                log.info("%s: left in place %s", pipeline_id, path)
                 continue
             moved[pipeline_id].append(str(target))
             _park_delivery(config, path)
